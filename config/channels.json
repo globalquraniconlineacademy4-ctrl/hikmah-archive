@@ -1,0 +1,111 @@
+{
+  "brand": "Hikmah Archive",
+  "theme": {
+    "primary_hex": "#0A1128",
+    "accent_hex": "#D4AF37",
+    "text_hex": "#F8F6F0",
+    "watermark": "Hikmah Archive",
+    "halal_faceless": true,
+    "zero_music": true
+  },
+  "channels": {
+    "en": {
+      "language_code": "en",
+      "language_name": "English",
+      "region": "west",
+      "channel_name": "Hikmah Archive",
+      "voice": "en-US-AndrewMultilingualNeural",
+      "voice_fallback": "en-US-ChristopherNeural",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN",
+      "fb_page_id_env": "FB_PAGE_ID",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN",
+      "default_hashtags": ["#HikmahArchive", "#IslamicHistory", "#IslamicGoldenAge", "#MuslimScientists", "#LifeWisdom"],
+      "cta_short": "Follow Hikmah Archive for timeless wisdom & forgotten history.",
+      "cta_long": "Subscribe to Hikmah Archive for deeply researched documentaries on Islamic civilization, scholars, and timeless wisdom."
+    },
+    "es": {
+      "language_code": "es",
+      "language_name": "Spanish",
+      "region": "west",
+      "channel_name": "Hikmah Archive Español",
+      "voice": "es-ES-AlvaroNeural",
+      "voice_fallback": "es-MX-JorgeNeural",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_ES",
+      "fb_page_id_env": "FB_PAGE_ID_ES",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_ES",
+      "default_hashtags": ["#HikmahArchive", "#HistoriaIslamica", "#EdadDeOroIslamica", "#Sabiduria", "#CientificosMusulmanes"],
+      "cta_short": "Sigue a Hikmah Archive Español para más historia y sabiduría eterna.",
+      "cta_long": "Suscríbete a Hikmah Archive Español para documentales rigurosos sobre la civilización islámica y su legado."
+    },
+    "pt": {
+      "language_code": "pt",
+      "language_name": "Portuguese",
+      "region": "west",
+      "channel_name": "Hikmah Archive Português",
+      "voice": "pt-BR-AntonioNeural",
+      "voice_fallback": "pt-PT-DuarteNeural",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_PT",
+      "fb_page_id_env": "FB_PAGE_ID_PT",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_PT",
+      "default_hashtags": ["#HikmahArchive", "#HistoriaIslamica", "#IdadeDeOuro", "#Sabedoria", "#CivilizacoesAntigas"],
+      "cta_short": "Siga o Hikmah Archive Português para história esquecida e sabedoria.",
+      "cta_long": "Inscreva-se no Hikmah Archive Português para documentários completos sobre a história e ciência islâmica."
+    },
+    "fr": {
+      "language_code": "fr",
+      "language_name": "French",
+      "region": "west",
+      "channel_name": "Hikmah Archive Français",
+      "voice": "fr-FR-HenriNeural",
+      "voice_fallback": "fr-FR-RemyMultilingualNeural",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_FR",
+      "fb_page_id_env": "FB_PAGE_ID_FR",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_FR",
+      "default_hashtags": ["#HikmahArchive", "#HistoireIslamique", "#AgeDorIslamique", "#Sagesse", "#SavantsMusulmans"],
+      "cta_short": "Abonnez-vous à Hikmah Archive Français pour l'histoire et la sagesse intemporelle.",
+      "cta_long": "Abonnez-vous à Hikmah Archive Français pour des documentaires authentiques sur la civilisation islamique."
+    },
+    "de": {
+      "language_code": "de",
+      "language_name": "German",
+      "region": "west",
+      "channel_name": "Hikmah Archive Deutsch",
+      "voice": "de-DE-ConradNeural",
+      "voice_fallback": "de-DE-KillianNeural",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_DE",
+      "fb_page_id_env": "FB_PAGE_ID_DE",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_DE",
+      "default_hashtags": ["#HikmahArchive", "#IslamischeGeschichte", "#GoldenesZeitalter", "#Weisheit", "#Wissenschaft"],
+      "cta_short": "Folge Hikmah Archive Deutsch für zeitlose Weisheit und vergessene Geschichte.",
+      "cta_long": "Abonniere Hikmah Archive Deutsch für tiefgehende Dokumentationen über islamische Wissenschaft und Geschichte."
+    },
+    "ja": {
+      "language_code": "ja",
+      "language_name": "Japanese",
+      "region": "asia",
+      "channel_name": "Hikmah Archive 日本語",
+      "voice": "ja-JP-KeitaNeural",
+      "voice_fallback": "ja-JP-NanamiNeural",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_JA",
+      "fb_page_id_env": "FB_PAGE_ID_JA",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_JA",
+      "default_hashtags": ["#HikmahArchive", "#イスラム史", "#黄金時代", "#古代文明", "#知恵"],
+      "cta_short": "Hikmah Archive 日本語をフォローして、忘れられた歴史と知恵を探求しましょう。",
+      "cta_long": "Hikmah Archive 日本語に登録して、イスラム黄金時代の科学と歴史のドキュメンタリーをご覧ください。"
+    },
+    "ko": {
+      "language_code": "ko",
+      "language_name": "Korean",
+      "region": "asia",
+      "channel_name": "Hikmah Archive 한국어",
+      "voice": "ko-KR-InJoonNeural",
+      "voice_fallback": "ko-KR-HyunsuNeural",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_KO",
+      "fb_page_id_env": "FB_PAGE_ID_KO",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_KO",
+      "default_hashtags": ["#HikmahArchive", "#이슬람역사", "#황금기", "#고대문명", "#지혜"],
+      "cta_short": "Hikmah Archive 한국어를 팔로우하고 잊혀진 역사와 지혜를 만나보세요.",
+      "cta_long": "Hikmah Archive 한국어를 구독하고 이슬람 황금기와 위대한 학자들의 이야기를 확인하세요."
+    }
+  }
+}

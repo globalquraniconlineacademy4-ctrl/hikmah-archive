@@ -1,0 +1,38 @@
+name: Hikmah Archive - Facebook Only Upload
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Video format mode"
+        required: true
+        default: "short"
+        type: choice
+        options:
+          - short
+          - medium
+          - deep_dive
+      region:
+        description: "Target region"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - west
+          - asia
+      topic:
+        description: "Optional custom topic"
+        required: false
+        default: ""
+        type: string
+
+jobs:
+  upload-facebook:
+    uses: ./.github/workflows/generate_video.yml
+    with:
+      mode: ${{ inputs.mode }}
+      region: ${{ inputs.region }}
+      platform: facebook
+      topic: ${{ inputs.topic }}
+    secrets: inherit

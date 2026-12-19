@@ -1,0 +1,46 @@
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+token.json
+client_secret.json
+*.pem
+*.key
+
+# Cloudflare Worker build artifacts
+cloudflare_worker/bundle.js
+cloudflare_worker/.wrangler/
+cloudflare_worker/node_modules/
+
+# Temporary, output & media files
+temp/
+output/
+downloads/
+*.mp4
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.wav
+*.ass
+*.srt
+
+# Keep bundled copyright-free ambient SFX and fonts
+!sfx/**/*.wav
+!fonts/*
+!fonts/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

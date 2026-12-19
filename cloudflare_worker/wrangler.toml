@@ -1,0 +1,3 @@
+name = "hikmah-archive-status-bot"
+main = "status_bot_worker.js"
+compatibility_date = "2025-01-01"

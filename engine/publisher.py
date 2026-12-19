@@ -1,0 +1,276 @@
+"""14-Platform Publisher: YouTube Data API v3 + Facebook Graph API v21.0 + Telegram Summary."""
+
+from __future__ import annotations
+
+import os
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Dict, Optional, Tuple
+
+import requests
+from google.auth.transport.requests import Request
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.http import MediaFileUpload
+
+from engine.config import BRAND_NAME, FORMAT_SPECS, get_channels
+
+
+GRAPH_VERSION = "v21.0"
+GRAPH_BASE = f"https://graph.facebook.com/{GRAPH_VERSION}"
+
+
+class Publisher:
+    """Publishes and pre-schedules videos across 7 YouTube channels and 7 Facebook pages."""
+
+    def __init__(self) -> None:
+        self.yt_client_id = os.getenv("YOUTUBE_CLIENT_ID", "").strip()
+        self.yt_client_secret = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
+        self.tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+        self.tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+        self._fb_stagger_index = 0
+
+    def compute_publish_time(self, mode: str) -> datetime:
+        spec = FORMAT_SPECS[mode]
+        return datetime.now(timezone.utc) + timedelta(hours=spec.safety_buffer_hours)
+
+    # ------------------------------------------------------------------
+    # YouTube Data API v3
+    # ------------------------------------------------------------------
+    def _get_youtube_service(self, refresh_token: str):
+        creds = Credentials(
+            token=None,
+            refresh_token=refresh_token,
+            token_uri="https://oauth2.googleapis.com/token",
+            client_id=self.yt_client_id,
+            client_secret=self.yt_client_secret,
+            scopes=["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.readonly"],
+        )
+        creds.refresh(Request())
+        return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+    def publish_youtube(
+        self,
+        lang_code: str,
+        mode: str,
+        video_path: Path,
+        thumb_path: Optional[Path],
+        title: str,
+        description: str,
+        tags: list[str],
+        publish_at: datetime,
+    ) -> Tuple[Optional[str], Optional[str]]:
+        ch = get_channels("all")[lang_code]
+        refresh_token = os.getenv(ch["youtube_token_env"], "").strip()
+        if not refresh_token or not self.yt_client_id or not self.yt_client_secret:
+            print(f"[YouTube:{lang_code}] Missing OAuth credentials; skipping YouTube upload.")
+            return None, None
+
+        service = self._get_youtube_service(refresh_token)
+        spec = FORMAT_SPECS[mode]
+
+        final_title = title[:95]
+        if spec.is_short and "#shorts" not in final_title.lower():
+            if len(final_title) <= 87:
+                final_title = f"{final_title} #Shorts"
+
+        body = {
+            "snippet": {
+                "title": final_title,
+                "description": description[:4900],
+                "tags": tags[:15],
+                "categoryId": "27",  # Education
+                "defaultLanguage": lang_code,
+                "defaultAudioLanguage": lang_code,
+            },
+            "status": {
+                "privacyStatus": "private",
+                "publishAt": publish_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                "selfDeclaredMadeForKids": False,
+            },
+        }
+
+        media = MediaFileUpload(str(video_path), chunksize=8 * 1024 * 1024, resumable=True, mimetype="video/mp4")
+        req = service.videos().insert(part="snippet,status", body=body, media_body=media)
+        response = None
+        while response is None:
+            _, response = req.next_chunk()
+
+        vid_id = response.get("id")
+        if vid_id and thumb_path and thumb_path.exists() and not spec.is_short:
+            try:
+                service.thumbnails().set(
+                    videoId=vid_id,
+                    media_body=MediaFileUpload(str(thumb_path), mimetype="image/jpeg"),
+                ).execute()
+            except Exception as exc:
+                print(f"[YouTube:{lang_code}] Thumbnail upload warning: {exc}")
+
+        url = f"https://www.youtube.com/shorts/{vid_id}" if spec.is_short else f"https://www.youtube.com/watch?v={vid_id}"
+        print(f"[YouTube:{lang_code}] Scheduled: {url} at {body['status']['publishAt']}")
+        return vid_id, url
+
+    # ------------------------------------------------------------------
+    # Facebook Graph API v21.0
+    # ------------------------------------------------------------------
+    def _resolve_fb_schedule(self, desired_dt: datetime) -> Tuple[bool, int]:
+        """Ensure >= 15 min buffer before scheduled_publish_time; add 5-min stagger per page."""
+        staggered = desired_dt + timedelta(minutes=5 * self._fb_stagger_index)
+        self._fb_stagger_index += 1
+        now = datetime.now(timezone.utc)
+        remaining_sec = (staggered - now).total_seconds()
+        if remaining_sec < 15 * 60:
+            # Less than 15 minutes remaining: push +20 min to stay safely schedulable
+            staggered = now + timedelta(minutes=20)
+            return True, int(staggered.timestamp())
+        return True, int(staggered.timestamp())
+
+    def publish_facebook(
+        self,
+        lang_code: str,
+        mode: str,
+        video_path: Path,
+        title: str,
+        description: str,
+        publish_at: datetime,
+    ) -> Tuple[Optional[str], Optional[str]]:
+        ch = get_channels("all")[lang_code]
+        page_id = os.getenv(ch["fb_page_id_env"], "").strip()
+        page_token = os.getenv(ch["fb_token_env"], "").strip()
+        if not page_id or not page_token:
+            print(f"[Facebook:{lang_code}] Missing Page ID or Token; skipping Facebook upload.")
+            return None, None
+
+        spec = FORMAT_SPECS[mode]
+        should_schedule, sched_ts = self._resolve_fb_schedule(publish_at)
+        file_size = video_path.stat().st_size
+
+        if spec.is_short:
+            # Facebook Reels API
+            start_resp = requests.post(
+                f"{GRAPH_BASE}/{page_id}/video_reels",
+                data={"upload_phase": "start", "access_token": page_token},
+                timeout=30,
+            )
+            start_resp.raise_for_status()
+            start_data = start_resp.json()
+            video_id = start_data["video_id"]
+            upload_url = start_data["upload_url"]
+
+            with open(video_path, "rb") as vf:
+                up_resp = requests.post(
+                    upload_url,
+                    headers={
+                        "Authorization": f"OAuth {page_token}",
+                        "offset": "0",
+                        "file_size": str(file_size),
+                    },
+                    data=vf,
+                    timeout=300,
+                )
+                up_resp.raise_for_status()
+
+            finish_payload = {
+                "upload_phase": "finish",
+                "video_id": video_id,
+                "access_token": page_token,
+                "description": f"{title}\n\n{description}"[:2000],
+            }
+            if should_schedule:
+                finish_payload["video_state"] = "SCHEDULED"
+                finish_payload["scheduled_publish_time"] = str(sched_ts)
+            else:
+                finish_payload["video_state"] = "PUBLISHED"
+
+            fin_resp = requests.post(f"{GRAPH_BASE}/{page_id}/video_reels", data=finish_payload, timeout=60)
+            fin_resp.raise_for_status()
+            url = f"https://www.facebook.com/reel/{video_id}"
+            print(f"[Facebook:{lang_code}] Reel scheduled: {url}")
+            return video_id, url
+
+        # Long / Medium: Resumable Video Upload
+        start_resp = requests.post(
+            f"{GRAPH_BASE}/{page_id}/videos",
+            data={
+                "upload_phase": "start",
+                "file_size": str(file_size),
+                "access_token": page_token,
+            },
+            timeout=30,
+        )
+        start_resp.raise_for_status()
+        sdata = start_resp.json()
+        session_id = sdata["upload_session_id"]
+        video_id = sdata["video_id"]
+        start_offset = int(sdata.get("start_offset", 0))
+        end_offset = int(sdata.get("end_offset", file_size))
+
+        with open(video_path, "rb") as vf:
+            while start_offset < file_size:
+                vf.seek(start_offset)
+                chunk = vf.read(max(1, end_offset - start_offset))
+                tr_resp = requests.post(
+                    f"{GRAPH_BASE}/{page_id}/videos",
+                    data={
+                        "upload_phase": "transfer",
+                        "upload_session_id": session_id,
+                        "start_offset": str(start_offset),
+                        "access_token": page_token,
+                    },
+                    files={"video_file_chunk": ("chunk.mp4", chunk, "application/octet-stream")},
+                    timeout=300,
+                )
+                tr_resp.raise_for_status()
+                tdata = tr_resp.json()
+                next_start = int(tdata.get("start_offset", file_size))
+                next_end = int(tdata.get("end_offset", file_size))
+                if next_start == start_offset:
+                    break
+                start_offset, end_offset = next_start, next_end
+
+        fin_payload = {
+            "upload_phase": "finish",
+            "upload_session_id": session_id,
+            "access_token": page_token,
+            "title": title[:250],
+            "description": description[:4500],
+            "published": "false",
+            "scheduled_publish_time": str(sched_ts),
+        }
+        fin_resp = requests.post(f"{GRAPH_BASE}/{page_id}/videos", data=fin_payload, timeout=60)
+        fin_resp.raise_for_status()
+        url = f"https://www.facebook.com/{page_id}/videos/{video_id}"
+        print(f"[Facebook:{lang_code}] Long video scheduled: {url}")
+        return video_id, url
+
+    # ------------------------------------------------------------------
+    # Telegram Notification
+    # ------------------------------------------------------------------
+    def send_telegram_summary(self, run_id: str, mode: str, topic_title: str, results: Dict[str, dict]) -> None:
+        if not self.tg_token or not self.tg_chat_id:
+            return
+        lines = [
+            f"🕌 *{BRAND_NAME} — Run Complete*",
+            f"• *Mode:* `{mode}` | *Run:* `{run_id}`",
+            f"• *Topic:* {topic_title}",
+            "",
+        ]
+        for lang, info in results.items():
+            yt = info.get("youtube_url") or "—"
+            fb = info.get("facebook_url") or "—"
+            lines.append(f"*{lang.upper()}* | YT: {yt} | FB: {fb}")
+
+        try:
+            requests.post(
+                f"https://api.telegram.org/bot{self.tg_token}/sendMessage",
+                json={
+                    "chat_id": self.tg_chat_id,
+                    "text": "\n".join(lines)[:4000],
+                    "parse_mode": "Markdown",
+                    "disable_web_page_preview": True,
+                },
+                timeout=20,
+            )
+        except Exception as exc:
+            print(f"[Telegram] Summary send warning: {exc}")

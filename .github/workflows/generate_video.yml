@@ -1,0 +1,177 @@
+name: Hikmah Archive - Video Factory
+
+on:
+  schedule:
+    # Option 1: Balanced Global & Friday-Focused (5-6h safety buffer before publish)
+    - cron: "20 1 * * *"      # Daily Short #1 (01:20 UTC -> Publish ~07:30 UTC)
+    - cron: "20 13 * * *"     # Daily Short #2 (13:20 UTC -> Publish ~19:30 UTC)
+    - cron: "40 4 * * 2,5"    # Medium-Long Tue & Fri (04:40 UTC -> Publish ~11:00 UTC)
+    - cron: "40 7 * * 0"      # Deep-Dive Long Sun (07:40 UTC -> Publish ~14:00 UTC)
+  workflow_call:
+    inputs:
+      mode:
+        required: false
+        default: "short"
+        type: string
+      region:
+        required: false
+        default: "all"
+        type: string
+      platform:
+        required: false
+        default: "all"
+        type: string
+      topic:
+        required: false
+        default: ""
+        type: string
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Video format mode"
+        required: true
+        default: "short"
+        type: choice
+        options:
+          - short
+          - medium
+          - deep_dive
+      region:
+        description: "Target region"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - west
+          - asia
+      platform:
+        description: "Target platform"
+        required: true
+        default: "all"
+        type: choice
+        options:
+          - all
+          - youtube
+          - facebook
+      topic:
+        description: "Optional custom topic (leave blank for auto AI selection)"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  generate-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check disk space and free SDKs if below 18GB
+        run: |
+          AVAIL_GB=$(df -BG --output=avail / | tail -1 | tr -dc '0-9')
+          echo "Available disk space: ${AVAIL_GB}GB"
+          if [ "$AVAIL_GB" -lt 18 ]; then
+            echo "Freeing runner disk space..."
+            sudo rm -rf /usr/share/dotnet /opt/ghc /usr/local/share/boost /usr/local/lib/android || true
+          fi
+
+      - name: Install FFmpeg and CJK/Latin Fonts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fontconfig fonts-noto-cjk
+          sudo apt-get install -y fonts-montserrat || true
+          fc-cache -fv
+
+      - name: Setup Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Resolve execution mode
+        id: resolve
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ github.event_name }}" = "workflow_call" ]; then
+            echo "mode=${{ inputs.mode }}" >> $GITHUB_OUTPUT
+            echo "region=${{ inputs.region }}" >> $GITHUB_OUTPUT
+            echo "platform=${{ inputs.platform }}" >> $GITHUB_OUTPUT
+            echo "topic=${{ inputs.topic }}" >> $GITHUB_OUTPUT
+          else
+            SCHED="${{ github.event.schedule }}"
+            if [ "$SCHED" = "40 4 * * 2,5" ]; then
+              echo "mode=medium" >> $GITHUB_OUTPUT
+            elif [ "$SCHED" = "40 7 * * 0" ]; then
+              echo "mode=deep_dive" >> $GITHUB_OUTPUT
+            else
+              echo "mode=short" >> $GITHUB_OUTPUT
+            fi
+            echo "region=all" >> $GITHUB_OUTPUT
+            echo "platform=all" >> $GITHUB_OUTPUT
+            echo "topic=" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Run Hikmah Archive Pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ES }}
+          YOUTUBE_REFRESH_TOKEN_PT: ${{ secrets.YOUTUBE_REFRESH_TOKEN_PT }}
+          YOUTUBE_REFRESH_TOKEN_FR: ${{ secrets.YOUTUBE_REFRESH_TOKEN_FR }}
+          YOUTUBE_REFRESH_TOKEN_DE: ${{ secrets.YOUTUBE_REFRESH_TOKEN_DE }}
+          YOUTUBE_REFRESH_TOKEN_JA: ${{ secrets.YOUTUBE_REFRESH_TOKEN_JA }}
+          YOUTUBE_REFRESH_TOKEN_KO: ${{ secrets.YOUTUBE_REFRESH_TOKEN_KO }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_ES: ${{ secrets.FB_PAGE_ID_ES }}
+          FB_PAGE_ACCESS_TOKEN_ES: ${{ secrets.FB_PAGE_ACCESS_TOKEN_ES }}
+          FB_PAGE_ID_PT: ${{ secrets.FB_PAGE_ID_PT }}
+          FB_PAGE_ACCESS_TOKEN_PT: ${{ secrets.FB_PAGE_ACCESS_TOKEN_PT }}
+          FB_PAGE_ID_FR: ${{ secrets.FB_PAGE_ID_FR }}
+          FB_PAGE_ACCESS_TOKEN_FR: ${{ secrets.FB_PAGE_ACCESS_TOKEN_FR }}
+          FB_PAGE_ID_DE: ${{ secrets.FB_PAGE_ID_DE }}
+          FB_PAGE_ACCESS_TOKEN_DE: ${{ secrets.FB_PAGE_ACCESS_TOKEN_DE }}
+          FB_PAGE_ID_JA: ${{ secrets.FB_PAGE_ID_JA }}
+          FB_PAGE_ACCESS_TOKEN_JA: ${{ secrets.FB_PAGE_ACCESS_TOKEN_JA }}
+          FB_PAGE_ID_KO: ${{ secrets.FB_PAGE_ID_KO }}
+          FB_PAGE_ACCESS_TOKEN_KO: ${{ secrets.FB_PAGE_ACCESS_TOKEN_KO }}
+        run: |
+          python main.py \
+            --mode "${{ steps.resolve.outputs.mode }}" \
+            --region "${{ steps.resolve.outputs.region }}" \
+            --platform "${{ steps.resolve.outputs.platform }}" \
+            --topic "${{ steps.resolve.outputs.topic }}"
+
+      - name: Cleanup temp & output directories
+        if: always()
+        run: |
+          rm -rf temp/* output/* || true
+
+      - name: Commit updated local_db.json
+        run: |
+          git config user.name "Hikmah Archive Bot"
+          git config user.email "bot@hikmah-archive.local"
+          git add data/local_db.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(db): update local_db.json after ${{ steps.resolve.outputs.mode }} run [skip ci]"
+            git push
+          fi

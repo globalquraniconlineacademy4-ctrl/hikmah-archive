@@ -1,0 +1,13 @@
+{
+  "dashboard_settings": {
+    "brand": "Hikmah Archive",
+    "active_modes": ["short", "medium", "deep_dive"],
+    "halal_faceless": true,
+    "zero_music": true
+  },
+  "used_topics": [],
+  "used_media_ids": [],
+  "videos": [],
+  "job_locks": {},
+  "activity_logs": []
+}

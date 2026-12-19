@@ -1,0 +1,206 @@
+"""Gemini-powered script generator with anti-duplicate topic engine and 7-language native localization."""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+import time
+from typing import Any, Dict, List, Optional
+
+from google import genai
+from google.genai import types
+
+from engine.config import (
+    BRAND_NAME,
+    FORMAT_SPECS,
+    HALAL_NICHE_CATEGORIES,
+    get_channels,
+)
+
+
+class ScriptGenerator:
+    """Generates historically grounded, Strictly Halal & Faceless scripts in 7 languages."""
+
+    def __init__(self) -> None:
+        api_key = os.getenv("GEMINI_API_KEY", "").strip()
+        if not api_key:
+            raise RuntimeError("GEMINI_API_KEY is missing in environment.")
+        self.client = genai.Client(api_key=api_key)
+        self.model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
+
+    def _call_gemini_json(self, prompt: str, temperature: float = 0.65, retries: int = 3) -> Dict[str, Any]:
+        last_err: Optional[Exception] = None
+        for attempt in range(1, retries + 1):
+            try:
+                resp = self.client.models.generate_content(
+                    model=self.model,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        temperature=temperature,
+                        response_mime_type="application/json",
+                    ),
+                )
+                text = (resp.text or "").strip()
+                if text.startswith("```"):
+                    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL).strip()
+                return json.loads(text)
+            except Exception as exc:
+                last_err = exc
+                print(f"[ScriptGen] Gemini attempt {attempt}/{retries} failed: {exc}")
+                time.sleep(2 * attempt)
+        raise RuntimeError(f"Gemini JSON generation failed after {retries} attempts: {last_err}")
+
+    def generate_master_topic_and_script(
+        self,
+        mode: str,
+        used_topics: List[str],
+        custom_topic: str = "",
+    ) -> Dict[str, Any]:
+        """Generate a unique English master topic, verified historical facts, and scene-by-scene script."""
+        spec = FORMAT_SPECS[mode]
+        forbidden_block = "\n".join(f"- {t}" for t in used_topics[:150]) or "- (none yet)"
+        categories_str = ", ".join(HALAL_NICHE_CATEGORIES)
+
+        topic_instruction = (
+            f"Use this exact requested topic: '{custom_topic}'."
+            if custom_topic.strip()
+            else f"Choose ONE fresh, deeply compelling topic from these categories: {categories_str}."
+        )
+
+        prompt = f"""
+You are the lead historian and scriptwriter for '{BRAND_NAME}', a dignified documentary brand.
+
+MANDATORY RULES (STRICTLY HALAL, FACELESS & ACCURATE):
+1. {topic_instruction}
+2. NEVER repeat or closely overlap any topic in this FORBIDDEN LIST:
+{forbidden_block}
+3. ACCURACY: Use ONLY verified facts from the Qur'an, Sahih Hadith, or established academic/Islamic history (e.g., House of Wisdom, Al-Khwarizmi, Ibn al-Haytham, Fatima al-Fihri, Al-Jazari, Cordoba, Samarkand, Ottoman architecture, etc.). Zero fabricated stories, zero exaggeration, zero clickbait.
+4. STRICTLY FACELESS VISUALS: Every scene's `visual_prompt` MUST depict ONLY inanimate, dignified subjects: Islamic geometric architecture, historic mosques, illuminated Arabic calligraphy, ancient parchment manuscripts, brass astrolabes, desert horizons, starry night skies, mountain passes, courtyards, fountains, or ancient maps.
+   - NEVER include humans, faces, silhouettes of people, animals, birds, horses, statues, or musical instruments in `visual_prompt`.
+   - Use Dark Navy Blue (#0A1128) and Antique Gold (#D4AF37) cinematic lighting cues.
+5. AMBIENT AUDIO: For each scene, pick `ambient_sfx` ONLY from: "wind", "rain", "ocean", "space", "whoosh". (NO music, NO instruments).
+6. LENGTH & STRUCTURE for mode '{mode}':
+   - Target word count: {spec.min_words} to {spec.max_words} words total across narration.
+   - Scene count: {spec.min_scenes} to {spec.max_scenes} scenes.
+   - Tone: Calm, awe-inspiring, scholarly, dignified. Start with a strong, truthful hook in scene 1.
+
+Return strict JSON with this exact schema:
+{{
+  "topic_key": "short-kebab-case-slug",
+  "topic_title": "Clear English Topic Title",
+  "category": "One of {categories_str}",
+  "historical_sources": ["Source 1", "Source 2"],
+  "thumbnail_headline": "3 to 5 punchy words for thumbnail",
+  "thumbnail_prompt": "Cinematic faceless visual prompt in Dark Navy Blue and Antique Gold, no people, no animals, no text",
+  "scenes": [
+    {{
+      "scene_number": 1,
+      "narration": "Narration text for this scene...",
+      "visual_prompt": "Detailed faceless architectural/manuscript/nature scene prompt...",
+      "pixabay_query": "2-3 simple English keywords for faceless stock photo fallback (e.g. islamic architecture mosque)",
+      "ambient_sfx": "wind"
+    }}
+  ]
+}}
+"""
+        data = self._call_gemini_json(prompt, temperature=0.6)
+        if not data.get("scenes"):
+            raise ValueError("Master script returned no scenes.")
+        return data
+
+    def localize_script(self, master: Dict[str, Any], lang_code: str, mode: str) -> Dict[str, Any]:
+        """Natively localize narration, title, description, tags, and thumbnail headline for a target channel."""
+        channels = get_channels("all")
+        ch = channels[lang_code]
+        spec = FORMAT_SPECS[mode]
+
+        if lang_code == "en":
+            meta_prompt = f"""
+Create YouTube & Facebook metadata for '{ch['channel_name']}' in English for this topic: "{master['topic_title']}".
+Category: {master['category']}
+Sources: {", ".join(master.get("historical_sources", []))}
+Mode: {mode} ({'Shorts/Reels' if spec.is_short else 'Long-form documentary'})
+Include CTA: "{ch['cta_short'] if spec.is_short else ch['cta_long']}"
+
+Return strict JSON:
+{{
+  "title": "Dignified, hook-rich title under 90 chars (no clickbait)",
+  "description": "Engaging 2-3 paragraph description citing historical context, CTA, and hashtags",
+  "tags": ["tag1", "tag2", "... up to 12 tags"],
+  "hashtags": {json.dumps(ch["default_hashtags"])},
+  "thumbnail_headline": "{master.get('thumbnail_headline', master['topic_title'][:32])}"
+}}
+"""
+            meta = self._call_gemini_json(meta_prompt, temperature=0.5)
+            return {
+                "language_code": "en",
+                "channel_name": ch["channel_name"],
+                "title": meta["title"],
+                "description": meta["description"],
+                "tags": meta.get("tags", []),
+                "hashtags": meta.get("hashtags", ch["default_hashtags"]),
+                "thumbnail_headline": meta.get("thumbnail_headline", master.get("thumbnail_headline", "")),
+                "scenes": master["scenes"],
+            }
+
+        narrations = [
+            {"scene_number": s["scene_number"], "narration": s["narration"]}
+            for s in master["scenes"]
+        ]
+        loc_prompt = f"""
+You are a native {ch['language_name']} documentary writer for '{ch['channel_name']}'.
+Translate and NATIVELY ADAPT (not robotic literal translation) the following script and metadata into natural, dignified {ch['language_name']}.
+
+RULES:
+- Keep the exact same number of scenes ({len(narrations)}) and preserve all historical facts, Qur'an/Hadith references, and scholarly dignity.
+- Keep narration length proportional so spoken duration matches {spec.min_duration_sec}-{spec.max_duration_sec} seconds.
+- Include CTA naturally in description: "{ch['cta_short'] if spec.is_short else ch['cta_long']}"
+- Generate a short 2-5 word `thumbnail_headline` in {ch['language_name']}.
+
+Master Title: {master['topic_title']}
+Master Thumbnail Headline: {master.get('thumbnail_headline', '')}
+Master Scenes JSON:
+{json.dumps(narrations, ensure_ascii=False)}
+
+Return strict JSON:
+{{
+  "title": "Native hook-rich title in {ch['language_name']} under 90 chars",
+  "description": "Native 2-3 paragraph description with CTA and hashtags",
+  "tags": ["native tag 1", "native tag 2", "... up to 12"],
+  "hashtags": ["#HikmahArchive", "... 5 native hashtags"],
+  "thumbnail_headline": "2-5 punchy words in {ch['language_name']}",
+  "scenes": [
+    {{
+      "scene_number": 1,
+      "narration": "Native {ch['language_name']} narration..."
+    }}
+  ]
+}}
+"""
+        loc = self._call_gemini_json(loc_prompt, temperature=0.55)
+        loc_map = {int(s["scene_number"]): s["narration"] for s in loc.get("scenes", []) if "scene_number" in s}
+
+        merged_scenes = []
+        for idx, orig in enumerate(master["scenes"], start=1):
+            sn = int(orig.get("scene_number", idx))
+            merged_scenes.append(
+                {
+                    "scene_number": sn,
+                    "narration": loc_map.get(sn, orig["narration"]),
+                    "visual_prompt": orig["visual_prompt"],
+                    "pixabay_query": orig.get("pixabay_query", "islamic architecture mosque"),
+                    "ambient_sfx": orig.get("ambient_sfx", "wind"),
+                }
+            )
+
+        return {
+            "language_code": lang_code,
+            "channel_name": ch["channel_name"],
+            "title": loc.get("title", master["topic_title"]),
+            "description": loc.get("description", ""),
+            "tags": loc.get("tags", []),
+            "hashtags": loc.get("hashtags", ch["default_hashtags"]),
+            "thumbnail_headline": loc.get("thumbnail_headline", master.get("thumbnail_headline", "")),
+            "scenes": merged_scenes,
+        }

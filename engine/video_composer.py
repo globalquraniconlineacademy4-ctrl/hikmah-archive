@@ -1,0 +1,167 @@
+"""FFmpeg video composer with 4 Ken Burns zoompan presets, per-language variation, watermark, and ASS burn-in."""
+
+from __future__ import annotations
+
+import subprocess
+from pathlib import Path
+from typing import Dict, List
+
+from engine.config import FORMAT_SPECS, WATERMARK_TEXT, resolve_font_for_language
+
+
+KEN_BURNS_PRESETS = [
+    # 0: Smooth center zoom-in
+    "zoompan=z='min(zoom+0.0008,1.16)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}",
+    # 1: Gentle zoom-out from 1.15
+    "zoompan=z='if(lte(zoom,1.0),1.15,max(1.0,zoom-0.0007))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}",
+    # 2: Slow pan left-to-right with subtle zoom
+    "zoompan=z='1.10':x='(iw-iw/zoom)*on/{frames}':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}",
+    # 3: Slow pan top-to-bottom with subtle zoom
+    "zoompan=z='1.10':x='iw/2-(iw/zoom/2)':y='(ih-ih/zoom)*on/{frames}':d={frames}:s={w}x{h}:fps={fps}",
+]
+
+
+class VideoComposer:
+    """Renders final MP4 with Ken Burns motion, watermark, ASS subtitles, and -14 LUFS audio."""
+
+    def compose_video(
+        self,
+        lang_code: str,
+        mode: str,
+        scene_visuals: Dict[int, Path],
+        scene_timings: List[Dict],
+        mixed_audio: Path,
+        ass_path: Path,
+        out_mp4: Path,
+        work_dir: Path,
+    ) -> Path:
+        spec = FORMAT_SPECS[mode]
+        out_mp4.parent.mkdir(parents=True, exist_ok=True)
+        clips_dir = work_dir / f"clips_{lang_code}"
+        clips_dir.mkdir(parents=True, exist_ok=True)
+
+        lang_offset = sum(ord(c) for c in lang_code) % len(KEN_BURNS_PRESETS)
+        clip_paths: List[Path] = []
+
+        for idx, timing in enumerate(scene_timings):
+            sn = int(timing["scene_number"])
+            dur = max(1.0, float(timing["duration_sec"]))
+            frames = max(spec.fps, int(round(dur * spec.fps)))
+            img_path = scene_visuals[sn]
+            preset_idx = (idx + lang_offset) % len(KEN_BURNS_PRESETS)
+            zp = KEN_BURNS_PRESETS[preset_idx].format(
+                frames=frames,
+                w=spec.width,
+                h=spec.height,
+                fps=spec.fps,
+            )
+
+            clip_path = clips_dir / f"clip_{sn:03d}.mp4"
+            subprocess.run(
+                [
+                    "ffmpeg",
+                    "-y",
+                    "-loop",
+                    "1",
+                    "-i",
+                    str(img_path),
+                    "-vf",
+                    f"scale={spec.width * 2}:{spec.height * 2}:force_original_aspect_ratio=increase,"
+                    f"crop={spec.width * 2}:{spec.height * 2},{zp},format=yuv420p",
+                    "-t",
+                    f"{dur:.3f}",
+                    "-r",
+                    str(spec.fps),
+                    "-c:v",
+                    "libx264",
+                    "-preset",
+                    "veryfast",
+                    "-crf",
+                    "21",
+                    "-an",
+                    str(clip_path),
+                ],
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+            clip_paths.append(clip_path)
+
+        concat_txt = clips_dir / "concat.txt"
+        with open(concat_txt, "w", encoding="utf-8") as f:
+            for cp in clip_paths:
+                safe_p = str(cp.resolve()).replace("'", "'\\''")
+                f.write(f"file '{safe_p}'\n")
+
+        raw_video = clips_dir / f"raw_{lang_code}.mp4"
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-f",
+                "concat",
+                "-safe",
+                "0",
+                "-i",
+                str(concat_txt),
+                "-c",
+                "copy",
+                str(raw_video),
+            ],
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+
+        # Escape paths for FFmpeg subtitles/drawtext filter on Windows & Linux
+        ass_escaped = str(ass_path.resolve()).replace("\\", "/").replace(":", "\\:")
+        font_info = resolve_font_for_language("en", bold=True)
+        wm_font = font_info["path"]
+        wm_font_arg = f":fontfile='{wm_font.replace(chr(92), '/').replace(':', chr(92) + ':')}'" if wm_font else ""
+        wm_y = "h-120" if spec.is_short else "44"
+        wm_x = "w-tw-48"
+
+        vf_chain = (
+            f"subtitles='{ass_escaped}',"
+            f"drawtext=text='{WATERMARK_TEXT}'{wm_font_arg}:fontsize=30:"
+            f"fontcolor=0xD4AF37@0.72:x={wm_x}:y={wm_y}:shadowcolor=0x0A1128@0.8:shadowx=2:shadowy=2"
+        )
+
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-i",
+                str(raw_video),
+                "-i",
+                str(mixed_audio),
+                "-vf",
+                vf_chain,
+                "-c:v",
+                "libx264",
+                "-preset",
+                "medium",
+                "-crf",
+                "20",
+                "-pix_fmt",
+                "yuv420p",
+                "-c:a",
+                "aac",
+                "-b:a",
+                "192k",
+                "-shortest",
+                "-movflags",
+                "+faststart",
+                str(out_mp4),
+            ],
+            check=True,
+            stdout=subprocess.DEVNULL,
+            stderr=subprocess.DEVNULL,
+        )
+
+        # Cleanup intermediate clip files immediately to save runner disk space
+        for cp in clip_paths:
+            cp.unlink(missing_ok=True)
+        raw_video.unlink(missing_ok=True)
+        concat_txt.unlink(missing_ok=True)
+        return out_mp4
