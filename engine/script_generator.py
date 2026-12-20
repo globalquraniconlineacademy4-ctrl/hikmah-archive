@@ -175,8 +175,8 @@ Return strict JSON:
   "title": "Native hook-rich title in {ch['language_name']} under 90 chars",
   "hook_banner": "4 to 6 word curiosity hook in {ch['language_name']} for top of video",
   "description": "Native 2-3 paragraph description with CTA and hashtags",
-  "tags": ["native tag 1", "native tag 2", "... up to 12"],
-  "hashtags": ["#HikmahArchive", "... 5 native hashtags"],
+  "tags": ["high-search native tag 1 in {ch['language_name']}", "native tag 2", "... up to 15 local SEO tags"],
+  "hashtags": ["#HikmahArchive", "4 high-reach NATIVE {ch['language_name']} hashtags (in {ch['language_name']} script, NOT English) tailored to {ch['language_name']} audiences"],
   "thumbnail_headline": "2-5 punchy words in {ch['language_name']}",
   "scenes": [
     {{
