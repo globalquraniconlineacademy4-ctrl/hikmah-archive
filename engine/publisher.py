@@ -32,10 +32,41 @@ class Publisher:
         self.tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
         self.tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
-    def compute_publish_time(self, mode: str, lang_code: str = "en") -> datetime:
-        spec = FORMAT_SPECS[mode]
+    def compute_base_publish_time(self, mode: str) -> datetime:
+        """Compute the fixed UTC publish slot (BST-aligned) with near-slot/overdue fallback."""
+        now = datetime.now(timezone.utc)
+        today = now.date()
+
+        if mode == "short":
+            candidates = [
+                datetime(today.year, today.month, today.day, 7, 20, tzinfo=timezone.utc),
+                datetime(today.year, today.month, today.day, 19, 20, tzinfo=timezone.utc),
+                datetime(today.year, today.month, today.day, 7, 20, tzinfo=timezone.utc) + timedelta(days=1),
+            ]
+            # Pick the nearest slot that is either upcoming or recently passed (within 2h)
+            target_slot = min(
+                [c for c in candidates if c >= now - timedelta(hours=2)],
+                key=lambda c: abs((c - now).total_seconds()),
+            )
+        elif mode == "medium":
+            target_slot = datetime(today.year, today.month, today.day, 10, 40, tzinfo=timezone.utc)
+        else:  # deep_dive
+            target_slot = datetime(today.year, today.month, today.day, 13, 40, tzinfo=timezone.utc)
+
+        # If fixed slot is >= 20 min ahead, lock onto exact fixed slot; otherwise fallback to nearby +20m
+        if target_slot >= now + timedelta(minutes=20):
+            return target_slot
+
+        fallback = now + timedelta(minutes=20)
+        rem = fallback.minute % 5
+        if rem:
+            fallback += timedelta(minutes=(5 - rem))
+        return fallback.replace(second=0, microsecond=0)
+
+    def compute_publish_time(self, mode: str, lang_code: str = "en", base_slot: Optional[datetime] = None) -> datetime:
+        base = base_slot or self.compute_base_publish_time(mode)
         stagger_idx = LANG_STAGGER_ORDER.index(lang_code) if lang_code in LANG_STAGGER_ORDER else 0
-        return datetime.now(timezone.utc) + timedelta(hours=spec.safety_buffer_hours, minutes=5 * stagger_idx)
+        return base + timedelta(minutes=5 * stagger_idx)
 
     # ------------------------------------------------------------------
     # YouTube Data API v3

@@ -194,7 +194,7 @@ class VideoFactoryPipeline:
             )
 
             channels = get_channels(region)
-            base_publish_at = self.publisher.compute_publish_time(mode, "en")
+            base_publish_at = self.publisher.compute_base_publish_time(mode)
             max_workers = int(os.getenv("PIPELINE_WORKERS", "3"))
 
             with ThreadPoolExecutor(max_workers=max_workers) as pool:
@@ -209,7 +209,7 @@ class VideoFactoryPipeline:
                         work_dir,
                         run_id,
                         target_platform,
-                        self.publisher.compute_publish_time(mode, lang),
+                        self.publisher.compute_publish_time(mode, lang, base_slot=base_publish_at),
                     ): lang
                     for lang in channels.keys()
                 }
