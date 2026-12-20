@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import html
 import os
+import re
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -104,11 +105,37 @@ class Publisher:
             return result[:max_len]
         return clean_title[:max_len]
 
-    def _append_hashtags_to_description(self, description: str, hashtags: list[str], max_len: int = 4900) -> str:
-        norm_tags = [t if t.startswith("#") else f"#{t}" for t in (hashtags or []) if t.strip()]
-        tag_line = " ".join(dict.fromkeys(norm_tags))
+    def _append_hashtags_to_description(
+        self,
+        description: str,
+        hashtags: list[str],
+        max_len: int = 4900,
+        exclude_shorts: bool = False,
+    ) -> str:
+        seen: set[str] = set()
+        clean_tags: list[str] = []
+        for t in hashtags or []:
+            tag = t.strip()
+            if not tag:
+                continue
+            if not tag.startswith("#"):
+                tag = f"#{tag}"
+            low = tag.lower()
+            if exclude_shorts and low in ("#shorts", "#short"):
+                continue
+            if low not in seen:
+                seen.add(low)
+                clean_tags.append(tag)
+
         desc = (description or "").strip()
-        if tag_line and tag_line.lower() not in desc.lower():
+        if exclude_shorts:
+            desc = re.sub(r"(?i)(?:^|\s)#shorts?\b", "", desc).strip()
+
+        # Remove any hashtags already at the bottom or inline that duplicate our clean_tags, or only append missing ones
+        existing_in_desc = {m.lower() for m in re.findall(r"#[^\s#]+", desc)}
+        missing_tags = [t for t in clean_tags if t.lower() not in existing_in_desc]
+        if missing_tags:
+            tag_line = " ".join(missing_tags)
             desc = f"{desc}\n\n{tag_line}" if desc else tag_line
         return desc[:max_len]
 
@@ -205,8 +232,14 @@ class Publisher:
 
         spec = FORMAT_SPECS[mode]
         merged_tags = hashtags or ch.get("default_hashtags", [])
-        fb_title = self._format_title_with_hashtags(title, merged_tags, is_short=True, max_len=220) if spec.is_short else title[:250]
-        fb_desc = self._append_hashtags_to_description(description, merged_tags, max_len=4500)
+        # Facebook: never include #Shorts and never duplicate hashtags in title
+        fb_title = re.sub(r"(?i)#shorts?\b", "", title or "").strip()[:250]
+        fb_desc = self._append_hashtags_to_description(
+            description,
+            merged_tags,
+            max_len=4500,
+            exclude_shorts=True,
+        )
         should_schedule, sched_ts = self._resolve_fb_schedule(publish_at)
         file_size = video_path.stat().st_size
 
