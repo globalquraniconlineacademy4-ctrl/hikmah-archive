@@ -26,6 +26,11 @@ def main() -> None:
         default=os.getenv("TARGET_PLATFORM", "all"),
     )
     parser.add_argument(
+        "--slot",
+        choices=["", "short_1", "short_2", "long"],
+        default=os.getenv("PUBLISH_SLOT", ""),
+    )
+    parser.add_argument(
         "--topic",
         default=os.getenv("CUSTOM_TOPIC", ""),
     )
@@ -37,6 +42,7 @@ def main() -> None:
         region=args.region,
         custom_topic=args.topic,
         target_platform=args.platform,
+        slot=args.slot,
     )
 
 

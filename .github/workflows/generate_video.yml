@@ -2,11 +2,11 @@ name: Hikmah Archive - Video Factory
 
 on:
   schedule:
-    # Option 1: Balanced Global & Friday-Focused (5-6h safety buffer before publish)
-    - cron: "20 1 * * *"      # Daily Short #1 (01:20 UTC -> Publish ~07:30 UTC)
-    - cron: "20 13 * * *"     # Daily Short #2 (13:20 UTC -> Publish ~19:30 UTC)
-    - cron: "40 4 * * 2,5"    # Medium-Long Tue & Fri (04:40 UTC -> Publish ~11:00 UTC)
-    - cron: "40 7 * * 0"      # Deep-Dive Long Sun (07:40 UTC -> Publish ~14:00 UTC)
+    # 3 Render Batches (BST = UTC+6) -> Auto-DST IANA Native Publish Times
+    - cron: "30 21 * * *"     # Batch 1: Daily Short #1 (03:30 AM BST)
+    - cron: "0 3 * * 1,5,6"   # Batch 2a: Medium Long Mon/Fri/Sat (09:00 AM BST)
+    - cron: "0 3 * * 3"       # Batch 2b: Deep-Dive Long Wed (09:00 AM BST)
+    - cron: "0 6 * * *"       # Batch 3: Daily Short #2 (12:00 PM BST)
   workflow_call:
     inputs:
       mode:
@@ -104,17 +104,24 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ github.event_name }}" = "workflow_call" ]; then
             echo "mode=${{ inputs.mode }}" >> $GITHUB_OUTPUT
+            echo "slot=" >> $GITHUB_OUTPUT
             echo "region=${{ inputs.region }}" >> $GITHUB_OUTPUT
             echo "platform=${{ inputs.platform }}" >> $GITHUB_OUTPUT
             echo "topic=${{ inputs.topic }}" >> $GITHUB_OUTPUT
           else
             SCHED="${{ github.event.schedule }}"
-            if [ "$SCHED" = "40 4 * * 2,5" ]; then
+            if [ "$SCHED" = "0 3 * * 1,5,6" ]; then
               echo "mode=medium" >> $GITHUB_OUTPUT
-            elif [ "$SCHED" = "40 7 * * 0" ]; then
+              echo "slot=long" >> $GITHUB_OUTPUT
+            elif [ "$SCHED" = "0 3 * * 3" ]; then
               echo "mode=deep_dive" >> $GITHUB_OUTPUT
+              echo "slot=long" >> $GITHUB_OUTPUT
+            elif [ "$SCHED" = "0 6 * * *" ]; then
+              echo "mode=short" >> $GITHUB_OUTPUT
+              echo "slot=short_2" >> $GITHUB_OUTPUT
             else
               echo "mode=short" >> $GITHUB_OUTPUT
+              echo "slot=short_1" >> $GITHUB_OUTPUT
             fi
             echo "region=all" >> $GITHUB_OUTPUT
             echo "platform=all" >> $GITHUB_OUTPUT
@@ -157,6 +164,7 @@ jobs:
         run: |
           python main.py \
             --mode "${{ steps.resolve.outputs.mode }}" \
+            --slot "${{ steps.resolve.outputs.slot }}" \
             --region "${{ steps.resolve.outputs.region }}" \
             --platform "${{ steps.resolve.outputs.platform }}" \
             --topic "${{ steps.resolve.outputs.topic }}"

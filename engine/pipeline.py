@@ -140,6 +140,24 @@ class VideoFactoryPipeline:
             }
         )
 
+        # Enqueue for Auto First Comment (will be deleted once YT & FB are commented)
+        if yt_id or fb_id:
+            with self.db._lock:
+                local = self.db._read_local()
+                q = local.setdefault("pending_first_comments", [])
+                q.append(
+                    {
+                        "language_code": lang_code,
+                        "topic_key": master["topic_key"],
+                        "title": loc["title"],
+                        "youtube_video_id": yt_id,
+                        "youtube_publish_at": publish_at.isoformat() if yt_id else None,
+                        "facebook_video_id": fb_id,
+                        "facebook_publish_at": publish_at.isoformat() if fb_id else None,
+                    }
+                )
+                self.db._write_local(local)
+
         # Clean up large rendered MP4 & temp files after upload
         out_mp4.unlink(missing_ok=True)
         thumb_out.unlink(missing_ok=True)
@@ -149,6 +167,7 @@ class VideoFactoryPipeline:
             "language_code": lang_code,
             "title": loc["title"],
             "duration_sec": voice_res["duration_sec"],
+            "publish_at": publish_at,
             "youtube_id": yt_id,
             "youtube_url": yt_url,
             "facebook_id": fb_id,
@@ -161,6 +180,7 @@ class VideoFactoryPipeline:
         region: str = "all",
         custom_topic: str = "",
         target_platform: str = "all",
+        slot: str = "",
     ) -> Dict[str, dict]:
         run_id = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S") + "_" + uuid.uuid4().hex[:6]
         lock_key = f"hikmah_{mode}_{region}"
@@ -194,7 +214,6 @@ class VideoFactoryPipeline:
             )
 
             channels = get_channels(region)
-            base_publish_at = self.publisher.compute_base_publish_time(mode)
             max_workers = int(os.getenv("PIPELINE_WORKERS", "3"))
 
             with ThreadPoolExecutor(max_workers=max_workers) as pool:
@@ -209,7 +228,7 @@ class VideoFactoryPipeline:
                         work_dir,
                         run_id,
                         target_platform,
-                        self.publisher.compute_publish_time(mode, lang, base_slot=base_publish_at),
+                        self.publisher.compute_publish_time(mode, lang, slot_name=slot),
                     ): lang
                     for lang in channels.keys()
                 }
@@ -229,7 +248,7 @@ class VideoFactoryPipeline:
                 mode,
                 master["topic_title"],
                 results,
-                base_publish_at=base_publish_at,
+                slot_name=slot,
                 master_title=en_title,
                 avg_duration_sec=avg_dur,
             )

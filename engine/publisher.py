@@ -9,6 +9,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict, Optional, Tuple
+from zoneinfo import ZoneInfo
 
 import requests
 from google.auth.transport.requests import Request
@@ -16,12 +17,12 @@ from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 from googleapiclient.http import MediaFileUpload
 
-from engine.config import BRAND_NAME, FORMAT_SPECS, get_channels
+from engine.config import BRAND_NAME, FORMAT_SPECS, NATIVE_PUBLISH_SLOTS, get_channels
 
 
 GRAPH_VERSION = "v21.0"
 GRAPH_BASE = f"https://graph.facebook.com/{GRAPH_VERSION}"
-LANG_STAGGER_ORDER = ["en", "es", "de", "fr", "pt", "ja", "ko"]
+LANG_DISPLAY_ORDER = ["ja", "ko", "de", "fr", "es", "pt", "en"]
 
 
 class Publisher:
@@ -33,41 +34,36 @@ class Publisher:
         self.tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
         self.tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 
-    def compute_base_publish_time(self, mode: str) -> datetime:
-        """Compute the fixed UTC publish slot (BST-aligned) with near-slot/overdue fallback."""
-        now = datetime.now(timezone.utc)
-        today = now.date()
+    def resolve_slot_name(self, mode: str, slot: str = "") -> str:
+        if slot in ("short_1", "short_2", "long"):
+            return slot
+        if mode in ("medium", "deep_dive"):
+            return "long"
+        # Auto-pick based on current BST hour: 03:30 AM BST (~21:30 UTC) -> short_1; 12:00 PM BST (~06:00 UTC) -> short_2
+        bst_hour = (datetime.now(timezone.utc) + timedelta(hours=6)).hour
+        return "short_1" if bst_hour < 9 else "short_2"
 
-        if mode == "short":
-            candidates = [
-                datetime(today.year, today.month, today.day, 7, 20, tzinfo=timezone.utc),
-                datetime(today.year, today.month, today.day, 19, 20, tzinfo=timezone.utc),
-                datetime(today.year, today.month, today.day, 7, 20, tzinfo=timezone.utc) + timedelta(days=1),
-            ]
-            # Pick the nearest slot that is either upcoming or recently passed (within 2h)
-            target_slot = min(
-                [c for c in candidates if c >= now - timedelta(hours=2)],
-                key=lambda c: abs((c - now).total_seconds()),
-            )
-        elif mode == "medium":
-            target_slot = datetime(today.year, today.month, today.day, 10, 40, tzinfo=timezone.utc)
-        else:  # deep_dive
-            target_slot = datetime(today.year, today.month, today.day, 13, 40, tzinfo=timezone.utc)
+    def compute_publish_time(
+        self,
+        mode: str,
+        lang_code: str = "en",
+        slot_name: str = "",
+    ) -> datetime:
+        """Compute exact IANA timezone Auto-DST publish time converted to UTC (advancing +1 day if passed/too close)."""
+        resolved_slot = self.resolve_slot_name(mode, slot_name)
+        cfg = NATIVE_PUBLISH_SLOTS.get(lang_code, NATIVE_PUBLISH_SLOTS["en"])
+        tz = ZoneInfo(str(cfg["tz"]))
+        hh, mm = cfg[resolved_slot]  # type: ignore[misc]
 
-        # If fixed slot is >= 20 min ahead, lock onto exact fixed slot; otherwise fallback to nearby +20m
-        if target_slot >= now + timedelta(minutes=20):
-            return target_slot
+        now_utc = datetime.now(timezone.utc)
+        now_local = now_utc.astimezone(tz)
+        target_local = datetime(now_local.year, now_local.month, now_local.day, hh, mm, tzinfo=tz)
 
-        fallback = now + timedelta(minutes=20)
-        rem = fallback.minute % 5
-        if rem:
-            fallback += timedelta(minutes=(5 - rem))
-        return fallback.replace(second=0, microsecond=0)
+        # If today's slot is already past or < 25 min away, safely schedule for tomorrow's exact slot
+        if target_local.astimezone(timezone.utc) < now_utc + timedelta(minutes=25):
+            target_local = target_local + timedelta(days=1)
 
-    def compute_publish_time(self, mode: str, lang_code: str = "en", base_slot: Optional[datetime] = None) -> datetime:
-        base = base_slot or self.compute_base_publish_time(mode)
-        stagger_idx = LANG_STAGGER_ORDER.index(lang_code) if lang_code in LANG_STAGGER_ORDER else 0
-        return base + timedelta(minutes=5 * stagger_idx)
+        return target_local.astimezone(timezone.utc)
 
     # ------------------------------------------------------------------
     # YouTube Data API v3
@@ -350,34 +346,45 @@ class Publisher:
         mode: str,
         topic_title: str,
         results: Dict[str, dict],
-        base_publish_at: Optional[datetime] = None,
+        slot_name: str = "",
         master_title: str = "",
         avg_duration_sec: float = 0.0,
     ) -> None:
         if not self.tg_token or not self.tg_chat_id:
             return
-        launch_utc = base_publish_at or datetime.now(timezone.utc)
-        launch_bst = launch_utc + timedelta(hours=6)
-        launch_str = f"{launch_bst.strftime('%I:%M %p')} BST ({launch_utc.strftime('%H:%M')} UTC)"
+        resolved_slot = self.resolve_slot_name(mode, slot_name)
+        batch_labels = {
+            "short_1": "Batch 1 — Short #1",
+            "long": f"Batch 2 — {'Deep-Dive' if mode == 'deep_dive' else 'Medium'} Long",
+            "short_2": "Batch 3 — Short #2",
+        }
         title_display = master_title or topic_title
         dur_display = f"{avg_duration_sec:.1f}s" if avg_duration_sec else mode
 
         lines = [
-            "⏰ PRE-SCHEDULED (ALL) READY!",
-            f"🎯 Launch: {launch_str} (+5m stagger/lang)",
-            f"✨ {len(results)} Channels Locked & Subtitled!",
+            f"⏰ PRE-SCHEDULED ({batch_labels.get(resolved_slot, mode)}) READY!",
+            f"✨ {len(results)} Channels Locked & Subtitled (Auto-DST Native Times)",
             "",
             f"📌 Title: {title_display}",
             f"⏱️ Duration: {dur_display}",
             f"🏷️ Topic: {topic_title}",
             "",
         ]
-        ordered_langs = [l for l in LANG_STAGGER_ORDER if l in results] + [l for l in results if l not in LANG_STAGGER_ORDER]
+        bst_tz = ZoneInfo("Asia/Dhaka")
+        ordered_langs = [l for l in LANG_DISPLAY_ORDER if l in results] + [l for l in results if l not in LANG_DISPLAY_ORDER]
         for lang in ordered_langs:
             info = results[lang]
             yt = info.get("youtube_url") or "—"
             fb = info.get("facebook_url") or "—"
-            lines.append(f"🌐 [{lang.upper()}]:")
+            pub_utc: Optional[datetime] = info.get("publish_at")
+            if pub_utc:
+                local_tz = ZoneInfo(str(NATIVE_PUBLISH_SLOTS[lang]["tz"]))
+                loc_str = pub_utc.astimezone(local_tz).strftime("%I:%M %p %Z")
+                bst_str = pub_utc.astimezone(bst_tz).strftime("%I:%M %p BST")
+                time_label = f"{loc_str} / {bst_str}"
+            else:
+                time_label = "—"
+            lines.append(f"🌐 [{lang.upper()}] ({time_label}):")
             lines.append(f"  🔴 YouTube: {yt}")
             lines.append(f"  🔵 Facebook: {fb}")
             lines.append("")

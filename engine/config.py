@@ -53,6 +53,18 @@ FORBIDDEN_VISUAL_TERMS = [
 ]
 
 
+# Country-Native Fixed Publish Schedule (IANA Timezones -> Auto-DST)
+NATIVE_PUBLISH_SLOTS: Dict[str, Dict[str, object]] = {
+    "ja": {"tz": "Asia/Tokyo", "short_1": (12, 30), "long": (18, 0), "short_2": (21, 0)},
+    "ko": {"tz": "Asia/Seoul", "short_1": (13, 0), "long": (18, 30), "short_2": (21, 30)},
+    "de": {"tz": "Europe/Berlin", "short_1": (13, 0), "long": (17, 0), "short_2": (21, 0)},
+    "fr": {"tz": "Europe/Paris", "short_1": (13, 30), "long": (17, 30), "short_2": (21, 30)},
+    "es": {"tz": "America/Mexico_City", "short_1": (6, 30), "long": (14, 30), "short_2": (18, 30)},
+    "pt": {"tz": "America/Sao_Paulo", "short_1": (10, 0), "long": (18, 0), "short_2": (21, 30)},
+    "en": {"tz": "America/New_York", "short_1": (14, 0), "long": (18, 0), "short_2": (21, 0)},
+}
+
+
 @dataclass(frozen=True)
 class FormatSpec:
     mode: str
