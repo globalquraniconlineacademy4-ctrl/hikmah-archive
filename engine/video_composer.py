@@ -11,9 +11,9 @@ from engine.config import BASE_DIR, FORMAT_SPECS, WATERMARK_TEXT, resolve_font_f
 
 KEN_BURNS_PRESETS = [
     # 0: Smooth center zoom-in
-    "zoompan=z='min(zoom+0.0008,1.16)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}",
+    "zoompan=z='min(zoom+{zstep_in},1.16)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}",
     # 1: Gentle zoom-out from 1.15
-    "zoompan=z='if(lte(zoom,1.0),1.15,max(1.0,zoom-0.0007))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}",
+    "zoompan=z='if(lte(zoom,1.0),1.15,max(1.0,zoom-{zstep_out}))':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}",
     # 2: Slow pan left-to-right with subtle zoom
     "zoompan=z='1.10':x='(iw-iw/zoom)*on/{frames}':y='ih/2-(ih/zoom/2)':d={frames}:s={w}x{h}:fps={fps}",
     # 3: Slow pan top-to-bottom with subtle zoom
@@ -52,11 +52,15 @@ class VideoComposer:
             frames = max(spec.fps, int(round(clip_dur * spec.fps)))
             img_path = scene_visuals[sn]
             preset_idx = (idx + lang_offset) % len(KEN_BURNS_PRESETS)
+            zstep_in = f"{0.0008 * 30.0 / spec.fps:.6f}"
+            zstep_out = f"{0.0007 * 30.0 / spec.fps:.6f}"
             zp = KEN_BURNS_PRESETS[preset_idx].format(
                 frames=frames,
                 w=spec.width,
                 h=spec.height,
                 fps=spec.fps,
+                zstep_in=zstep_in,
+                zstep_out=zstep_out,
             )
 
             fade_filter = ""
