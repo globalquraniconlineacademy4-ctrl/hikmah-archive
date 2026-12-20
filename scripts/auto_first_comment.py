@@ -1,11 +1,10 @@
-"""Duplicate-free 7-language Auto First Comment poster for YouTube & Facebook."""
+"""Duplicate-free 7-language Auto First Comment poster for YouTube & Facebook (DB + 48h live catch-up)."""
 
 from __future__ import annotations
 
-import json
 import os
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from typing import Dict, List, Set
 
 import requests
@@ -15,7 +14,7 @@ from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 
-from engine.config import BASE_DIR, LOCAL_DB_PATH, get_channels
+from engine.config import get_channels
 from engine.db import DatabaseManager
 
 
@@ -58,22 +57,39 @@ def _generate_first_comment(lang_code: str, title: str, topic_key: str) -> str:
     return FALLBACK_COMMENTS.get(lang_code, FALLBACK_COMMENTS["en"])
 
 
-def _post_youtube_comment(lang_code: str, ch: dict, video_id: str, comment_text: str) -> bool:
+def _get_yt_service(ch: dict):
     cid = os.getenv("YOUTUBE_CLIENT_ID", "").strip()
     csec = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
     rt = os.getenv(ch["youtube_token_env"], "").strip()
-    if not (cid and csec and rt and video_id):
+    if not (cid and csec and rt):
+        return None
+    creds = Credentials(
+        None,
+        refresh_token=rt,
+        token_uri="https://oauth2.googleapis.com/token",
+        client_id=cid,
+        client_secret=csec,
+    )
+    creds.refresh(Request())
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def _post_youtube_comment(lang_code: str, yt, video_id: str, comment_text: str) -> bool:
+    if not (yt and video_id):
         return False
     try:
-        creds = Credentials(
-            None,
-            refresh_token=rt,
-            token_uri="https://oauth2.googleapis.com/token",
-            client_id=cid,
-            client_secret=csec,
-        )
-        creds.refresh(Request())
-        yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+        # Check if any comment already exists from the channel owner to prevent duplicates
+        existing = yt.commentThreads().list(part="snippet", videoId=video_id, maxResults=5).execute()
+        if existing.get("items"):
+            # If comments already exist and we missed recording locally, check if top comment is ours
+            ch_res = yt.channels().list(part="id", mine=True).execute()
+            my_cid = (ch_res.get("items") or [{}])[0].get("id")
+            for item in existing["items"]:
+                author_cid = item["snippet"]["topLevelComment"]["snippet"].get("authorChannelId", {}).get("value")
+                if my_cid and author_cid == my_cid:
+                    print(f"[FirstComment:YT:{lang_code}] Already commented on {video_id}; marking synced.")
+                    return True
+
         yt.commentThreads().insert(
             part="snippet",
             body={
@@ -109,14 +125,13 @@ def _post_facebook_comment(lang_code: str, ch: dict, video_id: str, comment_text
     return False
 
 
-def _is_due(iso_ts: str, now: datetime) -> bool:
+def _parse_dt(iso_ts: str) -> datetime | None:
     if not iso_ts:
-        return False
+        return None
     try:
-        dt = datetime.fromisoformat(iso_ts.replace("Z", "+00:00"))
-        return now >= dt
+        return datetime.fromisoformat(iso_ts.replace("Z", "+00:00"))
     except Exception:
-        return False
+        return None
 
 
 def main() -> None:
@@ -137,10 +152,18 @@ def main() -> None:
             print(f"[FirstComment] Supabase read fallback: {exc}")
 
     now = datetime.now(timezone.utc)
+    cutoff_48h = now - timedelta(hours=48)
     channels = get_channels("all")
+    yt_services: Dict[str, object] = {}
     comment_cache: Dict[tuple, str] = {}
     new_comments = 0
 
+    def _get_yt(lang_code: str):
+        if lang_code not in yt_services:
+            yt_services[lang_code] = _get_yt_service(channels[lang_code])
+        return yt_services[lang_code]
+
+    # 1. Process DB-tracked videos (all 7 languages, 48h window + any due scheduled videos)
     for v in videos[-100:]:
         lang = v.get("language_code", "en")
         if lang not in channels:
@@ -150,15 +173,15 @@ def main() -> None:
         topic_key = v.get("topic_key", "history")
 
         yt_id = v.get("youtube_video_id")
-        yt_pub = v.get("youtube_publish_at") or ""
+        yt_dt = _parse_dt(v.get("youtube_publish_at") or "")
         fb_id = v.get("facebook_video_id")
-        fb_pub = v.get("facebook_publish_at") or ""
+        fb_dt = _parse_dt(v.get("facebook_publish_at") or "")
 
         yt_key = f"yt:{yt_id}" if yt_id else ""
         fb_key = f"fb:{fb_id}" if fb_id else ""
 
-        need_yt = bool(yt_id and yt_key not in commented and _is_due(yt_pub, now))
-        need_fb = bool(fb_id and fb_key not in commented and _is_due(fb_pub, now))
+        need_yt = bool(yt_id and yt_key not in commented and yt_dt and cutoff_48h <= yt_dt <= now)
+        need_fb = bool(fb_id and fb_key not in commented and fb_dt and cutoff_48h <= fb_dt <= now)
         if not (need_yt or need_fb):
             continue
 
@@ -167,12 +190,66 @@ def main() -> None:
             comment_cache[c_key] = _generate_first_comment(lang, title, topic_key)
         text = comment_cache[c_key]
 
-        if need_yt and _post_youtube_comment(lang, ch, yt_id, text):
+        if need_yt and _post_youtube_comment(lang, _get_yt(lang), yt_id, text):
             commented.add(yt_key)
             new_comments += 1
         if need_fb and _post_facebook_comment(lang, ch, fb_id, text):
             commented.add(fb_key)
             new_comments += 1
+
+    # 2. Live 48-hour catch-up scan across all 7 YouTube channels & 7 Facebook pages (catches manual/delayed uploads)
+    for lang, ch in channels.items():
+        # YouTube live scan
+        try:
+            yt = _get_yt(lang)
+            if yt:
+                ch_info = yt.channels().list(part="contentDetails", mine=True).execute()
+                uploads_id = (ch_info.get("items") or [{}])[0].get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
+                if uploads_id:
+                    pl = yt.playlistItems().list(part="contentDetails", maxResults=4, playlistId=uploads_id).execute()
+                    vids = [x["contentDetails"]["videoId"] for x in pl.get("items", []) if x.get("contentDetails", {}).get("videoId")]
+                    if vids:
+                        v_res = yt.videos().list(part="snippet,status", id=",".join(vids)).execute()
+                        for item in v_res.get("items", []):
+                            vid = item["id"]
+                            if f"yt:{vid}" in commented:
+                                continue
+                            if item.get("status", {}).get("privacyStatus") != "public":
+                                continue
+                            pub_dt = _parse_dt(item.get("snippet", {}).get("publishedAt", ""))
+                            if pub_dt and pub_dt >= cutoff_48h:
+                                txt = _generate_first_comment(lang, item["snippet"].get("title", "Hikmah Archive"), "islamic-history")
+                                if _post_youtube_comment(lang, yt, vid, txt):
+                                    commented.add(f"yt:{vid}")
+                                    new_comments += 1
+        except Exception as exc:
+            print(f"[FirstComment:Catchup:YT:{lang}] Warning: {exc}")
+
+        # Facebook live scan
+        try:
+            page_id = os.getenv(ch["fb_page_id_env"], "").strip()
+            fb_tok = os.getenv(ch["fb_token_env"], "").strip()
+            if page_id and fb_tok:
+                r = requests.get(
+                    f"https://graph.facebook.com/v21.0/{page_id}/videos",
+                    params={"fields": "id,title,created_time,published", "limit": 4, "access_token": fb_tok},
+                    timeout=15,
+                )
+                if r.status_code == 200:
+                    for item in r.json().get("data", []):
+                        fid = item.get("id")
+                        if not fid or f"fb:{fid}" in commented:
+                            continue
+                        if not item.get("published", True):
+                            continue
+                        cdt = _parse_dt(item.get("created_time", ""))
+                        if cdt and cdt >= cutoff_48h:
+                            txt = _generate_first_comment(lang, item.get("title") or "Hikmah Archive", "islamic-history")
+                            if _post_facebook_comment(lang, ch, fid, txt):
+                                commented.add(f"fb:{fid}")
+                                new_comments += 1
+        except Exception as exc:
+            print(f"[FirstComment:Catchup:FB:{lang}] Warning: {exc}")
 
     local["first_commented"] = sorted(commented)[-1000:]
     db._write_local(local)
