@@ -138,6 +138,8 @@ class VideoFactoryPipeline:
 
         return {
             "language_code": lang_code,
+            "title": loc["title"],
+            "duration_sec": voice_res["duration_sec"],
             "youtube_id": yt_id,
             "youtube_url": yt_url,
             "facebook_id": fb_id,
@@ -183,7 +185,7 @@ class VideoFactoryPipeline:
             )
 
             channels = get_channels(region)
-            publish_at = self.publisher.compute_publish_time(mode)
+            base_publish_at = self.publisher.compute_publish_time(mode, "en")
             max_workers = int(os.getenv("PIPELINE_WORKERS", "3"))
 
             with ThreadPoolExecutor(max_workers=max_workers) as pool:
@@ -198,7 +200,7 @@ class VideoFactoryPipeline:
                         work_dir,
                         run_id,
                         target_platform,
-                        publish_at,
+                        self.publisher.compute_publish_time(mode, lang),
                     ): lang
                     for lang in channels.keys()
                 }
@@ -210,7 +212,18 @@ class VideoFactoryPipeline:
                         print(f"[Pipeline:{lang}] Fatal language error: {exc}")
                         self.db.log_activity(run_id, "ERROR", f"lang_{lang}", str(exc))
 
-            self.publisher.send_telegram_summary(run_id, mode, master["topic_title"], results)
+            en_title = (results.get("en") or {}).get("title") or master["topic_title"]
+            durations = [r["duration_sec"] for r in results.values() if r.get("duration_sec")]
+            avg_dur = sum(durations) / len(durations) if durations else 0.0
+            self.publisher.send_telegram_summary(
+                run_id,
+                mode,
+                master["topic_title"],
+                results,
+                base_publish_at=base_publish_at,
+                master_title=en_title,
+                avg_duration_sec=avg_dur,
+            )
         finally:
             shutil.rmtree(work_dir, ignore_errors=True)
             self.db.release_job_lock(lock_key, run_id)

@@ -20,6 +20,7 @@ from engine.config import BRAND_NAME, FORMAT_SPECS, get_channels
 
 GRAPH_VERSION = "v21.0"
 GRAPH_BASE = f"https://graph.facebook.com/{GRAPH_VERSION}"
+LANG_STAGGER_ORDER = ["en", "es", "de", "fr", "pt", "ja", "ko"]
 
 
 class Publisher:
@@ -30,11 +31,11 @@ class Publisher:
         self.yt_client_secret = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
         self.tg_token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
         self.tg_chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
-        self._fb_stagger_index = 0
 
-    def compute_publish_time(self, mode: str) -> datetime:
+    def compute_publish_time(self, mode: str, lang_code: str = "en") -> datetime:
         spec = FORMAT_SPECS[mode]
-        return datetime.now(timezone.utc) + timedelta(hours=spec.safety_buffer_hours)
+        stagger_idx = LANG_STAGGER_ORDER.index(lang_code) if lang_code in LANG_STAGGER_ORDER else 0
+        return datetime.now(timezone.utc) + timedelta(hours=spec.safety_buffer_hours, minutes=5 * stagger_idx)
 
     # ------------------------------------------------------------------
     # YouTube Data API v3
@@ -116,16 +117,12 @@ class Publisher:
     # Facebook Graph API v21.0
     # ------------------------------------------------------------------
     def _resolve_fb_schedule(self, desired_dt: datetime) -> Tuple[bool, int]:
-        """Ensure >= 15 min buffer before scheduled_publish_time; add 5-min stagger per page."""
-        staggered = desired_dt + timedelta(minutes=5 * self._fb_stagger_index)
-        self._fb_stagger_index += 1
+        """Ensure >= 15 min buffer before scheduled_publish_time."""
         now = datetime.now(timezone.utc)
-        remaining_sec = (staggered - now).total_seconds()
+        remaining_sec = (desired_dt - now).total_seconds()
         if remaining_sec < 15 * 60:
-            # Less than 15 minutes remaining: push +20 min to stay safely schedulable
-            staggered = now + timedelta(minutes=20)
-            return True, int(staggered.timestamp())
-        return True, int(staggered.timestamp())
+            desired_dt = now + timedelta(minutes=20)
+        return True, int(desired_dt.timestamp())
 
     def publish_facebook(
         self,
@@ -248,19 +245,45 @@ class Publisher:
     # ------------------------------------------------------------------
     # Telegram Notification
     # ------------------------------------------------------------------
-    def send_telegram_summary(self, run_id: str, mode: str, topic_title: str, results: Dict[str, dict]) -> None:
+    def send_telegram_summary(
+        self,
+        run_id: str,
+        mode: str,
+        topic_title: str,
+        results: Dict[str, dict],
+        base_publish_at: Optional[datetime] = None,
+        master_title: str = "",
+        avg_duration_sec: float = 0.0,
+    ) -> None:
         if not self.tg_token or not self.tg_chat_id:
             return
+        launch_utc = base_publish_at or datetime.now(timezone.utc)
+        launch_bst = launch_utc + timedelta(hours=6)
+        launch_str = f"{launch_bst.strftime('%I:%M %p')} BST ({launch_utc.strftime('%H:%M')} UTC)"
+        title_display = master_title or topic_title
+        dur_display = f"{avg_duration_sec:.1f}s" if avg_duration_sec else mode
+
         lines = [
-            f"🕌 <b>{html.escape(BRAND_NAME)} — Run Complete</b>",
-            f"• <b>Mode:</b> <code>{html.escape(mode)}</code> | <b>Run:</b> <code>{html.escape(run_id)}</code>",
-            f"• <b>Topic:</b> {html.escape(topic_title)}",
+            "⏰ PRE-SCHEDULED (ALL) READY!",
+            f"🎯 Launch: {launch_str} (+5m stagger/lang)",
+            f"✨ {len(results)} Channels Locked & Subtitled!",
+            "",
+            f"📌 Title: {title_display}",
+            f"⏱️ Duration: {dur_display}",
+            f"🏷️ Topic: {topic_title}",
             "",
         ]
-        for lang, info in results.items():
-            yt = html.escape(info.get("youtube_url") or "—")
-            fb = html.escape(info.get("facebook_url") or "—")
-            lines.append(f"<b>{html.escape(lang.upper())}</b> | YT: {yt} | FB: {fb}")
+        ordered_langs = [l for l in LANG_STAGGER_ORDER if l in results] + [l for l in results if l not in LANG_STAGGER_ORDER]
+        for lang in ordered_langs:
+            info = results[lang]
+            yt = info.get("youtube_url") or "—"
+            fb = info.get("facebook_url") or "—"
+            lines.append(f"🌐 [{lang.upper()}]:")
+            lines.append(f"  🔴 YouTube: {yt}")
+            lines.append(f"  🔵 Facebook: {fb}")
+            lines.append("")
+
+        lines.append(f"🌟 {BRAND_NAME} 100% Autonomous Factory")
 
         try:
             r = requests.post(
@@ -268,7 +291,6 @@ class Publisher:
                 json={
                     "chat_id": self.tg_chat_id,
                     "text": "\n".join(lines)[:4000],
-                    "parse_mode": "HTML",
                     "disable_web_page_preview": True,
                 },
                 timeout=20,
