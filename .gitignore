@@ -44,3 +44,7 @@ venv/
 Thumbs.db
 .vscode/
 .idea/
+
+# Branding archives & keep watermark
+*.zip
+!assets/watermark.png

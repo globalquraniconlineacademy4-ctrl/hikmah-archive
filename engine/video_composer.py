@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 from typing import Dict, List
 
-from engine.config import FORMAT_SPECS, WATERMARK_TEXT, resolve_font_for_language
+from engine.config import BASE_DIR, FORMAT_SPECS, WATERMARK_TEXT, resolve_font_for_language
 
 
 KEN_BURNS_PRESETS = [
@@ -115,20 +115,44 @@ class VideoComposer:
 
         # Escape paths for FFmpeg subtitles/drawtext filter on Windows & Linux
         ass_escaped = str(ass_path.resolve()).replace("\\", "/").replace(":", "\\:")
-        font_info = resolve_font_for_language("en", bold=True)
-        wm_font = font_info["path"]
-        wm_font_arg = f":fontfile='{wm_font.replace(chr(92), '/').replace(':', chr(92) + ':')}'" if wm_font else ""
-        wm_y = "h-120" if spec.is_short else "44"
-        wm_x = "w-tw-48"
+        watermark_png = BASE_DIR / "assets" / "watermark.png"
 
-        vf_chain = (
-            f"subtitles='{ass_escaped}',"
-            f"drawtext=text='{WATERMARK_TEXT}'{wm_font_arg}:fontsize=30:"
-            f"fontcolor=0xD4AF37@0.72:x={wm_x}:y={wm_y}:shadowcolor=0x0A1128@0.8:shadowx=2:shadowy=2"
-        )
-
-        subprocess.run(
-            [
+        if watermark_png.is_file():
+            wm_size = 110 if spec.is_short else 120
+            wm_pos = f"W-w-36:H-h-140" if spec.is_short else "W-w-44:36"
+            filter_complex = (
+                f"[0:v]subtitles='{ass_escaped}'[subv];"
+                f"[2:v]scale={wm_size}:{wm_size},format=rgba,colorchannelmixer=aa=0.68[wm];"
+                f"[subv][wm]overlay={wm_pos}[vout]"
+            )
+            cmd = [
+                "ffmpeg",
+                "-y",
+                "-i",
+                str(raw_video),
+                "-i",
+                str(mixed_audio),
+                "-i",
+                str(watermark_png),
+                "-filter_complex",
+                filter_complex,
+                "-map",
+                "[vout]",
+                "-map",
+                "1:a",
+            ]
+        else:
+            font_info = resolve_font_for_language("en", bold=True)
+            wm_font = font_info["path"]
+            wm_font_arg = f":fontfile='{wm_font.replace(chr(92), '/').replace(':', chr(92) + ':')}'" if wm_font else ""
+            wm_y = "h-120" if spec.is_short else "44"
+            wm_x = "w-tw-48"
+            vf_chain = (
+                f"subtitles='{ass_escaped}',"
+                f"drawtext=text='{WATERMARK_TEXT}'{wm_font_arg}:fontsize=30:"
+                f"fontcolor=0xD4AF37@0.72:x={wm_x}:y={wm_y}:shadowcolor=0x0A1128@0.8:shadowx=2:shadowy=2"
+            )
+            cmd = [
                 "ffmpeg",
                 "-y",
                 "-i",
@@ -137,6 +161,11 @@ class VideoComposer:
                 str(mixed_audio),
                 "-vf",
                 vf_chain,
+            ]
+
+        subprocess.run(
+            cmd
+            + [
                 "-c:v",
                 "libx264",
                 "-preset",
