@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import random
+import re
 import subprocess
 from pathlib import Path
 from typing import Dict, List, Optional
@@ -14,18 +15,25 @@ SFX_CATEGORIES = ("wind", "rain", "ocean", "space", "whoosh")
 
 
 def _ffprobe_duration(path: Path) -> float:
-    cmd = [
-        "ffprobe",
-        "-v",
-        "error",
-        "-show_entries",
-        "format=duration",
-        "-of",
-        "default=noprint_wrappers=1:nokey=1",
-        str(path),
-    ]
-    out = subprocess.check_output(cmd, text=True, stderr=subprocess.DEVNULL).strip()
-    return float(out)
+    try:
+        cmd = [
+            "ffprobe",
+            "-v",
+            "error",
+            "-show_entries",
+            "format=duration",
+            "-of",
+            "default=noprint_wrappers=1:nokey=1",
+            str(path),
+        ]
+        out = subprocess.check_output(cmd, text=True, stderr=subprocess.DEVNULL).strip()
+        return float(out)
+    except FileNotFoundError:
+        proc = subprocess.run(["ffmpeg", "-i", str(path)], capture_output=True, text=True)
+        m = re.search(r"Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)", proc.stderr or "")
+        if not m:
+            raise
+        return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3))
 
 
 class AudioMixer:
