@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import html
 import os
 import time
 from datetime import datetime, timedelta, timezone
@@ -251,26 +252,28 @@ class Publisher:
         if not self.tg_token or not self.tg_chat_id:
             return
         lines = [
-            f"🕌 *{BRAND_NAME} — Run Complete*",
-            f"• *Mode:* `{mode}` | *Run:* `{run_id}`",
-            f"• *Topic:* {topic_title}",
+            f"🕌 <b>{html.escape(BRAND_NAME)} — Run Complete</b>",
+            f"• <b>Mode:</b> <code>{html.escape(mode)}</code> | <b>Run:</b> <code>{html.escape(run_id)}</code>",
+            f"• <b>Topic:</b> {html.escape(topic_title)}",
             "",
         ]
         for lang, info in results.items():
-            yt = info.get("youtube_url") or "—"
-            fb = info.get("facebook_url") or "—"
-            lines.append(f"*{lang.upper()}* | YT: {yt} | FB: {fb}")
+            yt = html.escape(info.get("youtube_url") or "—")
+            fb = html.escape(info.get("facebook_url") or "—")
+            lines.append(f"<b>{html.escape(lang.upper())}</b> | YT: {yt} | FB: {fb}")
 
         try:
-            requests.post(
+            r = requests.post(
                 f"https://api.telegram.org/bot{self.tg_token}/sendMessage",
                 json={
                     "chat_id": self.tg_chat_id,
                     "text": "\n".join(lines)[:4000],
-                    "parse_mode": "Markdown",
+                    "parse_mode": "HTML",
                     "disable_web_page_preview": True,
                 },
                 timeout=20,
             )
+            if r.status_code != 200:
+                print(f"[Telegram] Summary HTTP {r.status_code}: {r.text}")
         except Exception as exc:
             print(f"[Telegram] Summary send warning: {exc}")
