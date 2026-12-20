@@ -3,10 +3,10 @@ name: Hikmah Archive - Video Factory
 on:
   schedule:
     # 3 Render Batches (BST = UTC+6) -> Auto-DST IANA Native Publish Times
-    - cron: "30 21 * * *"     # Batch 1: Daily Short #1 (03:30 AM BST)
-    - cron: "0 3 * * 1,5,6"   # Batch 2a: Medium Long Mon/Fri/Sat (09:00 AM BST)
-    - cron: "0 3 * * 3"       # Batch 2b: Deep-Dive Long Wed (09:00 AM BST)
-    - cron: "0 6 * * *"       # Batch 3: Daily Short #2 (12:00 PM BST)
+    - cron: "30 21 * * *"         # Batch 1: Daily Short #1 (03:30 AM BST)
+    - cron: "0 3 * * 0,1,2,4,5,6" # Batch 2a: Medium Long Sun/Mon/Tue/Thu/Fri/Sat (09:00 AM BST)
+    - cron: "0 3 * * 3"           # Batch 2b: Deep-Dive Long Wed (09:00 AM BST)
+    - cron: "0 6 * * *"           # Batch 3: Daily Short #2 (12:00 PM BST)
   workflow_call:
     inputs:
       mode:
@@ -110,7 +110,7 @@ jobs:
             echo "topic=${{ inputs.topic }}" >> $GITHUB_OUTPUT
           else
             SCHED="${{ github.event.schedule }}"
-            if [ "$SCHED" = "0 3 * * 1,5,6" ]; then
+            if [ "$SCHED" = "0 3 * * 0,1,2,4,5,6" ]; then
               echo "mode=medium" >> $GITHUB_OUTPUT
               echo "slot=long" >> $GITHUB_OUTPUT
             elif [ "$SCHED" = "0 3 * * 3" ]; then
