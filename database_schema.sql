@@ -87,3 +87,8 @@ CREATE INDEX IF NOT EXISTS idx_activity_logs_created_at ON activity_logs (create
 INSERT INTO storage.buckets (id, name, public)
 VALUES ('hikmah-media', 'hikmah-media', false)
 ON CONFLICT (id) DO NOTHING;
+
+-- 8. Ensure service_role has full access to public tables & sequences
+GRANT USAGE ON SCHEMA public TO service_role;
+GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO service_role;
+GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO service_role;

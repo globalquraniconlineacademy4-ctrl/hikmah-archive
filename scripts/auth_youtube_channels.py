@@ -14,6 +14,7 @@ from engine.config import BASE_DIR, get_channels
 load_dotenv(BASE_DIR / ".env")
 
 SCOPES = [
+    "https://www.googleapis.com/auth/youtube",
     "https://www.googleapis.com/auth/youtube.upload",
     "https://www.googleapis.com/auth/youtube.readonly",
 ]
