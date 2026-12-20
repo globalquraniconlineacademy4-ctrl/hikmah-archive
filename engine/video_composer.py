@@ -46,7 +46,10 @@ class VideoComposer:
         for idx, timing in enumerate(scene_timings):
             sn = int(timing["scene_number"])
             dur = max(1.0, float(timing["duration_sec"]))
-            frames = max(spec.fps, int(round(dur * spec.fps)))
+            # Add 0.35s overlap when using xfade for Shorts so total duration stays exact
+            use_xfade = len(scene_timings) <= 16 and len(scene_timings) > 1
+            clip_dur = dur + (0.35 if (use_xfade and idx < len(scene_timings) - 1) else 0.0)
+            frames = max(spec.fps, int(round(clip_dur * spec.fps)))
             img_path = scene_visuals[sn]
             preset_idx = (idx + lang_offset) % len(KEN_BURNS_PRESETS)
             zp = KEN_BURNS_PRESETS[preset_idx].format(
@@ -55,6 +58,11 @@ class VideoComposer:
                 h=spec.height,
                 fps=spec.fps,
             )
+
+            fade_filter = ""
+            if not use_xfade and dur > 1.0:
+                fade_out_st = max(0.3, dur - 0.22)
+                fade_filter = f",fade=t=in:st=0:d=0.22,fade=t=out:st={fade_out_st:.3f}:d=0.22"
 
             clip_path = clips_dir / f"clip_{sn:03d}.mp4"
             subprocess.run(
@@ -67,9 +75,9 @@ class VideoComposer:
                     str(img_path),
                     "-vf",
                     f"scale={spec.width * 2}:{spec.height * 2}:force_original_aspect_ratio=increase,"
-                    f"crop={spec.width * 2}:{spec.height * 2},{zp},format=yuv420p",
+                    f"crop={spec.width * 2}:{spec.height * 2},{zp}{fade_filter},format=yuv420p",
                     "-t",
-                    f"{dur:.3f}",
+                    f"{clip_dur:.3f}",
                     "-r",
                     str(spec.fps),
                     "-c:v",
@@ -87,31 +95,69 @@ class VideoComposer:
             )
             clip_paths.append(clip_path)
 
-        concat_txt = clips_dir / "concat.txt"
-        with open(concat_txt, "w", encoding="utf-8") as f:
-            for cp in clip_paths:
-                safe_p = str(cp.resolve()).replace("'", "'\\''")
-                f.write(f"file '{safe_p}'\n")
-
         raw_video = clips_dir / f"raw_{lang_code}.mp4"
-        subprocess.run(
-            [
-                "ffmpeg",
-                "-y",
-                "-f",
-                "concat",
-                "-safe",
-                "0",
-                "-i",
-                str(concat_txt),
-                "-c",
-                "copy",
-                str(raw_video),
-            ],
-            check=True,
-            stdout=subprocess.DEVNULL,
-            stderr=subprocess.DEVNULL,
-        )
+        concat_txt = clips_dir / "concat.txt"
+
+        if len(clip_paths) > 1 and len(clip_paths) <= 16:
+            # Smooth xfade crossfade transitions for Shorts
+            xf_inputs: List[str] = []
+            for cp in clip_paths:
+                xf_inputs.extend(["-i", str(cp)])
+            xf_filters: List[str] = []
+            prev_lbl = "0:v"
+            cum_offset = 0.0
+            for i in range(1, len(clip_paths)):
+                cum_offset += max(0.65, float(scene_timings[i - 1]["duration_sec"]))
+                out_lbl = "vxf" if i == len(clip_paths) - 1 else f"x{i}"
+                xf_filters.append(
+                    f"[{prev_lbl}][{i}:v]xfade=transition=fade:duration=0.35:offset={cum_offset:.3f}[{out_lbl}]"
+                )
+                prev_lbl = out_lbl
+            subprocess.run(
+                ["ffmpeg", "-y"]
+                + xf_inputs
+                + [
+                    "-filter_complex",
+                    ";".join(xf_filters),
+                    "-map",
+                    "[vxf]",
+                    "-c:v",
+                    "libx264",
+                    "-preset",
+                    "veryfast",
+                    "-crf",
+                    "20",
+                    "-pix_fmt",
+                    "yuv420p",
+                    str(raw_video),
+                ],
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+        else:
+            with open(concat_txt, "w", encoding="utf-8") as f:
+                for cp in clip_paths:
+                    safe_p = str(cp.resolve()).replace("'", "'\\''")
+                    f.write(f"file '{safe_p}'\n")
+            subprocess.run(
+                [
+                    "ffmpeg",
+                    "-y",
+                    "-f",
+                    "concat",
+                    "-safe",
+                    "0",
+                    "-i",
+                    str(concat_txt),
+                    "-c",
+                    "copy",
+                    str(raw_video),
+                ],
+                check=True,
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
 
         # Escape paths for FFmpeg subtitles/drawtext filter on Windows & Linux
         ass_escaped = str(ass_path.resolve()).replace("\\", "/").replace(":", "\\:")
@@ -121,7 +167,7 @@ class VideoComposer:
             wm_size = 110 if spec.is_short else 120
             wm_pos = f"W-w-36:H-h-140" if spec.is_short else "W-w-44:36"
             filter_complex = (
-                f"[0:v]subtitles='{ass_escaped}'[subv];"
+                f"[0:v]vignette=PI/5,subtitles='{ass_escaped}'[subv];"
                 f"[2:v]scale={wm_size}:{wm_size},format=rgba,colorchannelmixer=aa=0.68[wm];"
                 f"[subv][wm]overlay={wm_pos}[vout]"
             )

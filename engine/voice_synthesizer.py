@@ -147,6 +147,7 @@ class VoiceSynthesizer:
         lang_code: str,
         mode: str,
         work_dir: Path,
+        hook_banner: str = "",
     ) -> Dict:
         spec = FORMAT_SPECS[mode]
         ch = get_channels("all")[lang_code]
@@ -190,6 +191,7 @@ class VoiceSynthesizer:
                 scene_timings.append(
                     {
                         "scene_number": sn,
+                        "era_label": scene.get("era_label", ""),
                         "start_sec": scene_start_ms / 1000.0,
                         "end_sec": elapsed_ms / 1000.0,
                         "duration_sec": max(1.0, (elapsed_ms - scene_start_ms) / 1000.0),
@@ -235,7 +237,14 @@ class VoiceSynthesizer:
                 )
 
         ass_path = work_dir / f"subtitles_{lang_code}.ass"
-        self.write_ass_subtitles(words, lang_code, mode, ass_path)
+        self.write_ass_subtitles(
+            words,
+            lang_code,
+            mode,
+            ass_path,
+            hook_banner=hook_banner,
+            scene_timings=scene_timings,
+        )
 
         return {
             "audio_path": audio_path,
@@ -245,21 +254,37 @@ class VoiceSynthesizer:
             "word_count": len(words),
         }
 
-    def write_ass_subtitles(self, words: List[Dict], lang_code: str, mode: str, out_ass: Path) -> None:
+    def write_ass_subtitles(
+        self,
+        words: List[Dict],
+        lang_code: str,
+        mode: str,
+        out_ass: Path,
+        hook_banner: str = "",
+        scene_timings: List[Dict] | None = None,
+    ) -> None:
         spec = FORMAT_SPECS[mode]
         font_info = resolve_font_for_language(lang_code, bold=True)
         font_family = font_info["family"]
 
         if spec.is_short:
-            font_size = 70 if lang_code not in ("ja", "ko") else 62
-            margin_v = 340
-            words_per_cue = 4 if lang_code not in ("ja", "ko") else 8
+            font_size = 74 if lang_code not in ("ja", "ko") else 60
+            hook_size = 54 if lang_code not in ("ja", "ko") else 46
+            era_size = 38 if lang_code not in ("ja", "ko") else 34
+            margin_v = 360
+            hook_margin_v = 160
+            era_margin_v = 290
+            words_per_cue = 2 if lang_code not in ("ja", "ko") else 5
         else:
-            font_size = 54 if lang_code not in ("ja", "ko") else 48
-            margin_v = 95
-            words_per_cue = 8 if lang_code not in ("ja", "ko") else 14
+            font_size = 52 if lang_code not in ("ja", "ko") else 46
+            hook_size = 44 if lang_code not in ("ja", "ko") else 38
+            era_size = 32 if lang_code not in ("ja", "ko") else 28
+            margin_v = 85
+            hook_margin_v = 38
+            era_margin_v = 110
+            words_per_cue = 6 if lang_code not in ("ja", "ko") else 12
 
-        # ASS colors are &HAABBGGRR (Antique Gold: #D4AF37 -> &H0037AFD4, Navy outline: #0A1128 -> &H0028110A)
+        # ASS colors are &HAABBGGRR (Antique Gold: #D4AF37 -> &H0037AFD4, Cream: #F8F6F0 -> &H00F0F6F8, Navy: #0A1128 -> &H0028110A)
         header = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {spec.width}
@@ -269,21 +294,46 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font_family},{font_size},&H00F0F6F8,&H0037AFD4,&H0028110A,&H80080D1E,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,{margin_v},1
+Style: Default,{font_family},{font_size},&H0037AFD4,&H00F0F6F8,&H0028110A,&H90080D1E,-1,0,0,0,100,100,0,0,1,5,2,2,80,80,{margin_v},1
+Style: TopHook,{font_family},{hook_size},&H00F0F6F8,&H0037AFD4,&H0028110A,&HB00A1128,-1,0,0,0,100,100,0,0,3,14,0,8,80,80,{hook_margin_v},1
+Style: EraBadge,{font_family},{era_size},&H0037AFD4,&H00F0F6F8,&H0028110A,&HC00A1128,-1,0,0,0,100,100,1,0,3,10,0,8,80,80,{era_margin_v},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
         events: List[str] = []
+
+        # 1. Top Hook Banner (first 4.2 seconds)
+        if hook_banner.strip():
+            clean_hook = hook_banner.strip().replace("\n", " ").replace("{", "(").replace("}", ")")
+            events.append(f"Dialogue: 2,0:00:00.00,0:00:04.20,TopHook,,0,0,0,,{{\\fad(200,300)}}{clean_hook}")
+
+        # 2. Per-scene Era/Year Badge
+        for st in scene_timings or []:
+            era = (st.get("era_label") or "").strip().replace("\n", " ").replace("{", "(").replace("}", ")")
+            if era:
+                s_t = _format_ass_time(st["start_sec"] * 1000.0)
+                e_t = _format_ass_time(min(st["end_sec"], st["start_sec"] + 3.2) * 1000.0)
+                events.append(f"Dialogue: 1,{s_t},{e_t},EraBadge,,0,0,0,,{{\\fad(180,220)}}{era}")
+
+        # 3. Karaoke Gold-Highlight Subtitles (never overflows MarginL/MarginR=80)
         for i in range(0, len(words), words_per_cue):
             group = words[i : i + words_per_cue]
             if not group:
                 continue
-            start_str = _format_ass_time(group[0]["start_ms"])
-            end_str = _format_ass_time(max(group[-1]["end_ms"], group[0]["start_ms"] + 250))
+            start_ms = group[0]["start_ms"]
+            end_ms = max(group[-1]["end_ms"], start_ms + 250)
+            start_str = _format_ass_time(start_ms)
+            end_str = _format_ass_time(end_ms)
             joiner = "" if lang_code in ("ja", "ko") else " "
-            line_text = joiner.join(w["text"].strip() for w in group if w.get("text")).strip()
-            line_text = line_text.replace("\n", " ").replace("{", "(").replace("}", ")")
+            parts: List[str] = []
+            for w in group:
+                txt = (w.get("text") or "").strip().replace("\n", " ").replace("{", "(").replace("}", ")")
+                if not txt:
+                    continue
+                cs = max(8, int(round((w["end_ms"] - w["start_ms"]) / 10.0)))
+                parts.append(f"{{\\kf{cs}}}{txt}")
+            line_text = joiner.join(parts).strip()
             if line_text:
                 events.append(f"Dialogue: 0,{start_str},{end_str},Default,,0,0,0,,{line_text}")
 

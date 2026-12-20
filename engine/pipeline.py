@@ -51,13 +51,20 @@ class VideoFactoryPipeline:
         lang_work = work_dir / lang_code
         lang_work.mkdir(parents=True, exist_ok=True)
 
-        voice_res = self.voice_synth.synthesize_scenes(loc["scenes"], lang_code, mode, lang_work)
+        voice_res = self.voice_synth.synthesize_scenes(
+            loc["scenes"],
+            lang_code,
+            mode,
+            lang_work,
+            hook_banner=loc.get("hook_banner", ""),
+        )
         mixed_audio = lang_work / f"mixed_{lang_code}.m4a"
         self.audio_mixer.mix_voice_and_ambience(
             voice_res["audio_path"],
             loc["scenes"],
             voice_res["duration_sec"],
             mixed_audio,
+            scene_timings=voice_res["scene_timings"],
         )
 
         out_mp4 = OUTPUT_DIR / f"{run_id}_{mode}_{lang_code}.mp4"

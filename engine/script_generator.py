@@ -89,6 +89,7 @@ Return strict JSON with this exact schema:
 {{
   "topic_key": "short-kebab-case-slug",
   "topic_title": "Clear English Topic Title",
+  "hook_banner": "4 to 6 word curiosity hook for top of video",
   "category": "One of {categories_str}",
   "historical_sources": ["Source 1", "Source 2"],
   "thumbnail_headline": "3 to 5 punchy words for thumbnail",
@@ -96,6 +97,7 @@ Return strict JSON with this exact schema:
   "scenes": [
     {{
       "scene_number": 1,
+      "era_label": "SHORT YEAR OR PLACE (e.g. 820 CE • BAGHDAD)",
       "narration": "Narration text for this scene...",
       "visual_prompt": "Detailed faceless architectural/manuscript/nature scene prompt...",
       "pixabay_query": "2-3 simple English keywords for faceless stock photo fallback (e.g. islamic architecture mosque)",
@@ -137,6 +139,7 @@ Return strict JSON:
                 "language_code": "en",
                 "channel_name": ch["channel_name"],
                 "title": meta["title"],
+                "hook_banner": master.get("hook_banner", meta["title"][:45]),
                 "description": meta["description"],
                 "tags": meta.get("tags", []),
                 "hashtags": meta.get("hashtags", ch["default_hashtags"]),
@@ -145,7 +148,11 @@ Return strict JSON:
             }
 
         narrations = [
-            {"scene_number": s["scene_number"], "narration": s["narration"]}
+            {
+                "scene_number": s["scene_number"],
+                "era_label": s.get("era_label", ""),
+                "narration": s["narration"],
+            }
             for s in master["scenes"]
         ]
         loc_prompt = f"""
@@ -166,6 +173,7 @@ Master Scenes JSON:
 Return strict JSON:
 {{
   "title": "Native hook-rich title in {ch['language_name']} under 90 chars",
+  "hook_banner": "4 to 6 word curiosity hook in {ch['language_name']} for top of video",
   "description": "Native 2-3 paragraph description with CTA and hashtags",
   "tags": ["native tag 1", "native tag 2", "... up to 12"],
   "hashtags": ["#HikmahArchive", "... 5 native hashtags"],
@@ -173,21 +181,24 @@ Return strict JSON:
   "scenes": [
     {{
       "scene_number": 1,
+      "era_label": "Short year/place in {ch['language_name']} (max 24 chars)",
       "narration": "Native {ch['language_name']} narration..."
     }}
   ]
 }}
 """
         loc = self._call_gemini_json(loc_prompt, temperature=0.55)
-        loc_map = {int(s["scene_number"]): s["narration"] for s in loc.get("scenes", []) if "scene_number" in s}
+        loc_map = {int(s["scene_number"]): s for s in loc.get("scenes", []) if "scene_number" in s}
 
         merged_scenes = []
         for idx, orig in enumerate(master["scenes"], start=1):
             sn = int(orig.get("scene_number", idx))
+            loc_s = loc_map.get(sn, {})
             merged_scenes.append(
                 {
                     "scene_number": sn,
-                    "narration": loc_map.get(sn, orig["narration"]),
+                    "era_label": loc_s.get("era_label") or orig.get("era_label", ""),
+                    "narration": loc_s.get("narration") or orig["narration"],
                     "visual_prompt": orig["visual_prompt"],
                     "pixabay_query": orig.get("pixabay_query", "islamic architecture mosque"),
                     "ambient_sfx": orig.get("ambient_sfx", "wind"),
@@ -198,6 +209,7 @@ Return strict JSON:
             "language_code": lang_code,
             "channel_name": ch["channel_name"],
             "title": loc.get("title", master["topic_title"]),
+            "hook_banner": loc.get("hook_banner", loc.get("title", master["topic_title"])[:45]),
             "description": loc.get("description", ""),
             "tags": loc.get("tags", []),
             "hashtags": loc.get("hashtags", ch["default_hashtags"]),
