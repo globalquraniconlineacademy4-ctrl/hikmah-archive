@@ -59,8 +59,6 @@ class MediaFetcher:
         payload = {
             "prompt": sanitize_flux_prompt(prompt),
             "steps": 4,
-            "width": req_w,
-            "height": req_h,
         }
         try:
             resp = requests.post(url, headers=headers, json=payload, timeout=60)
