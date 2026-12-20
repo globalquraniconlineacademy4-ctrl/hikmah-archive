@@ -52,6 +52,35 @@ class Publisher:
         creds.refresh(Request())
         return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
+    def _format_title_with_hashtags(self, title: str, hashtags: list[str], is_short: bool, max_len: int = 100) -> str:
+        clean_title = " ".join((title or "").split()).strip()
+        norm_tags = [t if t.startswith("#") else f"#{t}" for t in (hashtags or []) if t.strip()]
+        if is_short:
+            if not any(t.lower() == "#shorts" for t in norm_tags):
+                norm_tags.insert(0, "#Shorts")
+            # Fit up to 4-5 viral hashtags cleanly without cutting mid-word
+            result = clean_title
+            added = 0
+            for tag in norm_tags:
+                if added >= 5:
+                    break
+                if tag.lower() in result.lower():
+                    continue
+                candidate = f"{result} {tag}"
+                if len(candidate) <= max_len:
+                    result = candidate
+                    added += 1
+            return result[:max_len]
+        return clean_title[:max_len]
+
+    def _append_hashtags_to_description(self, description: str, hashtags: list[str], max_len: int = 4900) -> str:
+        norm_tags = [t if t.startswith("#") else f"#{t}" for t in (hashtags or []) if t.strip()]
+        tag_line = " ".join(dict.fromkeys(norm_tags))
+        desc = (description or "").strip()
+        if tag_line and tag_line.lower() not in desc.lower():
+            desc = f"{desc}\n\n{tag_line}" if desc else tag_line
+        return desc[:max_len]
+
     def publish_youtube(
         self,
         lang_code: str,
@@ -62,6 +91,7 @@ class Publisher:
         description: str,
         tags: list[str],
         publish_at: datetime,
+        hashtags: Optional[list[str]] = None,
     ) -> Tuple[Optional[str], Optional[str]]:
         ch = get_channels("all")[lang_code]
         refresh_token = os.getenv(ch["youtube_token_env"], "").strip()
@@ -71,17 +101,16 @@ class Publisher:
 
         service = self._get_youtube_service(refresh_token)
         spec = FORMAT_SPECS[mode]
+        merged_tags = hashtags or ch.get("default_hashtags", [])
 
-        final_title = title[:95]
-        if spec.is_short and "#shorts" not in final_title.lower():
-            if len(final_title) <= 87:
-                final_title = f"{final_title} #Shorts"
+        final_title = self._format_title_with_hashtags(title, merged_tags, spec.is_short, max_len=100)
+        final_desc = self._append_hashtags_to_description(description, merged_tags, max_len=4900)
 
         body = {
             "snippet": {
                 "title": final_title,
-                "description": description[:4900],
-                "tags": tags[:15],
+                "description": final_desc,
+                "tags": (tags + [t.lstrip("#") for t in merged_tags])[:20],
                 "categoryId": "27",  # Education
                 "defaultLanguage": lang_code,
                 "defaultAudioLanguage": lang_code,
@@ -90,6 +119,8 @@ class Publisher:
                 "privacyStatus": "private",
                 "publishAt": publish_at.strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "selfDeclaredMadeForKids": False,
+                "embeddable": True,
+                "publicStatsViewable": True,
             },
         }
 
@@ -132,6 +163,7 @@ class Publisher:
         title: str,
         description: str,
         publish_at: datetime,
+        hashtags: Optional[list[str]] = None,
     ) -> Tuple[Optional[str], Optional[str]]:
         ch = get_channels("all")[lang_code]
         page_id = os.getenv(ch["fb_page_id_env"], "").strip()
@@ -141,6 +173,9 @@ class Publisher:
             return None, None
 
         spec = FORMAT_SPECS[mode]
+        merged_tags = hashtags or ch.get("default_hashtags", [])
+        fb_title = self._format_title_with_hashtags(title, merged_tags, is_short=True, max_len=220) if spec.is_short else title[:250]
+        fb_desc = self._append_hashtags_to_description(description, merged_tags, max_len=4500)
         should_schedule, sched_ts = self._resolve_fb_schedule(publish_at)
         file_size = video_path.stat().st_size
 
@@ -173,7 +208,7 @@ class Publisher:
                 "upload_phase": "finish",
                 "video_id": video_id,
                 "access_token": page_token,
-                "description": f"{title}\n\n{description}"[:2000],
+                "description": f"{fb_title}\n\n{fb_desc}"[:2000],
             }
             if should_schedule:
                 finish_payload["video_state"] = "SCHEDULED"
@@ -231,8 +266,8 @@ class Publisher:
             "upload_phase": "finish",
             "upload_session_id": session_id,
             "access_token": page_token,
-            "title": title[:250],
-            "description": description[:4500],
+            "title": fb_title[:250],
+            "description": fb_desc[:4500],
             "published": "false",
             "scheduled_publish_time": str(sched_ts),
         }

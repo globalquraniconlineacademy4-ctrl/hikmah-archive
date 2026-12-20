@@ -101,6 +101,7 @@ class VideoFactoryPipeline:
                     description=loc["description"],
                     tags=loc["tags"],
                     publish_at=publish_at,
+                    hashtags=loc.get("hashtags"),
                 )
             except Exception as exc:
                 print(f"[Pipeline:{lang_code}] YouTube publish error: {exc}")
@@ -114,6 +115,7 @@ class VideoFactoryPipeline:
                     title=loc["title"],
                     description=loc["description"],
                     publish_at=publish_at,
+                    hashtags=loc.get("hashtags"),
                 )
             except Exception as exc:
                 print(f"[Pipeline:{lang_code}] Facebook publish error: {exc}")
