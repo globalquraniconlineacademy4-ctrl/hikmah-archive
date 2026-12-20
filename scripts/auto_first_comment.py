@@ -1,11 +1,12 @@
-"""Duplicate-free 7-language Auto First Comment poster for YouTube & Facebook (DB + 48h live catch-up)."""
+"""Duplicate-free 7-language Auto First Comment poster with 48h catch-up, >48h auto-cleanup, and unique AI comments."""
 
 from __future__ import annotations
 
 import os
+import random
 import re
 from datetime import datetime, timedelta, timezone
-from typing import Dict, List, Set
+from typing import Dict, List
 
 import requests
 from google import genai
@@ -18,43 +19,86 @@ from engine.config import get_channels
 from engine.db import DatabaseManager
 
 
-FALLBACK_COMMENTS = {
-    "en": "What lesson from this history stood out to you the most? Share your reflection below and subscribe to Hikmah Archive for authentic history & timeless wisdom.",
-    "es": "¿Qué enseñanza de esta historia te impactó más? Comparte tu reflexión abajo y suscríbete a Hikmah Archive Español para más historia y sabiduría.",
-    "pt": "Qual lição desta história mais marcou você? Deixe sua reflexão nos comentários e inscreva-se no Hikmah Archive Português.",
-    "fr": "Quelle leçon de cette histoire vous a le plus marqué ? Partagez votre réflexion ci-dessous et abonnez-vous à Hikmah Archive Français.",
-    "de": "Welche Erkenntnis aus dieser Geschichte hat dich am meisten beeindruckt? Teile deine Gedanken unten und abonniere Hikmah Archive Deutsch.",
-    "ja": "この歴史の中で最も心に響いた学びは何ですか？ぜひコメント欄でご感想を共有し、Hikmah Archive 日本語をチャンネル登録してください。",
-    "ko": "이 역사에서 가장 깊이 와닿은 교훈은 무엇인가요? 댓글로 생각을 나누어 주시고 Hikmah Archive 한국어를 구독해 주세요.",
+FALLBACK_VARIATIONS = {
+    "en": [
+        "What struck you most about \"{title}\"? Share your reflection below and subscribe to Hikmah Archive.",
+        "Which historical detail from \"{title}\" surprised you? Let us know in the comments!",
+        "History preserves timeless lessons—what takeaway from \"{title}\" stays with you today?",
+        "Have you explored this chapter of Islamic heritage before? Share your thoughts on \"{title}\" below.",
+    ],
+    "es": [
+        "¿Qué te llamó más la atención de \"{title}\"? Comparte tu reflexión abajo y suscríbete a Hikmah Archive Español.",
+        "¿Qué detalle histórico de \"{title}\" te sorprendió más? Cuéntanos en los comentarios.",
+        "La historia guarda lecciones eternas: ¿qué enseñanza te deja \"{title}\"?",
+        "¿Conocías este capítulo de nuestra historia? Deja tu opinión sobre \"{title}\" abajo.",
+    ],
+    "pt": [
+        "O que mais chamou sua atenção em \"{title}\"? Compartilhe sua reflexão abaixo e inscreva-se no Hikmah Archive Português.",
+        "Qual detalhe histórico de \"{title}\" mais surpreendeu você? Comente abaixo!",
+        "A história guarda lições eternas — qual aprendizado você leva de \"{title}\"?",
+        "Você já conhecia esse capítulo? Deixe sua opinião sobre \"{title}\" nos comentários.",
+    ],
+    "fr": [
+        "Qu'est-ce qui vous a le plus marqué dans \"{title}\" ? Partagez votre réflexion et abonnez-vous à Hikmah Archive Français.",
+        "Quel détail historique de \"{title}\" vous a le plus surpris ? Dites-le-nous en commentaire.",
+        "L'histoire renferme une sagesse intemporelle : quelle leçon retenez-vous de \"{title}\" ?",
+        "Connaissiez-vous ce chapitre ? Partagez votre avis sur \"{title}\" ci-dessous.",
+    ],
+    "de": [
+        "Was hat dich an \"{title}\" am meisten beeindruckt? Teile deine Gedanken unten und abonniere Hikmah Archive Deutsch.",
+        "Welches historische Detail aus \"{title}\" hat dich am meisten überrascht? Schreib es in die Kommentare!",
+        "Geschichte bewahrt zeitlose Weisheit – welche Lehre nimmst du aus \"{title}\" mit?",
+        "Kanntest du dieses Kapitel bereits? Teile deine Sicht zu \"{title}\" unten.",
+    ],
+    "ja": [
+        "「{title}」で最も心に響いた点はどこですか？ぜひコメント欄でご感想をお聞かせください。",
+        "「{title}」の歴史の中で特に印象に残った発見は何でしたか？ぜひ教えてください。",
+        "歴史には時代を超えた知恵があります。「{title}」からどんな学びを得ましたか？",
+        "この歴史的なテーマについてどう思われますか？「{title}」へのご感想をコメントでお待ちしています。",
+    ],
+    "ko": [
+        "\"{title}\"에서 가장 인상 깊었던 부분은 무엇인가요? 댓글로 생각을 나누어 주세요.",
+        "\"{title}\"의 역사적 이야기 중 가장 놀라웠던 사실은 무엇이었나요? 아래에 남겨주세요!",
+        "역사 속에는 시대를 초월한 지혜가 담겨 있습니다. \"{title}\"에서 어떤 교훈을 얻으셨나요?",
+        "이 역사적 주제에 대해 어떻게 생각하시나요? \"{title}\"에 대한 의견을 댓글로 공유해 주세요.",
+    ],
 }
 
 
-def _generate_first_comment(lang_code: str, title: str, topic_key: str) -> str:
+def _generate_unique_comment(lang_code: str, title: str, topic_key: str, recent_list: List[str]) -> str:
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     ch = get_channels("all")[lang_code]
-    if not api_key:
-        return FALLBACK_COMMENTS.get(lang_code, FALLBACK_COMMENTS["en"])
+    recent_block = "\n".join(f"- {r}" for r in recent_list[-6:]) or "- (none)"
 
-    prompt = (
-        f"Write ONE dignified, thought-provoking, respectful first comment in {ch['language_name']} "
-        f"for the '{ch['channel_name']}' video titled '{title}' (topic: {topic_key}).\n"
-        "Rules: 1-2 short sentences, ask a reflective question about this historical/wisdom topic, "
-        "invite viewers to share their thoughts, strictly scholarly & halal tone, no emojis spam (at most 1 subtle emoji). "
-        "Return ONLY the comment text."
-    )
-    try:
-        client = genai.Client(api_key=api_key)
-        resp = client.models.generate_content(
-            model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip(),
-            contents=prompt,
-            config=types.GenerateContentConfig(temperature=0.6),
+    if api_key:
+        prompt = (
+            f"Write ONE unique, dignified, thought-provoking first comment in {ch['language_name']} "
+            f"specifically about the '{ch['channel_name']}' video titled '{title}' (topic: {topic_key}).\n"
+            f"DO NOT repeat or closely mimic any of these recent comments:\n{recent_block}\n\n"
+            "Rules:\n"
+            "1. Reference the specific subject of the title naturally.\n"
+            "2. 1-2 short sentences with a reflective question inviting thoughtful discussion.\n"
+            "3. Strictly scholarly & halal tone, max 1 subtle emoji.\n"
+            "Return ONLY the comment text."
         )
-        text = re.sub(r"\s+", " ", (resp.text or "")).strip().strip('"')
-        if text:
-            return text[:450]
-    except Exception as exc:
-        print(f"[FirstComment:{lang_code}] Gemini fallback: {exc}")
-    return FALLBACK_COMMENTS.get(lang_code, FALLBACK_COMMENTS["en"])
+        try:
+            client = genai.Client(api_key=api_key)
+            resp = client.models.generate_content(
+                model=os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip(),
+                contents=prompt,
+                config=types.GenerateContentConfig(temperature=0.75),
+            )
+            text = re.sub(r"\s+", " ", (resp.text or "")).strip().strip('"')
+            if text and text not in recent_list:
+                return text[:450]
+        except Exception as exc:
+            print(f"[FirstComment:{lang_code}] Gemini fallback: {exc}")
+
+    pool = FALLBACK_VARIATIONS.get(lang_code, FALLBACK_VARIATIONS["en"])
+    short_title = title[:60].strip()
+    candidates = [tpl.format(title=short_title) for tpl in pool]
+    fresh = [c for c in candidates if c not in recent_list]
+    return random.choice(fresh or candidates)
 
 
 def _get_yt_service(ch: dict):
@@ -78,10 +122,8 @@ def _post_youtube_comment(lang_code: str, yt, video_id: str, comment_text: str) 
     if not (yt and video_id):
         return False
     try:
-        # Check if any comment already exists from the channel owner to prevent duplicates
         existing = yt.commentThreads().list(part="snippet", videoId=video_id, maxResults=5).execute()
         if existing.get("items"):
-            # If comments already exist and we missed recording locally, check if top comment is ours
             ch_res = yt.channels().list(part="id", mine=True).execute()
             my_cid = (ch_res.get("items") or [{}])[0].get("id")
             for item in existing["items"]:
@@ -137,7 +179,20 @@ def _parse_dt(iso_ts: str) -> datetime | None:
 def main() -> None:
     db = DatabaseManager()
     local = db._read_local()
-    commented: Set[str] = set(local.get("first_commented", []))
+    now = datetime.now(timezone.utc)
+    now_iso = now.isoformat()
+    cutoff_48h = now - timedelta(hours=48)
+    # Keep commented records for 72h (> 48h scan window) so expired items clean up safely without duplicates
+    cleanup_cutoff = now - timedelta(hours=72)
+
+    # Migrate legacy list format to timestamped dict {key: iso_ts}
+    raw_fc = local.get("first_commented_records")
+    if isinstance(raw_fc, dict):
+        commented_map: Dict[str, str] = dict(raw_fc)
+    else:
+        commented_map = {str(k): now_iso for k in local.get("first_commented", [])}
+
+    recent_comments_by_lang: Dict[str, List[str]] = local.get("recent_first_comments", {})
     videos: List[Dict] = list(local.get("videos", []))
 
     if db.supabase is not None:
@@ -151,8 +206,6 @@ def main() -> None:
         except Exception as exc:
             print(f"[FirstComment] Supabase read fallback: {exc}")
 
-    now = datetime.now(timezone.utc)
-    cutoff_48h = now - timedelta(hours=48)
     channels = get_channels("all")
     yt_services: Dict[str, object] = {}
     comment_cache: Dict[tuple, str] = {}
@@ -163,7 +216,7 @@ def main() -> None:
             yt_services[lang_code] = _get_yt_service(channels[lang_code])
         return yt_services[lang_code]
 
-    # 1. Process DB-tracked videos (all 7 languages, 48h window + any due scheduled videos)
+    # 1. Process DB-tracked videos (all 7 languages, 48h window)
     for v in videos[-100:]:
         lang = v.get("language_code", "en")
         if lang not in channels:
@@ -180,26 +233,29 @@ def main() -> None:
         yt_key = f"yt:{yt_id}" if yt_id else ""
         fb_key = f"fb:{fb_id}" if fb_id else ""
 
-        need_yt = bool(yt_id and yt_key not in commented and yt_dt and cutoff_48h <= yt_dt <= now)
-        need_fb = bool(fb_id and fb_key not in commented and fb_dt and cutoff_48h <= fb_dt <= now)
+        need_yt = bool(yt_id and yt_key not in commented_map and yt_dt and cutoff_48h <= yt_dt <= now)
+        need_fb = bool(fb_id and fb_key not in commented_map and fb_dt and cutoff_48h <= fb_dt <= now)
         if not (need_yt or need_fb):
             continue
 
         c_key = (lang, topic_key)
         if c_key not in comment_cache:
-            comment_cache[c_key] = _generate_first_comment(lang, title, topic_key)
+            recent_list = recent_comments_by_lang.get(lang, [])
+            txt = _generate_unique_comment(lang, title, topic_key, recent_list)
+            comment_cache[c_key] = txt
+            recent_comments_by_lang.setdefault(lang, []).append(txt)
+            recent_comments_by_lang[lang] = recent_comments_by_lang[lang][-10:]
         text = comment_cache[c_key]
 
         if need_yt and _post_youtube_comment(lang, _get_yt(lang), yt_id, text):
-            commented.add(yt_key)
+            commented_map[yt_key] = now_iso
             new_comments += 1
         if need_fb and _post_facebook_comment(lang, ch, fb_id, text):
-            commented.add(fb_key)
+            commented_map[fb_key] = now_iso
             new_comments += 1
 
-    # 2. Live 48-hour catch-up scan across all 7 YouTube channels & 7 Facebook pages (catches manual/delayed uploads)
+    # 2. Live 48-hour catch-up scan across all 7 YouTube & 7 Facebook channels
     for lang, ch in channels.items():
-        # YouTube live scan
         try:
             yt = _get_yt(lang)
             if yt:
@@ -212,20 +268,22 @@ def main() -> None:
                         v_res = yt.videos().list(part="snippet,status", id=",".join(vids)).execute()
                         for item in v_res.get("items", []):
                             vid = item["id"]
-                            if f"yt:{vid}" in commented:
+                            if f"yt:{vid}" in commented_map:
                                 continue
                             if item.get("status", {}).get("privacyStatus") != "public":
                                 continue
                             pub_dt = _parse_dt(item.get("snippet", {}).get("publishedAt", ""))
                             if pub_dt and pub_dt >= cutoff_48h:
-                                txt = _generate_first_comment(lang, item["snippet"].get("title", "Hikmah Archive"), "islamic-history")
+                                recent_list = recent_comments_by_lang.get(lang, [])
+                                txt = _generate_unique_comment(lang, item["snippet"].get("title", "Hikmah Archive"), "islamic-history", recent_list)
                                 if _post_youtube_comment(lang, yt, vid, txt):
-                                    commented.add(f"yt:{vid}")
+                                    commented_map[f"yt:{vid}"] = now_iso
+                                    recent_comments_by_lang.setdefault(lang, []).append(txt)
+                                    recent_comments_by_lang[lang] = recent_comments_by_lang[lang][-10:]
                                     new_comments += 1
         except Exception as exc:
             print(f"[FirstComment:Catchup:YT:{lang}] Warning: {exc}")
 
-        # Facebook live scan
         try:
             page_id = os.getenv(ch["fb_page_id_env"], "").strip()
             fb_tok = os.getenv(ch["fb_token_env"], "").strip()
@@ -238,22 +296,35 @@ def main() -> None:
                 if r.status_code == 200:
                     for item in r.json().get("data", []):
                         fid = item.get("id")
-                        if not fid or f"fb:{fid}" in commented:
+                        if not fid or f"fb:{fid}" in commented_map:
                             continue
                         if not item.get("published", True):
                             continue
                         cdt = _parse_dt(item.get("created_time", ""))
                         if cdt and cdt >= cutoff_48h:
-                            txt = _generate_first_comment(lang, item.get("title") or "Hikmah Archive", "islamic-history")
+                            recent_list = recent_comments_by_lang.get(lang, [])
+                            txt = _generate_unique_comment(lang, item.get("title") or "Hikmah Archive", "islamic-history", recent_list)
                             if _post_facebook_comment(lang, ch, fid, txt):
-                                commented.add(f"fb:{fid}")
+                                commented_map[f"fb:{fid}"] = now_iso
+                                recent_comments_by_lang.setdefault(lang, []).append(txt)
+                                recent_comments_by_lang[lang] = recent_comments_by_lang[lang][-10:]
                                 new_comments += 1
         except Exception as exc:
             print(f"[FirstComment:Catchup:FB:{lang}] Warning: {exc}")
 
-    local["first_commented"] = sorted(commented)[-1000:]
+    # 3. Auto-cleanup: remove commented IDs older than 72h (> 48h scan window) & compact logs
+    pruned_map = {
+        k: ts for k, ts in commented_map.items()
+        if (_parse_dt(ts) or now) >= cleanup_cutoff
+    }
+    removed_count = len(commented_map) - len(pruned_map)
+    local["first_commented_records"] = pruned_map
+    local.pop("first_commented", None)
+    local["recent_first_comments"] = recent_comments_by_lang
+    if len(local.get("activity_logs", [])) > 100:
+        local["activity_logs"] = local["activity_logs"][-100:]
     db._write_local(local)
-    print(f"[FirstComment] Completed. New comments posted: {new_comments}")
+    print(f"[FirstComment] Completed. New comments: {new_comments} | Cleaned (>72h) records: {removed_count}")
 
 
 if __name__ == "__main__":
