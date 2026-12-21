@@ -80,8 +80,31 @@ class Publisher:
         creds.refresh(Request())
         return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
+    @staticmethod
+    def _sanitize_yt_text(text: str) -> str:
+        # YouTube Data API v3 rejects '<' and '>' in title/description
+        return re.sub(r"[<>]+", "", text or "").strip()
+
+    @staticmethod
+    def _sanitize_yt_tags(raw_tags: list[str], max_total_chars: int = 500, max_items: int = 20) -> list[str]:
+        seen: set[str] = set()
+        clean: list[str] = []
+        total_len = 0
+        for t in raw_tags or []:
+            tag = re.sub(r"[<>#]+", "", str(t)).strip()
+            if not tag or tag.lower() in seen:
+                continue
+            # Account for quotes/comma overhead when tag contains spaces
+            cost = len(tag) + (2 if " " in tag else 0) + (1 if clean else 0)
+            if total_len + cost > max_total_chars or len(clean) >= max_items:
+                break
+            seen.add(tag.lower())
+            clean.append(tag)
+            total_len += cost
+        return clean
+
     def _format_title_with_hashtags(self, title: str, hashtags: list[str], is_short: bool, max_len: int = 100) -> str:
-        clean_title = " ".join((title or "").split()).strip()
+        clean_title = self._sanitize_yt_text(" ".join((title or "").split()))
         norm_tags = [t if t.startswith("#") else f"#{t}" for t in (hashtags or []) if t.strip()]
         if is_short:
             if not any(t.lower() == "#shorts" for t in norm_tags):
@@ -161,13 +184,14 @@ class Publisher:
         merged_tags = hashtags or ch.get("default_hashtags", [])
 
         final_title = self._format_title_with_hashtags(title, merged_tags, spec.is_short, max_len=100)
-        final_desc = self._append_hashtags_to_description(description, merged_tags, max_len=4900)
+        final_desc = self._sanitize_yt_text(self._append_hashtags_to_description(description, merged_tags, max_len=4900))
+        final_tags = self._sanitize_yt_tags(tags + [t.lstrip("#") for t in merged_tags], max_total_chars=500, max_items=20)
 
         body = {
             "snippet": {
                 "title": final_title,
                 "description": final_desc,
-                "tags": (tags + [t.lstrip("#") for t in merged_tags])[:20],
+                "tags": final_tags,
                 "categoryId": "27",  # Education
                 "defaultLanguage": lang_code,
                 "defaultAudioLanguage": lang_code,

@@ -77,28 +77,37 @@ async def _synthesize_chunk(
     voice: str,
     rate: str,
     out_mp3: Path,
+    retries: int = 3,
 ) -> Tuple[List[Dict], float]:
-    """Synthesize a single <=2400-char chunk and collect WordBoundary millisecond events."""
-    communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate)
-    words: List[Dict] = []
-    with open(out_mp3, "wb") as f:
-        async for chunk in communicate.stream():
-            ctype = chunk.get("type")
-            if ctype == "audio":
-                f.write(chunk["data"])
-            elif ctype == "WordBoundary":
-                # edge-tts offsets/durations are in 100-nanosecond ticks (10,000 ticks = 1 ms)
-                offset_ms = float(chunk.get("offset", 0)) / 10000.0
-                dur_ms = float(chunk.get("duration", 0)) / 10000.0
-                words.append(
-                    {
-                        "text": chunk.get("text", ""),
-                        "start_ms": offset_ms,
-                        "end_ms": offset_ms + max(dur_ms, 80.0),
-                    }
-                )
-    duration_sec = _ffprobe_duration(out_mp3)
-    return words, duration_sec
+    """Synthesize a single <=2400-char chunk with retry and collect WordBoundary millisecond events."""
+    last_err: Exception | None = None
+    for attempt in range(1, retries + 1):
+        try:
+            communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate)
+            words: List[Dict] = []
+            with open(out_mp3, "wb") as f:
+                async for chunk in communicate.stream():
+                    ctype = chunk.get("type")
+                    if ctype == "audio":
+                        f.write(chunk["data"])
+                    elif ctype == "WordBoundary":
+                        # edge-tts offsets/durations are in 100-nanosecond ticks (10,000 ticks = 1 ms)
+                        offset_ms = float(chunk.get("offset", 0)) / 10000.0
+                        dur_ms = float(chunk.get("duration", 0)) / 10000.0
+                        words.append(
+                            {
+                                "text": chunk.get("text", ""),
+                                "start_ms": offset_ms,
+                                "end_ms": offset_ms + max(dur_ms, 80.0),
+                            }
+                        )
+            duration_sec = _ffprobe_duration(out_mp3)
+            return words, duration_sec
+        except Exception as exc:
+            last_err = exc
+            if attempt < retries:
+                await asyncio.sleep(1.5 * attempt)
+    raise RuntimeError(f"edge-tts chunk failed after {retries} attempts: {last_err}")
 
 
 def _concat_audio_files(parts: List[Path], out_mp3: Path) -> None:
