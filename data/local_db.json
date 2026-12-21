@@ -16,6 +16,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-20T06:25:50.603306+00:00"
+    },
+    {
+      "topic_key": "house-of-wisdom-baghdad",
+      "topic_title": "The House of Wisdom in Baghdad",
+      "category": "Islamic Golden Age",
+      "video_mode": "short",
+      "created_at": "2026-12-21T00:33:07.959523+00:00"
     }
   ],
   "used_media_ids": [],
@@ -138,6 +145,125 @@
       "facebook_publish_at": "2026-12-20T07:50:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-20T06:43:15.060405+00:00"
+    },
+    {
+      "run_id": "20261221_003303_b68eaa",
+      "topic_key": "house-of-wisdom-baghdad",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "A Casa da Sabedoria: O Coração Intelectual de Bagdade",
+      "duration_sec": 39.6,
+      "youtube_video_id": "O3Sler68T8k",
+      "youtube_url": "https://www.youtube.com/shorts/O3Sler68T8k",
+      "youtube_publish_at": "2026-12-21T13:00:00+00:00",
+      "facebook_video_id": "1078216961970735",
+      "facebook_url": "https://www.facebook.com/reel/1078216961970735",
+      "facebook_publish_at": "2026-12-21T13:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T00:38:52.037168+00:00"
+    },
+    {
+      "run_id": "20261221_003303_b68eaa",
+      "topic_key": "house-of-wisdom-baghdad",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "La Casa de la Sabiduría: Cuando Bagdad iluminó el mundo",
+      "duration_sec": 41.976,
+      "youtube_video_id": "FgXMCQ87VRw",
+      "youtube_url": "https://www.youtube.com/shorts/FgXMCQ87VRw",
+      "youtube_publish_at": "2026-12-21T12:30:00+00:00",
+      "facebook_video_id": "1692291809003219",
+      "facebook_url": "https://www.facebook.com/reel/1692291809003219",
+      "facebook_publish_at": "2026-12-21T12:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T00:38:53.618668+00:00"
+    },
+    {
+      "run_id": "20261221_003303_b68eaa",
+      "topic_key": "house-of-wisdom-baghdad",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Inside Baghdad’s Legendary House of Wisdom 🏛️✨",
+      "duration_sec": 32.64,
+      "youtube_video_id": "QZGXO0K8JyQ",
+      "youtube_url": "https://www.youtube.com/shorts/QZGXO0K8JyQ",
+      "youtube_publish_at": "2026-12-21T19:00:00+00:00",
+      "facebook_video_id": "2455460308526321",
+      "facebook_url": "https://www.facebook.com/reel/2455460308526321",
+      "facebook_publish_at": "2026-12-21T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T00:39:16.212010+00:00"
+    },
+    {
+      "run_id": "20261221_003303_b68eaa",
+      "topic_key": "house-of-wisdom-baghdad",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "La Maison de la Sagesse : Quand Bagdad Éclairait le Monde",
+      "duration_sec": 35.976,
+      "youtube_video_id": "IFSXT_5BZJE",
+      "youtube_url": "https://www.youtube.com/shorts/IFSXT_5BZJE",
+      "youtube_publish_at": "2026-12-21T12:30:00+00:00",
+      "facebook_video_id": "1495631545861427",
+      "facebook_url": "https://www.facebook.com/reel/1495631545861427",
+      "facebook_publish_at": "2026-12-21T12:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T00:43:42.328771+00:00"
+    },
+    {
+      "run_id": "20261221_003303_b68eaa",
+      "topic_key": "house-of-wisdom-baghdad",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Das Haus der Weisheit: Bagdads Wiege des Wissens",
+      "duration_sec": 38.808,
+      "youtube_video_id": "epcas5UNfQA",
+      "youtube_url": "https://www.youtube.com/shorts/epcas5UNfQA",
+      "youtube_publish_at": "2026-12-21T12:00:00+00:00",
+      "facebook_video_id": "1695972681905997",
+      "facebook_url": "https://www.facebook.com/reel/1695972681905997",
+      "facebook_publish_at": "2026-12-21T12:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T00:44:00.167997+00:00"
+    },
+    {
+      "run_id": "20261221_003303_b68eaa",
+      "topic_key": "house-of-wisdom-baghdad",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "失われた知の都：バグダッド「知恵の館」が人類に残した光景",
+      "duration_sec": 39.888,
+      "youtube_video_id": "b3yx3TFe5oc",
+      "youtube_url": "https://www.youtube.com/shorts/b3yx3TFe5oc",
+      "youtube_publish_at": "2026-12-21T03:30:00+00:00",
+      "facebook_video_id": "1815074586420575",
+      "facebook_url": "https://www.facebook.com/reel/1815074586420575",
+      "facebook_publish_at": "2026-12-21T03:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T00:44:38.590340+00:00"
+    },
+    {
+      "run_id": "20261221_003303_b68eaa",
+      "topic_key": "house-of-wisdom-baghdad",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "바그다드 지혜의 집: 세계를 깨운 이슬람 황금기의 위대한 유산",
+      "duration_sec": 38.712,
+      "youtube_video_id": "RYe65b8ap7U",
+      "youtube_url": "https://www.youtube.com/shorts/RYe65b8ap7U",
+      "youtube_publish_at": "2026-12-21T04:00:00+00:00",
+      "facebook_video_id": "1166874672859543",
+      "facebook_url": "https://www.facebook.com/reel/1166874672859543",
+      "facebook_publish_at": "2026-12-21T04:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T00:46:22.771814+00:00"
     }
   ],
   "job_locks": {},
@@ -149,6 +275,14 @@
       "message": "Generated topic: The Master of the Astrolabe",
       "metadata": {},
       "created_at": "2026-12-20T06:25:50.873329+00:00"
+    },
+    {
+      "run_id": "20261221_003303_b68eaa",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: The House of Wisdom in Baghdad",
+      "metadata": {},
+      "created_at": "2026-12-21T00:33:08.161480+00:00"
     }
   ],
   "first_commented_records": {
@@ -198,5 +332,69 @@
       "중세 이슬람의 학자들이 별을 헤아리며 정교한 계산 도구를 빚어낸 것은, 우주라는 거대한 책 속에 담긴 창조의 섭리를 깊이 헤아리고자 했던 지혜의 또 다른 이름이었습니다. 오늘날 디지털 화면 너머로 편익을 누리는 우리가 잊고 사는 성찰의 무게를, 그 고대의 아스트롤라베는 어떻게 다시 일깨워 줄 수 있을까요? 🧭"
     ]
   },
-  "pending_first_comments": []
+  "pending_first_comments": [
+    {
+      "language_code": "pt",
+      "topic_key": "house-of-wisdom-baghdad",
+      "title": "A Casa da Sabedoria: O Coração Intelectual de Bagdade",
+      "youtube_video_id": "O3Sler68T8k",
+      "youtube_publish_at": "2026-12-21T13:00:00+00:00",
+      "facebook_video_id": "1078216961970735",
+      "facebook_publish_at": "2026-12-21T13:00:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "house-of-wisdom-baghdad",
+      "title": "La Casa de la Sabiduría: Cuando Bagdad iluminó el mundo",
+      "youtube_video_id": "FgXMCQ87VRw",
+      "youtube_publish_at": "2026-12-21T12:30:00+00:00",
+      "facebook_video_id": "1692291809003219",
+      "facebook_publish_at": "2026-12-21T12:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "house-of-wisdom-baghdad",
+      "title": "Inside Baghdad’s Legendary House of Wisdom 🏛️✨",
+      "youtube_video_id": "QZGXO0K8JyQ",
+      "youtube_publish_at": "2026-12-21T19:00:00+00:00",
+      "facebook_video_id": "2455460308526321",
+      "facebook_publish_at": "2026-12-21T19:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "house-of-wisdom-baghdad",
+      "title": "La Maison de la Sagesse : Quand Bagdad Éclairait le Monde",
+      "youtube_video_id": "IFSXT_5BZJE",
+      "youtube_publish_at": "2026-12-21T12:30:00+00:00",
+      "facebook_video_id": "1495631545861427",
+      "facebook_publish_at": "2026-12-21T12:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "house-of-wisdom-baghdad",
+      "title": "Das Haus der Weisheit: Bagdads Wiege des Wissens",
+      "youtube_video_id": "epcas5UNfQA",
+      "youtube_publish_at": "2026-12-21T12:00:00+00:00",
+      "facebook_video_id": "1695972681905997",
+      "facebook_publish_at": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "house-of-wisdom-baghdad",
+      "title": "失われた知の都：バグダッド「知恵の館」が人類に残した光景",
+      "youtube_video_id": "b3yx3TFe5oc",
+      "youtube_publish_at": "2026-12-21T03:30:00+00:00",
+      "facebook_video_id": "1815074586420575",
+      "facebook_publish_at": "2026-12-21T03:30:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "house-of-wisdom-baghdad",
+      "title": "바그다드 지혜의 집: 세계를 깨운 이슬람 황금기의 위대한 유산",
+      "youtube_video_id": "RYe65b8ap7U",
+      "youtube_publish_at": "2026-12-21T04:00:00+00:00",
+      "facebook_video_id": "1166874672859543",
+      "facebook_publish_at": "2026-12-21T04:00:00+00:00"
+    }
+  ]
 }
