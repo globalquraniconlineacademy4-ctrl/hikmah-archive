@@ -694,7 +694,9 @@
     "yt:k99HGyJsLwQ": "2026-12-21T20:32:48.268647+00:00",
     "fb:1047698491002873": "2026-12-21T20:32:48.268647+00:00",
     "yt:1vctcU6MOug": "2026-12-21T21:02:47.976961+00:00",
-    "fb:1150530004547487": "2026-12-21T21:02:47.976961+00:00"
+    "fb:1150530004547487": "2026-12-21T21:02:47.976961+00:00",
+    "yt:0yzAdJfDsng": "2026-12-21T23:02:46.614707+00:00",
+    "fb:1751001353251621": "2026-12-21T23:02:46.614707+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -712,7 +714,8 @@
     "en": [
       "To watch how Islamic scholarship married rigorous geometric precision with the vastness of the heavens reminds us that early science was an act of profound spiritual reflection. When scholars designed the astrolabe as a pocket universe, how might recovering this holistic worldview reshape our modern approach to knowledge and faith? 🌌",
       "Viewing the astrolabe not merely as a navigational tool, but as a terrestrial mirror of the divine order, illustrates how medieval polymaths united empirical science with metaphysical contemplation. How might we reintegrate this holistic pursuit of knowledge, where every measurement of the cosmos served to deepen *tawhid*, into our contemporary educational paradigms? astrolabe",
-      "It’s honestly mind-blowing to think about scholars from all over the world sitting together in Baghdad just translating, debating, and discovering. If you could time-travel back to the House of Wisdom for just one afternoon, which scholar or subject would you want to sit in on? 📚"
+      "It’s honestly mind-blowing to think about scholars from all over the world sitting together in Baghdad just translating, debating, and discovering. If you could time-travel back to the House of Wisdom for just one afternoon, which scholar or subject would you want to sit in on? 📚",
+      "It’s wild to think al-Kashi calculated pi to 16 decimal places by hand back in the 15th century just out of sheer curiosity for precision. What modern math problem do you think would blow the minds of our old polymaths the most? 📐"
     ],
     "fr": [
       "Il est fascinant de constater comment le maître de l'astrolabe traduisait la complexité de la voûte céleste en une géométrie sacrée, reliant l'ingéniosité humaine à l'ordre divin de l'univers astrolabe. Comment pouvons-nous raviver cette harmonie entre science exacte et conscience spirituelle à notre époque ? 🌌",
@@ -739,15 +742,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "en",
-      "topic_key": "al-kashi-pi-calculation",
-      "title": "Jamshid al-Kashi and the Exact Value of Pi in Islamic Mathematics",
-      "youtube_video_id": "0yzAdJfDsng",
-      "youtube_publish_at": "2026-12-21T23:00:00+00:00",
-      "facebook_video_id": "1751001353251621",
-      "facebook_publish_at": "2026-12-21T23:00:00+00:00"
-    },
     {
       "language_code": "ja",
       "topic_key": "al-kashi-pi-calculation",
