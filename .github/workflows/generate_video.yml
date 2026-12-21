@@ -1,17 +1,15 @@
 name: Hikmah Archive - Video Factory
 
 on:
-  schedule:
-    # 3 Render Batches (BST = UTC+6) -> Auto-DST IANA Native Publish Times
-    - cron: "30 21 * * *"         # Batch 1: Daily Short #1 (03:30 AM BST)
-    - cron: "0 3 * * 0,1,2,4,5,6" # Batch 2a: Medium Long Sun/Mon/Tue/Thu/Fri/Sat (09:00 AM BST)
-    - cron: "0 3 * * 3"           # Batch 2b: Deep-Dive Long Wed (09:00 AM BST)
-    - cron: "0 7 * * *"           # Batch 3: Daily Short #2 (01:00 PM BST)
   workflow_call:
     inputs:
       mode:
         required: false
         default: "short"
+        type: string
+      slot:
+        required: false
+        default: ""
         type: string
       region:
         required: false
@@ -36,6 +34,16 @@ on:
           - short
           - medium
           - deep_dive
+      slot:
+        description: "Target publish slot"
+        required: false
+        default: ""
+        type: choice
+        options:
+          - ""
+          - short_1
+          - short_2
+          - long
       region:
         description: "Target region"
         required: true
@@ -62,6 +70,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: hikmah-factory-${{ github.event.inputs.slot || inputs.slot || github.run_id }}
+  cancel-in-progress: false
 
 jobs:
   generate-and-publish:
@@ -102,31 +114,11 @@ jobs:
       - name: Resolve execution mode
         id: resolve
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ github.event_name }}" = "workflow_call" ]; then
-            echo "mode=${{ inputs.mode }}" >> $GITHUB_OUTPUT
-            echo "slot=" >> $GITHUB_OUTPUT
-            echo "region=${{ inputs.region }}" >> $GITHUB_OUTPUT
-            echo "platform=${{ inputs.platform }}" >> $GITHUB_OUTPUT
-            echo "topic=${{ inputs.topic }}" >> $GITHUB_OUTPUT
-          else
-            SCHED="${{ github.event.schedule }}"
-            if [ "$SCHED" = "0 3 * * 0,1,2,4,5,6" ]; then
-              echo "mode=medium" >> $GITHUB_OUTPUT
-              echo "slot=long" >> $GITHUB_OUTPUT
-            elif [ "$SCHED" = "0 3 * * 3" ]; then
-              echo "mode=deep_dive" >> $GITHUB_OUTPUT
-              echo "slot=long" >> $GITHUB_OUTPUT
-            elif [ "$SCHED" = "0 7 * * *" ]; then
-              echo "mode=short" >> $GITHUB_OUTPUT
-              echo "slot=short_2" >> $GITHUB_OUTPUT
-            else
-              echo "mode=short" >> $GITHUB_OUTPUT
-              echo "slot=short_1" >> $GITHUB_OUTPUT
-            fi
-            echo "region=all" >> $GITHUB_OUTPUT
-            echo "platform=all" >> $GITHUB_OUTPUT
-            echo "topic=" >> $GITHUB_OUTPUT
-          fi
+          echo "mode=${{ inputs.mode || 'short' }}" >> $GITHUB_OUTPUT
+          echo "slot=${{ inputs.slot || '' }}" >> $GITHUB_OUTPUT
+          echo "region=${{ inputs.region || 'all' }}" >> $GITHUB_OUTPUT
+          echo "platform=${{ inputs.platform || 'all' }}" >> $GITHUB_OUTPUT
+          echo "topic=${{ inputs.topic || '' }}" >> $GITHUB_OUTPUT
 
       - name: Run Hikmah Archive Pipeline
         env:

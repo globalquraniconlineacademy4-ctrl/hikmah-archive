@@ -28,7 +28,7 @@ def main() -> None:
     parser.add_argument(
         "--slot",
         choices=["", "short_1", "short_2", "long"],
-        default=os.getenv("PUBLISH_SLOT", ""),
+        default="",
     )
     parser.add_argument(
         "--topic",

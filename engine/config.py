@@ -53,15 +53,16 @@ FORBIDDEN_VISUAL_TERMS = [
 ]
 
 
-# Country-Native Fixed Publish Schedule (IANA Timezones -> Auto-DST)
+# Country-Native Fixed Publish Schedule (IANA Timezones -> Auto-DST, all within 08:00-22:00 local)
+# Order per day: Short #1 (morning) -> Short #2 (afternoon) -> Long (evening / 3rd slot)
 NATIVE_PUBLISH_SLOTS: Dict[str, Dict[str, object]] = {
-    "ja": {"tz": "Asia/Tokyo", "short_1": (12, 30), "long": (18, 0), "short_2": (21, 0)},
-    "ko": {"tz": "Asia/Seoul", "short_1": (13, 0), "long": (18, 30), "short_2": (21, 30)},
-    "de": {"tz": "Europe/Berlin", "short_1": (13, 0), "long": (17, 0), "short_2": (21, 0)},
-    "fr": {"tz": "Europe/Paris", "short_1": (13, 30), "long": (17, 30), "short_2": (21, 30)},
-    "es": {"tz": "America/Mexico_City", "short_1": (6, 30), "long": (14, 30), "short_2": (18, 30)},
-    "pt": {"tz": "America/Sao_Paulo", "short_1": (10, 0), "long": (18, 0), "short_2": (21, 30)},
-    "en": {"tz": "America/New_York", "short_1": (14, 0), "long": (18, 0), "short_2": (21, 0)},
+    "ja": {"tz": "Asia/Tokyo", "short_1": (10, 0), "short_2": (15, 0), "long": (20, 0)},
+    "ko": {"tz": "Asia/Seoul", "short_1": (10, 30), "short_2": (15, 30), "long": (20, 30)},
+    "de": {"tz": "Europe/Berlin", "short_1": (9, 0), "short_2": (14, 0), "long": (19, 30)},
+    "fr": {"tz": "Europe/Paris", "short_1": (9, 30), "short_2": (14, 30), "long": (20, 0)},
+    "pt": {"tz": "America/Sao_Paulo", "short_1": (8, 30), "short_2": (13, 30), "long": (19, 30)},
+    "es": {"tz": "America/Mexico_City", "short_1": (8, 30), "short_2": (13, 30), "long": (19, 0)},
+    "en": {"tz": "America/New_York", "short_1": (9, 0), "short_2": (14, 0), "long": (19, 30)},
 }
 
 
@@ -88,15 +89,15 @@ FORMAT_SPECS: Dict[str, FormatSpec] = {
         width=1080,
         height=1920,
         fps=60,
-        min_duration_sec=28,
-        max_duration_sec=42,
-        target_duration_sec=35,
-        min_words=85,
-        max_words=105,
-        min_scenes=10,
-        max_scenes=12,
+        min_duration_sec=40,
+        max_duration_sec=58,
+        target_duration_sec=49,
+        min_words=115,
+        max_words=145,
+        min_scenes=12,
+        max_scenes=15,
         is_short=True,
-        safety_buffer_hours=6,
+        safety_buffer_hours=4,
     ),
     "medium": FormatSpec(
         mode="medium",

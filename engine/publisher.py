@@ -6,6 +6,7 @@ import html
 import os
 import re
 import time
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Dict, Optional, Tuple
@@ -39,9 +40,9 @@ class Publisher:
             return slot
         if mode in ("medium", "deep_dive"):
             return "long"
-        # Auto-pick based on current BST hour: 03:30 AM BST (~21:30 UTC) -> short_1; 12:00 PM BST (~06:00 UTC) -> short_2
+        # Auto-pick based on current BST hour: 02:30 AM BST -> short_1; 07:30 AM BST -> short_2
         bst_hour = (datetime.now(timezone.utc) + timedelta(hours=6)).hour
-        return "short_1" if bst_hour < 9 else "short_2"
+        return "short_1" if bst_hour < 5 else "short_2"
 
     def compute_publish_time(
         self,
@@ -102,6 +103,47 @@ class Publisher:
             clean.append(tag)
             total_len += cost
         return clean
+
+    @staticmethod
+    def _normalize_tag_key(tag: str) -> str:
+        nfkd = unicodedata.normalize("NFKD", tag.lstrip("#").strip().lower())
+        return "".join(ch for ch in nfkd if not unicodedata.combining(ch))
+
+    def _format_facebook_caption(self, title: str, description: str, hashtags: list[str], max_len: int = 2000) -> Tuple[str, str]:
+        """Strictly 3-part Facebook caption: 1-line title (no #) + 2-3 line body + 1 unique 4-5 hashtag block."""
+        clean_title = re.sub(r"#[^\s#]+", "", title or "")
+        clean_title = re.sub(r"(?i)#shorts?\b", "", clean_title)
+        clean_title = " ".join(clean_title.split()).strip(" -|")[:140]
+
+        clean_desc = re.sub(r"#[^\s#]+", "", description or "")
+        clean_desc = re.sub(r"(?i)#shorts?\b", "", clean_desc)
+        # Keep 1 short paragraph (max 2-3 lines / ~260 chars)
+        paragraphs = [p.strip() for p in re.split(r"\n\s*\n", clean_desc) if p.strip()]
+        short_body = " ".join((paragraphs[0] if paragraphs else clean_desc).split())
+        if len(short_body) > 260:
+            short_body = short_body[:257].rsplit(" ", 1)[0].rstrip(".,;:") + "..."
+
+        seen_keys: set[str] = set()
+        unique_tags: list[str] = []
+        for raw in hashtags or []:
+            t = raw.strip()
+            if not t:
+                continue
+            if not t.startswith("#"):
+                t = f"#{t}"
+            key = self._normalize_tag_key(t)
+            if not key or key in ("short", "shorts") or key in seen_keys:
+                continue
+            seen_keys.add(key)
+            unique_tags.append(t)
+            if len(unique_tags) >= 5:
+                break
+
+        tag_block = " ".join(unique_tags)
+        parts = [p for p in (clean_title, short_body, tag_block) if p]
+        full_caption = "\n\n".join(parts)[:max_len]
+        body_with_tags = "\n\n".join([p for p in (short_body, tag_block) if p])[:4500]
+        return clean_title, full_caption
 
     def _format_title_with_hashtags(self, title: str, hashtags: list[str], is_short: bool, max_len: int = 100) -> str:
         clean_title = self._sanitize_yt_text(" ".join((title or "").split()))
@@ -256,14 +298,7 @@ class Publisher:
 
         spec = FORMAT_SPECS[mode]
         merged_tags = hashtags or ch.get("default_hashtags", [])
-        # Facebook: never include #Shorts and never duplicate hashtags in title
-        fb_title = re.sub(r"(?i)#shorts?\b", "", title or "").strip()[:250]
-        fb_desc = self._append_hashtags_to_description(
-            description,
-            merged_tags,
-            max_len=4500,
-            exclude_shorts=True,
-        )
+        fb_title, fb_caption = self._format_facebook_caption(title, description, merged_tags, max_len=2000)
         should_schedule, sched_ts = self._resolve_fb_schedule(publish_at)
         file_size = video_path.stat().st_size
 
@@ -296,7 +331,7 @@ class Publisher:
                 "upload_phase": "finish",
                 "video_id": video_id,
                 "access_token": page_token,
-                "description": f"{fb_title}\n\n{fb_desc}"[:2000],
+                "description": fb_caption[:2000],
             }
             if should_schedule:
                 finish_payload["video_state"] = "SCHEDULED"
@@ -355,7 +390,7 @@ class Publisher:
             "upload_session_id": session_id,
             "access_token": page_token,
             "title": fb_title[:250],
-            "description": fb_desc[:4500],
+            "description": fb_caption[:4500],
             "published": "false",
             "scheduled_publish_time": str(sched_ts),
         }
@@ -395,42 +430,50 @@ class Publisher:
             return
         resolved_slot = self.resolve_slot_name(mode, slot_name)
         batch_labels = {
-            "short_1": "Batch 1 — Short #1",
-            "long": f"Batch 2 — {'Deep-Dive' if mode == 'deep_dive' else 'Medium'} Long",
-            "short_2": "Batch 3 — Short #2",
+            "short_1": "Short #1",
+            "long": "Deep-Dive" if mode == "deep_dive" else "Medium",
+            "short_2": "Short #2",
         }
-        title_display = master_title or topic_title
-        dur_display = f"{avg_duration_sec:.1f}s" if avg_duration_sec else mode
+        batch_name = batch_labels.get(resolved_slot, mode)
+        if avg_duration_sec >= 60:
+            dur_display = f"{int(round(avg_duration_sec // 60))}m"
+        elif avg_duration_sec > 0:
+            dur_display = f"{avg_duration_sec:.0f}s"
+        else:
+            dur_display = mode
+
+        ok_count = sum(1 for info in results.values() if info.get("youtube_url") or info.get("facebook_url"))
+        total_count = len(results)
+        bst_tz = ZoneInfo("Asia/Dhaka")
+        now_bst = datetime.now(bst_tz)
 
         lines = [
-            f"⏰ PRE-SCHEDULED ({batch_labels.get(resolved_slot, mode)}) READY!",
-            f"✨ {len(results)} Channels Locked & Subtitled (Auto-DST Native Times)",
-            "",
-            f"📌 Title: {title_display}",
-            f"⏱️ Duration: {dur_display}",
-            f"🏷️ Topic: {topic_title}",
+            f"🎬 <b>{html.escape(BRAND_NAME)} — {html.escape(batch_name)} ({dur_display}) | {ok_count}/{total_count} OK</b>",
+            f"📌 {html.escape(topic_title)}",
             "",
         ]
-        bst_tz = ZoneInfo("Asia/Dhaka")
         ordered_langs = [l for l in LANG_DISPLAY_ORDER if l in results] + [l for l in results if l not in LANG_DISPLAY_ORDER]
         for lang in ordered_langs:
             info = results[lang]
-            yt = info.get("youtube_url") or "—"
-            fb = info.get("facebook_url") or "—"
+            yt_url = info.get("youtube_url")
+            fb_url = info.get("facebook_url")
+            yt_link = f'<a href="{html.escape(yt_url)}">YT</a>' if yt_url else "YT —"
+            fb_link = f'<a href="{html.escape(fb_url)}">FB</a>' if fb_url else "FB —"
+
             pub_utc: Optional[datetime] = info.get("publish_at")
             if pub_utc:
-                local_tz = ZoneInfo(str(NATIVE_PUBLISH_SLOTS[lang]["tz"]))
-                loc_str = pub_utc.astimezone(local_tz).strftime("%I:%M %p %Z")
-                bst_str = pub_utc.astimezone(bst_tz).strftime("%I:%M %p BST")
-                time_label = f"{loc_str} / {bst_str}"
+                pub_bst = pub_utc.astimezone(bst_tz)
+                if pub_bst.date() == now_bst.date():
+                    day_lbl = "আজ"
+                elif pub_bst.date() == (now_bst + timedelta(days=1)).date():
+                    day_lbl = "কাল"
+                else:
+                    day_lbl = pub_bst.strftime("%d %b")
+                time_label = f"{day_lbl} {pub_bst.strftime('%I:%M %p').lstrip('0')}"
             else:
                 time_label = "—"
-            lines.append(f"🌐 [{lang.upper()}] ({time_label}):")
-            lines.append(f"  🔴 YouTube: {yt}")
-            lines.append(f"  🔵 Facebook: {fb}")
-            lines.append("")
 
-        lines.append(f"🌟 {BRAND_NAME} 100% Autonomous Factory")
+            lines.append(f"🌐 {lang.upper()} — {time_label} | {yt_link} • {fb_link}")
 
         try:
             r = requests.post(
@@ -438,6 +481,7 @@ class Publisher:
                 json={
                     "chat_id": self.tg_chat_id,
                     "text": "\n".join(lines)[:4000],
+                    "parse_mode": "HTML",
                     "disable_web_page_preview": True,
                 },
                 timeout=20,
