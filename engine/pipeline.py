@@ -87,6 +87,14 @@ class VideoFactoryPipeline:
             out_path=thumb_out,
         )
 
+        # Pre-upload validation: non-empty MP4 & Shorts < 60s
+        if not out_mp4.is_file() or out_mp4.stat().st_size <= 0:
+            raise RuntimeError(f"Rendered MP4 missing or empty: {out_mp4}")
+        if mode == "short" and voice_res["duration_sec"] >= 60.0:
+            raise RuntimeError(
+                f"Short duration {voice_res['duration_sec']:.1f}s exceeds 60s limit for {lang_code}"
+            )
+
         yt_id, yt_url = None, None
         fb_id, fb_url = None, None
 
