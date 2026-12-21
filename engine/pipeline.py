@@ -116,6 +116,7 @@ class VideoFactoryPipeline:
                     description=loc["description"],
                     publish_at=publish_at,
                     hashtags=loc.get("hashtags"),
+                    thumb_path=thumb_out,
                 )
             except Exception as exc:
                 print(f"[Pipeline:{lang_code}] Facebook publish error: {exc}")

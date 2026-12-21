@@ -245,6 +245,7 @@ class Publisher:
         description: str,
         publish_at: datetime,
         hashtags: Optional[list[str]] = None,
+        thumb_path: Optional[Path] = None,
     ) -> Tuple[Optional[str], Optional[str]]:
         ch = get_channels("all")[lang_code]
         page_id = os.getenv(ch["fb_page_id_env"], "").strip()
@@ -360,6 +361,19 @@ class Publisher:
         }
         fin_resp = requests.post(f"{GRAPH_BASE}/{page_id}/videos", data=fin_payload, timeout=60)
         fin_resp.raise_for_status()
+        if thumb_path and thumb_path.exists():
+            try:
+                with open(thumb_path, "rb") as tf:
+                    t_resp = requests.post(
+                        f"{GRAPH_BASE}/{video_id}/thumbnails",
+                        files={"source": ("thumb.jpg", tf, "image/jpeg")},
+                        data={"is_preferred": "true", "access_token": page_token},
+                        timeout=45,
+                    )
+                if t_resp.status_code != 200:
+                    print(f"[Facebook:{lang_code}] Thumbnail upload warning: {t_resp.status_code} {t_resp.text[:120]}")
+            except Exception as exc:
+                print(f"[Facebook:{lang_code}] Thumbnail upload warning: {exc}")
         url = f"https://www.facebook.com/{page_id}/videos/{video_id}"
         print(f"[Facebook:{lang_code}] Long video scheduled: {url}")
         return video_id, url
