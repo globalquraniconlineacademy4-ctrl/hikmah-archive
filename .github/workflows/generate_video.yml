@@ -6,7 +6,7 @@ on:
     - cron: "30 21 * * *"         # Batch 1: Daily Short #1 (03:30 AM BST)
     - cron: "0 3 * * 0,1,2,4,5,6" # Batch 2a: Medium Long Sun/Mon/Tue/Thu/Fri/Sat (09:00 AM BST)
     - cron: "0 3 * * 3"           # Batch 2b: Deep-Dive Long Wed (09:00 AM BST)
-    - cron: "0 6 * * *"           # Batch 3: Daily Short #2 (12:00 PM BST)
+    - cron: "0 7 * * *"           # Batch 3: Daily Short #2 (01:00 PM BST)
   workflow_call:
     inputs:
       mode:
@@ -116,7 +116,7 @@ jobs:
             elif [ "$SCHED" = "0 3 * * 3" ]; then
               echo "mode=deep_dive" >> $GITHUB_OUTPUT
               echo "slot=long" >> $GITHUB_OUTPUT
-            elif [ "$SCHED" = "0 6 * * *" ]; then
+            elif [ "$SCHED" = "0 7 * * *" ]; then
               echo "mode=short" >> $GITHUB_OUTPUT
               echo "slot=short_2" >> $GITHUB_OUTPUT
             else
