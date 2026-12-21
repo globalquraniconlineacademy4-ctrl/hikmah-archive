@@ -23,6 +23,13 @@
       "category": "Islamic Golden Age",
       "video_mode": "short",
       "created_at": "2026-12-21T00:33:07.959523+00:00"
+    },
+    {
+      "topic_key": "al-kashi-pi-calculation",
+      "topic_title": "Jamshid al-Kashi and the Exact Value of Pi",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "medium",
+      "created_at": "2026-12-21T10:01:26.676693+00:00"
     }
   ],
   "used_media_ids": [],
@@ -264,6 +271,125 @@
       "facebook_publish_at": "2026-12-21T04:00:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-21T00:46:22.771814+00:00"
+    },
+    {
+      "run_id": "20261221_100100_e53f2e",
+      "topic_key": "al-kashi-pi-calculation",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Jamshid al-Kashi y el Valor Exacto de Pi",
+      "duration_sec": 439.944,
+      "youtube_video_id": "k99HGyJsLwQ",
+      "youtube_url": "https://www.youtube.com/watch?v=k99HGyJsLwQ",
+      "youtube_publish_at": "2026-12-21T20:30:00+00:00",
+      "facebook_video_id": "1047698491002873",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/1047698491002873",
+      "facebook_publish_at": "2026-12-21T20:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T10:19:17.027019+00:00"
+    },
+    {
+      "run_id": "20261221_100100_e53f2e",
+      "topic_key": "al-kashi-pi-calculation",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Como este matemático calculou Pi com precisão impressionante em 1424",
+      "duration_sec": 448.944,
+      "youtube_video_id": "1vctcU6MOug",
+      "youtube_url": "https://www.youtube.com/watch?v=1vctcU6MOug",
+      "youtube_publish_at": "2026-12-21T21:00:00+00:00",
+      "facebook_video_id": "1150530004547487",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/1150530004547487",
+      "facebook_publish_at": "2026-12-21T21:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T10:20:00.108872+00:00"
+    },
+    {
+      "run_id": "20261221_100100_e53f2e",
+      "topic_key": "al-kashi-pi-calculation",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Jamshid al-Kashi : Le secret mathématique de Pi au XVe siècle",
+      "duration_sec": 413.496,
+      "youtube_video_id": "4ga3sSchssM",
+      "youtube_url": "https://www.youtube.com/watch?v=4ga3sSchssM",
+      "youtube_publish_at": "2026-12-21T16:30:00+00:00",
+      "facebook_video_id": "1173194842285493",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/1173194842285493",
+      "facebook_publish_at": "2026-12-21T16:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T10:35:02.498614+00:00"
+    },
+    {
+      "run_id": "20261221_100100_e53f2e",
+      "topic_key": "al-kashi-pi-calculation",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Jamshid al-Kashi und das Geheimnis der Kreiszahl Pi",
+      "duration_sec": 445.632,
+      "youtube_video_id": "4LhPmJHO7bA",
+      "youtube_url": "https://www.youtube.com/watch?v=4LhPmJHO7bA",
+      "youtube_publish_at": "2026-12-21T16:00:00+00:00",
+      "facebook_video_id": "1519442083467876",
+      "facebook_url": "https://www.facebook.com/1430916140114831/videos/1519442083467876",
+      "facebook_publish_at": "2026-12-21T16:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T10:38:08.559673+00:00"
+    },
+    {
+      "run_id": "20261221_100100_e53f2e",
+      "topic_key": "al-kashi-pi-calculation",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Jamshid al-Kashi and the Exact Value of Pi in Islamic Mathematics",
+      "duration_sec": 465.12,
+      "youtube_video_id": "0yzAdJfDsng",
+      "youtube_url": "https://www.youtube.com/watch?v=0yzAdJfDsng",
+      "youtube_publish_at": "2026-12-21T23:00:00+00:00",
+      "facebook_video_id": "1751001353251621",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/1751001353251621",
+      "facebook_publish_at": "2026-12-21T23:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T10:43:41.060479+00:00"
+    },
+    {
+      "run_id": "20261221_100100_e53f2e",
+      "topic_key": "al-kashi-pi-calculation",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "驚異の円周率計算：15世紀サマルカンドの天才数学者アル＝カーシー",
+      "duration_sec": 469.104,
+      "youtube_video_id": "D8EUA2FVP1k",
+      "youtube_url": "https://www.youtube.com/watch?v=D8EUA2FVP1k",
+      "youtube_publish_at": "2026-12-22T09:00:00+00:00",
+      "facebook_video_id": "1185983993964176",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/1185983993964176",
+      "facebook_publish_at": "2026-12-22T09:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T10:52:37.918039+00:00"
+    },
+    {
+      "run_id": "20261221_100100_e53f2e",
+      "topic_key": "al-kashi-pi-calculation",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "원주율의 한계를 깨부딴 이슬람 천재 수학자, 잠시드 알 카시",
+      "duration_sec": 476.904,
+      "youtube_video_id": "KXOtIk09IHE",
+      "youtube_url": "https://www.youtube.com/watch?v=KXOtIk09IHE",
+      "youtube_publish_at": "2026-12-22T09:30:00+00:00",
+      "facebook_video_id": "1488032942859626",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1488032942859626",
+      "facebook_publish_at": "2026-12-22T09:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T10:54:33.168723+00:00"
     }
   ],
   "job_locks": {},
@@ -283,6 +409,14 @@
       "message": "Generated topic: The House of Wisdom in Baghdad",
       "metadata": {},
       "created_at": "2026-12-21T00:33:08.161480+00:00"
+    },
+    {
+      "run_id": "20261221_100100_e53f2e",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Jamshid al-Kashi and the Exact Value of Pi",
+      "metadata": {},
+      "created_at": "2026-12-21T10:01:27.328980+00:00"
     }
   ],
   "first_commented_records": {
@@ -383,6 +517,69 @@
       "youtube_publish_at": "2026-12-21T12:00:00+00:00",
       "facebook_video_id": "1695972681905997",
       "facebook_publish_at": "2026-12-21T12:00:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-kashi-pi-calculation",
+      "title": "Jamshid al-Kashi y el Valor Exacto de Pi",
+      "youtube_video_id": "k99HGyJsLwQ",
+      "youtube_publish_at": "2026-12-21T20:30:00+00:00",
+      "facebook_video_id": "1047698491002873",
+      "facebook_publish_at": "2026-12-21T20:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-kashi-pi-calculation",
+      "title": "Como este matemático calculou Pi com precisão impressionante em 1424",
+      "youtube_video_id": "1vctcU6MOug",
+      "youtube_publish_at": "2026-12-21T21:00:00+00:00",
+      "facebook_video_id": "1150530004547487",
+      "facebook_publish_at": "2026-12-21T21:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-kashi-pi-calculation",
+      "title": "Jamshid al-Kashi : Le secret mathématique de Pi au XVe siècle",
+      "youtube_video_id": "4ga3sSchssM",
+      "youtube_publish_at": "2026-12-21T16:30:00+00:00",
+      "facebook_video_id": "1173194842285493",
+      "facebook_publish_at": "2026-12-21T16:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-kashi-pi-calculation",
+      "title": "Jamshid al-Kashi und das Geheimnis der Kreiszahl Pi",
+      "youtube_video_id": "4LhPmJHO7bA",
+      "youtube_publish_at": "2026-12-21T16:00:00+00:00",
+      "facebook_video_id": "1519442083467876",
+      "facebook_publish_at": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-kashi-pi-calculation",
+      "title": "Jamshid al-Kashi and the Exact Value of Pi in Islamic Mathematics",
+      "youtube_video_id": "0yzAdJfDsng",
+      "youtube_publish_at": "2026-12-21T23:00:00+00:00",
+      "facebook_video_id": "1751001353251621",
+      "facebook_publish_at": "2026-12-21T23:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-kashi-pi-calculation",
+      "title": "驚異の円周率計算：15世紀サマルカンドの天才数学者アル＝カーシー",
+      "youtube_video_id": "D8EUA2FVP1k",
+      "youtube_publish_at": "2026-12-22T09:00:00+00:00",
+      "facebook_video_id": "1185983993964176",
+      "facebook_publish_at": "2026-12-22T09:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-kashi-pi-calculation",
+      "title": "원주율의 한계를 깨부딴 이슬람 천재 수학자, 잠시드 알 카시",
+      "youtube_video_id": "KXOtIk09IHE",
+      "youtube_publish_at": "2026-12-22T09:30:00+00:00",
+      "facebook_video_id": "1488032942859626",
+      "facebook_publish_at": "2026-12-22T09:30:00+00:00"
     }
   ]
 }
