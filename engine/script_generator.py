@@ -80,10 +80,17 @@ MANDATORY RULES (STRICTLY HALAL, FACELESS & ACCURATE):
    - NEVER include humans, faces, silhouettes of people, animals, birds, horses, statues, or musical instruments in `visual_prompt`.
    - Use Dark Navy Blue (#0A1128) and Antique Gold (#D4AF37) cinematic lighting cues.
 5. AMBIENT AUDIO: For each scene, pick `ambient_sfx` ONLY from: "wind", "rain", "ocean", "space", "whoosh". (NO music, NO instruments).
-6. LENGTH & STRUCTURE for mode '{mode}':
+6. HIGH-RETENTION HOOK & CLOSING RULES:
+   - STRICTLY BANNED INTROS: NEVER start Scene 1 with generic filler like "Welcome back", "Today we will talk about", "In this video", "Hello everyone", or "Let's explore".
+   - SCENE 1 HOOK (First 1.5-3 seconds): Open IMMEDIATELY with a dignified, historically verified contrast, little-known fact, or deep curiosity-gap question. No exaggerated clickbait or false claims.
+   - CLOSING / LOOP ({'for Shorts' if spec.is_short else 'for Documentary'}): {'End the final scene with a resonant reflection or smooth narrative loop back to Scene 1 so viewers watch to the end and reflect in comments.' if spec.is_short else 'End with a timeless, thought-provoking takeaway.'}
+7. THUMBNAIL RULES (CLEAN & 2-4 WORDS):
+   - `thumbnail_headline`: Strictly 2 to 4 punchy words that COMPLEMENT (never copy) `topic_title`.
+   - `thumbnail_prompt`: ONE clear, uncluttered focal subject (e.g., a single brass astrolabe, an illuminated manuscript, a lone grand arch) with dramatic, dignified lighting and varied mood (twilight indigo, warm lantern amber, starlit silhouette, or golden dawn) so thumbnails never look repetitive.
+8. LENGTH & STRUCTURE for mode '{mode}':
    - Target word count: {spec.min_words} to {spec.max_words} words total across narration.
    - Scene count: {spec.min_scenes} to {spec.max_scenes} scenes.
-   - Tone: Calm, awe-inspiring, scholarly, dignified. Start with a strong, truthful hook in scene 1.
+   - Tone: Calm, awe-inspiring, scholarly, dignified.
 
 Return strict JSON with this exact schema:
 {{
@@ -92,8 +99,8 @@ Return strict JSON with this exact schema:
   "hook_banner": "4 to 6 word curiosity hook for top of video",
   "category": "One of {categories_str}",
   "historical_sources": ["Source 1", "Source 2"],
-  "thumbnail_headline": "3 to 5 punchy words for thumbnail",
-  "thumbnail_prompt": "Cinematic faceless visual prompt in Dark Navy Blue and Antique Gold, no people, no animals, no text",
+  "thumbnail_headline": "Strictly 2 to 4 punchy words (never copy topic_title)",
+  "thumbnail_prompt": "One clear uncluttered focal subject, dramatic dignified lighting, Dark Navy Blue and Antique Gold, no people, no animals, no text",
   "scenes": [
     {{
       "scene_number": 1,
@@ -131,7 +138,7 @@ Return strict JSON:
   "description": "Engaging 2-3 paragraph description citing historical context, CTA, and hashtags",
   "tags": ["tag1", "tag2", "... up to 12 tags"],
   "hashtags": {json.dumps(ch["default_hashtags"])},
-  "thumbnail_headline": "{master.get('thumbnail_headline', master['topic_title'][:32])}"
+  "thumbnail_headline": "Strictly 2 to 4 punchy words complementing the title (never copy the title)"
 }}
 """
             meta = self._call_gemini_json(meta_prompt, temperature=0.5)
@@ -161,9 +168,11 @@ Translate and NATIVELY ADAPT (not robotic literal translation) the following scr
 
 RULES:
 - Keep the exact same number of scenes ({len(narrations)}) and preserve all historical facts, Qur'an/Hadith references, and scholarly dignity.
+- SCENE 1 HOOK: Do NOT translate word-for-word! Craft a natural, dignified, spoken {ch['language_name']} hook for Scene 1 (no generic "Welcome/In this video" intros) that sparks curiosity in 1.5-3 seconds.
+- FINAL SCENE: Preserve a resonant closing reflection or smooth narrative loop in natural {ch['language_name']}.
 - Keep narration length proportional so spoken duration matches {spec.min_duration_sec}-{spec.max_duration_sec} seconds.
 - Include CTA naturally in description: "{ch['cta_short'] if spec.is_short else ch['cta_long']}"
-- Generate a short 2-5 word `thumbnail_headline` in {ch['language_name']}.
+- Generate a short, complementary `thumbnail_headline` of strictly 2 to 4 punchy words in {ch['language_name']} (never copy the title).
 
 Master Title: {master['topic_title']}
 Master Thumbnail Headline: {master.get('thumbnail_headline', '')}
@@ -177,7 +186,7 @@ Return strict JSON:
   "description": "Native 2-3 paragraph description with CTA and hashtags",
   "tags": ["high-search native tag 1 in {ch['language_name']}", "native tag 2", "... up to 15 local SEO tags"],
   "hashtags": ["#HikmahArchive", "4 high-reach NATIVE {ch['language_name']} hashtags (in {ch['language_name']} script, NOT English) tailored to {ch['language_name']} audiences"],
-  "thumbnail_headline": "2-5 punchy words in {ch['language_name']}",
+  "thumbnail_headline": "Strictly 2 to 4 punchy words in {ch['language_name']} (never copy title)",
   "scenes": [
     {{
       "scene_number": 1,
