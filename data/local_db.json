@@ -30,6 +30,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "medium",
       "created_at": "2026-12-21T10:01:26.676693+00:00"
+    },
+    {
+      "topic_key": "fatima-al-fihri-al-qarawiyyin",
+      "topic_title": "Fatima al-Fihri and the World's Oldest University",
+      "category": "Islamic Golden Age",
+      "video_mode": "short",
+      "created_at": "2026-12-21T16:31:34.711754+00:00"
     }
   ],
   "used_media_ids": [],
@@ -390,6 +397,23 @@
       "facebook_publish_at": "2026-12-22T09:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-21T10:54:33.168723+00:00"
+    },
+    {
+      "run_id": "20261221_163118_074900",
+      "topic_key": "fatima-al-fihri-al-qarawiyyin",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "A Visionária Que Fundou a Universidade Mais Antiga do Mundo",
+      "duration_sec": 53.16,
+      "youtube_video_id": "Sf7l7ywoIcQ",
+      "youtube_url": "https://www.youtube.com/shorts/Sf7l7ywoIcQ",
+      "youtube_publish_at": "2026-12-22T00:30:00+00:00",
+      "facebook_video_id": "1471046545237637",
+      "facebook_url": "https://www.facebook.com/reel/1471046545237637",
+      "facebook_publish_at": "2026-12-22T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T16:40:09.055950+00:00"
     }
   ],
   "job_locks": {},
@@ -417,6 +441,62 @@
       "message": "Generated topic: Jamshid al-Kashi and the Exact Value of Pi",
       "metadata": {},
       "created_at": "2026-12-21T10:01:27.328980+00:00"
+    },
+    {
+      "run_id": "20261221_163118_074900",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Fatima al-Fihri and the World's Oldest University",
+      "metadata": {},
+      "created_at": "2026-12-21T16:31:34.919059+00:00"
+    },
+    {
+      "run_id": "20261221_163118_074900",
+      "level": "ERROR",
+      "module": "lang_en",
+      "message": "Gemini JSON generation failed after 3 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "metadata": {},
+      "created_at": "2026-12-21T16:32:22.328601+00:00"
+    },
+    {
+      "run_id": "20261221_163118_074900",
+      "level": "ERROR",
+      "module": "lang_es",
+      "message": "Gemini JSON generation failed after 3 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "metadata": {},
+      "created_at": "2026-12-21T16:32:23.173751+00:00"
+    },
+    {
+      "run_id": "20261221_163118_074900",
+      "level": "ERROR",
+      "module": "lang_fr",
+      "message": "Gemini JSON generation failed after 3 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "metadata": {},
+      "created_at": "2026-12-21T16:32:36.795896+00:00"
+    },
+    {
+      "run_id": "20261221_163118_074900",
+      "level": "ERROR",
+      "module": "lang_de",
+      "message": "Gemini JSON generation failed after 3 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "metadata": {},
+      "created_at": "2026-12-21T16:32:40.209354+00:00"
+    },
+    {
+      "run_id": "20261221_163118_074900",
+      "level": "ERROR",
+      "module": "lang_ko",
+      "message": "Short duration 62.2s exceeds 60s limit for ko",
+      "metadata": {},
+      "created_at": "2026-12-21T16:41:01.759050+00:00"
+    },
+    {
+      "run_id": "20261221_163118_074900",
+      "level": "ERROR",
+      "module": "lang_ja",
+      "message": "Short duration 64.6s exceeds 60s limit for ja",
+      "metadata": {},
+      "created_at": "2026-12-21T16:41:08.831501+00:00"
     }
   ],
   "first_commented_records": {
@@ -544,6 +624,15 @@
       "youtube_publish_at": "2026-12-22T09:30:00+00:00",
       "facebook_video_id": "1488032942859626",
       "facebook_publish_at": "2026-12-22T09:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "fatima-al-fihri-al-qarawiyyin",
+      "title": "A Visionária Que Fundou a Universidade Mais Antiga do Mundo",
+      "youtube_video_id": "Sf7l7ywoIcQ",
+      "youtube_publish_at": "2026-12-22T00:30:00+00:00",
+      "facebook_video_id": "1471046545237637",
+      "facebook_publish_at": "2026-12-22T00:30:00+00:00"
     }
   ]
 }
