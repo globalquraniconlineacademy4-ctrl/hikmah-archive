@@ -37,9 +37,95 @@
       "category": "Islamic Golden Age",
       "video_mode": "short",
       "created_at": "2026-12-21T16:31:34.711754+00:00"
+    },
+    {
+      "topic_key": "al-jazari-elephant-clock",
+      "topic_title": "Ismail al-Jazari and the Monumental Elephant Clock",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-21T20:31:59.597392+00:00"
     }
   ],
-  "used_media_ids": [],
+  "used_media_ids": [
+    {
+      "provider": "pixabay",
+      "media_id": "4651185",
+      "query": "brass gears mechanism architecture",
+      "used_at": "2026-12-21T20:32:01.960941+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5337079",
+      "query": "ancient manuscript pages architecture",
+      "used_at": "2026-12-21T20:32:02.839196+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6821136",
+      "query": "islamic archway courtyard architecture",
+      "used_at": "2026-12-21T20:32:04.283630+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "9275264",
+      "query": "islamic geometric patterns architecture",
+      "used_at": "2026-12-21T20:32:05.151087+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4753182",
+      "query": "courtyard fountain water architecture",
+      "used_at": "2026-12-21T20:32:06.275423+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8318963",
+      "query": "water droplets stone architecture",
+      "used_at": "2026-12-21T20:32:07.113188+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "279015",
+      "query": "historic minaret dusk architecture",
+      "used_at": "2026-12-21T20:32:07.982854+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7840782",
+      "query": "brass astrolabe architecture",
+      "used_at": "2026-12-21T20:32:08.846492+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6153752",
+      "query": "arabic calligraphy parchment architecture",
+      "used_at": "2026-12-21T20:32:09.635815+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5506466",
+      "query": "dome interior architecture architecture",
+      "used_at": "2026-12-21T20:32:10.463808+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "10330906",
+      "query": "starry night sky mountains architecture",
+      "used_at": "2026-12-21T20:32:11.707867+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4896388",
+      "query": "historic archway golden light architecture",
+      "used_at": "2026-12-21T20:32:12.533938+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "10476496",
+      "query": "islamic architecture dome architecture",
+      "used_at": "2026-12-21T20:32:13.461444+00:00"
+    }
+  ],
   "videos": [
     {
       "run_id": "20261220_062545_bcfcb9",
@@ -414,6 +500,23 @@
       "facebook_publish_at": "2026-12-22T00:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-21T16:40:09.055950+00:00"
+    },
+    {
+      "run_id": "20261221_203154_6ab73c",
+      "topic_key": "al-jazari-elephant-clock",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Ismail al-Jazari et la fabuleuse Horloge à l'Éléphant",
+      "duration_sec": 59.208,
+      "youtube_video_id": "AtK3Cp4qM3U",
+      "youtube_url": "https://www.youtube.com/shorts/AtK3Cp4qM3U",
+      "youtube_publish_at": "2026-12-22T08:30:00+00:00",
+      "facebook_video_id": "1738658197974568",
+      "facebook_url": "https://www.facebook.com/reel/1738658197974568",
+      "facebook_publish_at": "2026-12-22T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-21T20:47:01.957720+00:00"
     }
   ],
   "job_locks": {},
@@ -497,6 +600,62 @@
       "message": "Short duration 64.6s exceeds 60s limit for ja",
       "metadata": {},
       "created_at": "2026-12-21T16:41:08.831501+00:00"
+    },
+    {
+      "run_id": "20261221_203154_6ab73c",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Ismail al-Jazari and the Monumental Elephant Clock",
+      "metadata": {},
+      "created_at": "2026-12-21T20:32:00.312567+00:00"
+    },
+    {
+      "run_id": "20261221_203154_6ab73c",
+      "level": "ERROR",
+      "module": "lang_es",
+      "message": "Short duration 62.3s exceeds 60s limit for es",
+      "metadata": {},
+      "created_at": "2026-12-21T20:37:58.342495+00:00"
+    },
+    {
+      "run_id": "20261221_203154_6ab73c",
+      "level": "ERROR",
+      "module": "lang_pt",
+      "message": "Short duration 67.8s exceeds 60s limit for pt",
+      "metadata": {},
+      "created_at": "2026-12-21T20:39:34.380984+00:00"
+    },
+    {
+      "run_id": "20261221_203154_6ab73c",
+      "level": "ERROR",
+      "module": "lang_en",
+      "message": "Short duration 65.0s exceeds 60s limit for en",
+      "metadata": {},
+      "created_at": "2026-12-21T20:46:42.930011+00:00"
+    },
+    {
+      "run_id": "20261221_203154_6ab73c",
+      "level": "ERROR",
+      "module": "lang_de",
+      "message": "Short duration 70.4s exceeds 60s limit for de",
+      "metadata": {},
+      "created_at": "2026-12-21T20:48:33.337641+00:00"
+    },
+    {
+      "run_id": "20261221_203154_6ab73c",
+      "level": "ERROR",
+      "module": "lang_ja",
+      "message": "Short duration 72.5s exceeds 60s limit for ja",
+      "metadata": {},
+      "created_at": "2026-12-21T20:54:37.443429+00:00"
+    },
+    {
+      "run_id": "20261221_203154_6ab73c",
+      "level": "ERROR",
+      "module": "lang_ko",
+      "message": "Short duration 73.8s exceeds 60s limit for ko",
+      "metadata": {},
+      "created_at": "2026-12-21T20:54:48.533894+00:00"
     }
   ],
   "first_commented_records": {
@@ -621,6 +780,15 @@
       "youtube_publish_at": "2026-12-22T00:30:00+00:00",
       "facebook_video_id": "1471046545237637",
       "facebook_publish_at": "2026-12-22T00:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-jazari-elephant-clock",
+      "title": "Ismail al-Jazari et la fabuleuse Horloge à l'Éléphant",
+      "youtube_video_id": "AtK3Cp4qM3U",
+      "youtube_publish_at": "2026-12-22T08:30:00+00:00",
+      "facebook_video_id": "1738658197974568",
+      "facebook_publish_at": "2026-12-22T08:30:00+00:00"
     }
   ]
 }
