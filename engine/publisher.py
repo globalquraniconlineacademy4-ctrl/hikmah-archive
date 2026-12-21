@@ -86,11 +86,11 @@ class Publisher:
         if is_short:
             if not any(t.lower() == "#shorts" for t in norm_tags):
                 norm_tags.insert(0, "#Shorts")
-            # Fit up to 4-5 viral hashtags cleanly without cutting mid-word
+            # Fit #Shorts + up to 3 native hashtags cleanly without cutting mid-word
             result = clean_title
             added = 0
             for tag in norm_tags:
-                if added >= 5:
+                if added >= 4:
                     break
                 if tag.lower() in result.lower():
                     continue
@@ -127,9 +127,12 @@ class Publisher:
         if exclude_shorts:
             desc = re.sub(r"(?i)(?:^|\s)#shorts?\b", "", desc).strip()
 
-        # Remove any hashtags already at the bottom or inline that duplicate our clean_tags, or only append missing ones
+        # Cap to 5 unique hashtags total so posts never look cluttered
+        clean_tags = clean_tags[:5]
         existing_in_desc = {m.lower() for m in re.findall(r"#[^\s#]+", desc)}
         missing_tags = [t for t in clean_tags if t.lower() not in existing_in_desc]
+        max_to_add = max(0, 5 - len(existing_in_desc))
+        missing_tags = missing_tags[:max_to_add]
         if missing_tags:
             tag_line = " ".join(missing_tags)
             desc = f"{desc}\n\n{tag_line}" if desc else tag_line

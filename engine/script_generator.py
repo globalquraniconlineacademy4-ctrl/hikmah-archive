@@ -135,9 +135,9 @@ Include CTA: "{ch['cta_short'] if spec.is_short else ch['cta_long']}"
 Return strict JSON:
 {{
   "title": "Dignified, hook-rich title under 90 chars (no clickbait)",
-  "description": "Engaging 2-3 paragraph description citing historical context, CTA, and hashtags",
-  "tags": ["tag1", "tag2", "... up to 12 tags"],
-  "hashtags": {json.dumps(ch["default_hashtags"])},
+  "description": "Engaging 2-3 paragraph description citing historical context and CTA (do not put hashtags here; they go in the hashtags array)",
+  "tags": ["tag1", "tag2", "... up to 15 tags"],
+  "hashtags": ["#HikmahArchive", "3 to 4 topic-specific niche hashtags"],
   "thumbnail_headline": "Strictly 2 to 4 punchy words complementing the title (never copy the title)"
 }}
 """
@@ -183,9 +183,9 @@ Return strict JSON:
 {{
   "title": "Native hook-rich title in {ch['language_name']} under 90 chars",
   "hook_banner": "4 to 6 word curiosity hook in {ch['language_name']} for top of video",
-  "description": "Native 2-3 paragraph description with CTA and hashtags",
+  "description": "Native 2-3 paragraph description with CTA (do not put hashtags here; they go in the hashtags array)",
   "tags": ["high-search native tag 1 in {ch['language_name']}", "native tag 2", "... up to 15 local SEO tags"],
-  "hashtags": ["#HikmahArchive", "4 high-reach NATIVE {ch['language_name']} hashtags (in {ch['language_name']} script, NOT English) tailored to {ch['language_name']} audiences"],
+  "hashtags": ["#HikmahArchive", "3 to 4 high-reach NATIVE {ch['language_name']} hashtags (in {ch['language_name']} script, NOT English) tailored to {ch['language_name']} audiences"],
   "thumbnail_headline": "Strictly 2 to 4 punchy words in {ch['language_name']} (never copy title)",
   "scenes": [
     {{
