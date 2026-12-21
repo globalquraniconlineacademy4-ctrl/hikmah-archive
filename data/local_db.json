@@ -531,7 +531,9 @@
     "yt:4ga3sSchssM": "2026-12-21T16:32:43.760780+00:00",
     "fb:1173194842285493": "2026-12-21T16:32:43.760780+00:00",
     "yt:QZGXO0K8JyQ": "2026-12-21T19:02:46.280959+00:00",
-    "fb:2455460308526321": "2026-12-21T19:02:46.280959+00:00"
+    "fb:2455460308526321": "2026-12-21T19:02:46.280959+00:00",
+    "yt:k99HGyJsLwQ": "2026-12-21T20:32:48.268647+00:00",
+    "fb:1047698491002873": "2026-12-21T20:32:48.268647+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -542,7 +544,8 @@
     "es": [
       "Es fascinante contemplar cómo el dominio del astrolabio reflejó la cúspide de una civilización donde la precisión científica y la contemplación espiritual iban de la mano. ¿De qué manera podemos recuperar hoy esa integración del conocimiento exacto al servicio de propósitos trascendentes? 🌌",
       "El astrolabio demuestra cómo los eruditos del pasado unieron la geometría con la orientación espiritual para medir el tiempo y el espacio bajo una misma mirada unificada del universo. ¿Cómo podemos inspirarnos en ese rigor intelectual para entender nuestro lugar en el cosmos actual? ⏳",
-      "¡Qué increíble era ver a Bagdad como el gran punto de encuentro donde científicos de tantas fes trabajaban codo a codo! ¿Cuál de todos los inventos de esa época te sorprende más que haya llegado hasta nuestros días? 📚"
+      "¡Qué increíble era ver a Bagdad como el gran punto de encuentro donde científicos de tantas fes trabajaban codo a codo! ¿Cuál de todos los inventos de esa época te sorprende más que haya llegado hasta nuestros días? 📚",
+      "¡Impresiona pensar que Al-Kashi logró calcular Pi con tanta precisión siglos antes de las computadoras! ¿Cuál crees que fue su mayor secreto para tanta paciencia con las matemáticas? 📐"
     ],
     "en": [
       "To watch how Islamic scholarship married rigorous geometric precision with the vastness of the heavens reminds us that early science was an act of profound spiritual reflection. When scholars designed the astrolabe as a pocket universe, how might recovering this holistic worldview reshape our modern approach to knowledge and faith? 🌌",
@@ -574,15 +577,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-kashi-pi-calculation",
-      "title": "Jamshid al-Kashi y el Valor Exacto de Pi",
-      "youtube_video_id": "k99HGyJsLwQ",
-      "youtube_publish_at": "2026-12-21T20:30:00+00:00",
-      "facebook_video_id": "1047698491002873",
-      "facebook_publish_at": "2026-12-21T20:30:00+00:00"
-    },
     {
       "language_code": "pt",
       "topic_key": "al-kashi-pi-calculation",
