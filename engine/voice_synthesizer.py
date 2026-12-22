@@ -68,7 +68,7 @@ def _split_sentence_safe(text: str, max_chars: int = 2400) -> List[str]:
 
 
 def _rate_str(pct: int) -> str:
-    pct = max(-18, min(30, pct))
+    pct = max(-12, min(10, pct))
     return f"+{pct}%" if pct >= 0 else f"{pct}%"
 
 
@@ -252,12 +252,12 @@ class VoiceSynthesizer:
         rate_pct = 0
         audio_path, words, scene_timings, total_sec = asyncio.run(_run_pass(rate_pct))
 
-        # Speed auto-calibration (-18% to +30%) if outside target window
+        # Speed auto-calibration (-12% to +10%) if outside [min_duration_sec, max_duration_sec]
         if total_sec < spec.min_duration_sec or total_sec > spec.max_duration_sec:
             target = spec.target_duration_sec
             ratio = total_sec / max(target, 1.0)
             needed_pct = int(round((ratio - 1.0) * 100.0))
-            needed_pct = max(-18, min(30, needed_pct))
+            needed_pct = max(-12, min(10, needed_pct))
             if abs(needed_pct) >= 3:
                 print(
                     f"[Voice:{lang_code}] Duration {total_sec:.1f}s outside "
@@ -265,10 +265,9 @@ class VoiceSynthesizer:
                 )
                 audio_path, words, scene_timings, total_sec = asyncio.run(_run_pass(needed_pct))
 
-        # Safety atempo guarantee for Shorts so duration NEVER exceeds 58s or falls below 40s
-        if spec.is_short and (total_sec > spec.max_duration_sec or total_sec < spec.min_duration_sec):
-            target = min(54.0, max(42.0, float(spec.target_duration_sec)))
-            tempo = total_sec / target
+        # Only apply gentle atempo if a Short exceeds 80s (bring within 75s without rushing normal 45-70s speech)
+        if spec.is_short and total_sec > 80.0:
+            tempo = total_sec / 75.0
             old_total = total_sec
             total_sec = _apply_atempo(audio_path, tempo)
             scale = total_sec / max(old_total, 0.1)
@@ -279,7 +278,7 @@ class VoiceSynthesizer:
                 st["start_sec"] *= scale
                 st["end_sec"] *= scale
                 st["duration_sec"] = max(1.0, st["duration_sec"] * scale)
-            print(f"[Voice:{lang_code}] Applied safety atempo={tempo:.3f} -> {total_sec:.1f}s")
+            print(f"[Voice:{lang_code}] Applied gentle atempo={tempo:.3f} -> {total_sec:.1f}s")
 
         # Fallback word timestamps if edge-tts did not emit WordBoundary for a voice
         if not words and full_text:
