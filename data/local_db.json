@@ -1017,7 +1017,11 @@
     "yt:0yzAdJfDsng": "2026-12-21T23:02:46.614707+00:00",
     "fb:1751001353251621": "2026-12-21T23:02:46.614707+00:00",
     "yt:Sf7l7ywoIcQ": "2026-12-22T00:32:40.209934+00:00",
-    "fb:1471046545237637": "2026-12-22T00:32:40.209934+00:00"
+    "fb:1471046545237637": "2026-12-22T00:32:40.209934+00:00",
+    "yt:D8EUA2FVP1k": "2026-12-22T09:02:41.379035+00:00",
+    "fb:1185983993964176": "2026-12-22T09:02:41.379035+00:00",
+    "yt:AtK3Cp4qM3U": "2026-12-22T09:02:41.379035+00:00",
+    "fb:1738658197974568": "2026-12-22T09:02:41.379035+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -1043,7 +1047,8 @@
       "Il est fascinant de constater comment le maître de l'astrolabe traduisait la complexité de la voûte céleste en une géométrie sacrée, reliant l'ingéniosité humaine à l'ordre divin de l'univers astrolabe. Comment pouvons-nous raviver cette harmonie entre science exacte et conscience spirituelle à notre époque ? 🌌",
       "L'astrolabe incarne admirablement cette époque où la précision mathématique et la contemplation de la création divine marchaient d'un même pas. Comment retrouver cette alliance entre rigueur scientifique et élévation spirituelle face aux défis de notre modernité ? 📐",
       "Franchement, c'est fou de voir à quel point Bagdad était le carrefour du savoir mondial à cette époque. Vous pensez qu'on a perdu cette curiosité universelle aujourd'hui ? 📚",
-      "Franchement, poser 17 décimales exactes de Pi avec un simple boulier et du papier au XVe siècle, c'est juste prodigieux. Vous pensez qu'on a perdu cette patience dans nos calculs aujourd'hui ? 📐"
+      "Franchement, poser 17 décimales exactes de Pi avec un simple boulier et du papier au XVe siècle, c'est juste prodigieux. Vous pensez qu'on a perdu cette patience dans nos calculs aujourd'hui ? 📐",
+      "Franchement, voir comment Al-Jazari a réussi à faire fonctionner une mécanique aussi complexe uniquement avec de l'eau et de la gravité, c'est juste bluffant. Vous saviez que cette horloge était aussi conçue pour honorer la diversité des civilisations de l'époque ? 🐘"
     ],
     "de": [
       "Die gedankliche Brücke, die dieses Wunderwerk zwischen präziser Himmelsbeobachtung und islamischer Frömmigkeit schlägt, offenbart das tiefe Streben unserer Gelehrten nach Harmonie von Schöpfung und Wissenschaft. Wie können wir das heutige Bildungswesen wieder stärker mit dieser ganzheitlichen Weltsicht bereichern? 🌌",
@@ -1054,7 +1059,8 @@
     "ja": [
       "アストロラールが映し出す精緻な天体の理（ことわり）には、当時の学者たちが自然界を通じて創造主の偉大な秩序を読み解こうとした深い探求心が宿っていますね。私たちは現代の利便性の中で、失われつつあるこうした知の精神をどのように継承できるでしょうか。🌙",
       "中世の学者たちがアストロラールを用いて星々の運行から宇宙の秩序を読み解いた営みには、学問を通じて創造主の精緻な御業に迫ろうとする深い探求心が表れていますね。私たちはこの豊かな遺産から、現代において科学と信仰をどのように調和させるべきかを学ぶことができるでしょうか。🌌",
-      "当時のバグダッドが世界中から学者を集め、信仰と科学を共存させながら知を追求していた姿には本当にロマンを感じますよね。皆さんは、もし現代にあの「知恵の館」が蘇ったら、まずどんな分野の研究を見てみたいですか？📚"
+      "当時のバグダッドが世界中から学者を集め、信仰と科学を共存させながら知を追求していた姿には本当にロマンを感じますよね。皆さんは、もし現代にあの「知恵の館」が蘇ったら、まずどんな分野の研究を見てみたいですか？📚",
+      "15世紀のサマルカンドで、砂漠のオアシス都市からこれほど途方もない精度で円周率を導き出したアル＝カーシーの情熱には圧倒されますよね。皆さんは、当時の限られた道具だけで何桁も計算し続けた彼の頭の中を、一度でいいから覗いてみたいと思いませんか？π"
     ],
     "ko": [
       "시간을 측정하고 별의 운행을 계산하던 아스트롤라베의 정교함 속에서, 인간의 지성과 우주를 향한 경외가 어떻게 조화를 이루었는지 깊이 돌아보게 됩니다. 현대의 디지털 기기들이 지니지 못한 그 시절의 아날로그적 사유가 우리에게 전하는 메시지는 무엇일까요? 🌌",
@@ -1065,15 +1071,6 @@
   },
   "pending_first_comments": [
     {
-      "language_code": "ja",
-      "topic_key": "al-kashi-pi-calculation",
-      "title": "驚異の円周率計算：15世紀サマルカンドの天才数学者アル＝カーシー",
-      "youtube_video_id": "D8EUA2FVP1k",
-      "youtube_publish_at": "2026-12-22T09:00:00+00:00",
-      "facebook_video_id": "1185983993964176",
-      "facebook_publish_at": "2026-12-22T09:00:00+00:00"
-    },
-    {
       "language_code": "ko",
       "topic_key": "al-kashi-pi-calculation",
       "title": "원주율의 한계를 깨부딴 이슬람 천재 수학자, 잠시드 알 카시",
@@ -1081,15 +1078,6 @@
       "youtube_publish_at": "2026-12-22T09:30:00+00:00",
       "facebook_video_id": "1488032942859626",
       "facebook_publish_at": "2026-12-22T09:30:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "al-jazari-elephant-clock",
-      "title": "Ismail al-Jazari et la fabuleuse Horloge à l'Éléphant",
-      "youtube_video_id": "AtK3Cp4qM3U",
-      "youtube_publish_at": "2026-12-22T08:30:00+00:00",
-      "facebook_video_id": "1738658197974568",
-      "facebook_publish_at": "2026-12-22T08:30:00+00:00"
     },
     {
       "language_code": "es",
