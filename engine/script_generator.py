@@ -30,7 +30,7 @@ class ScriptGenerator:
         self.model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 
     def _call_gemini_json(self, prompt: str, temperature: float = 0.65, retries: int = 5) -> Dict[str, Any]:
-        fallback_models = [self.model, "gemini-3.5-flash", "gemini-2.5-flash-lite"]
+        fallback_models = [self.model, "gemini-3.5-flash", "gemini-3.6-flash"]
         # Deduplicate while preserving order
         models_to_try = list(dict.fromkeys(fallback_models))
         last_err: Optional[Exception] = None
@@ -43,6 +43,7 @@ class ScriptGenerator:
                     config=types.GenerateContentConfig(
                         temperature=temperature,
                         response_mime_type="application/json",
+                        max_output_tokens=8192,
                     ),
                 )
                 text = (resp.text or "").strip()
@@ -120,7 +121,74 @@ Return strict JSON with this exact schema:
         data = self._call_gemini_json(prompt, temperature=0.6)
         if not data.get("scenes"):
             raise ValueError("Master script returned no scenes.")
+
+        # Long-form guardrail: ensure medium (1200-1800 words) and deep_dive (4500-6000 words) never shrink
+        if mode in ("medium", "deep_dive"):
+            data["scenes"] = self._ensure_long_form_length(data, mode)
+
         return data
+
+    @staticmethod
+    def _count_words(scenes: List[Dict[str, Any]]) -> int:
+        return sum(len((s.get("narration") or "").split()) for s in scenes)
+
+    def _ensure_long_form_length(self, master: Dict[str, Any], mode: str) -> List[Dict[str, Any]]:
+        """Expand long-form documentary chapter-by-chapter if initial draft is below target word count."""
+        spec = FORMAT_SPECS[mode]
+        scenes = list(master.get("scenes") or [])
+        cur_words = self._count_words(scenes)
+        if cur_words >= spec.min_words:
+            return scenes
+
+        print(f"[ScriptGen:{mode}] Initial draft has {cur_words} words (< {spec.min_words}); expanding by chapters...")
+        max_chapters = 6 if mode == "medium" else 14
+        scenes_per_chapter = 6 if mode == "medium" else 8
+        words_per_chapter = 280 if mode == "medium" else 440
+
+        for ch_idx in range(1, max_chapters + 1):
+            cur_words = self._count_words(scenes)
+            if cur_words >= spec.min_words:
+                break
+            next_scene_num = len(scenes) + 1
+            prev_summary = " ".join((s.get("narration") or "")[:120] for s in scenes[-3:])
+            exp_prompt = f"""
+Continue the dignified Islamic documentary "{master['topic_title']}" (Category: {master.get('category', 'Islamic History')}).
+Sources: {", ".join(master.get("historical_sources", []))}
+Previous context: {prev_summary}
+
+Write CHAPTER {ch_idx} as {scenes_per_chapter} new scenes (starting at scene_number {next_scene_num}).
+REQUIREMENTS:
+- Total narration for THIS chapter MUST be {words_per_chapter} to {words_per_chapter + 120} words (roughly 45-65 words per scene).
+- Use ONLY verified historical/Islamic facts; zero filler, zero repetition of earlier scenes.
+- Strictly faceless visual_prompt (architecture, manuscripts, calligraphy, astrolabes, maps, nature; Dark Navy & Antique Gold).
+- ambient_sfx ONLY from: "wind", "rain", "ocean", "space", "whoosh".
+
+Return strict JSON:
+{{
+  "scenes": [
+    {{
+      "scene_number": {next_scene_num},
+      "era_label": "SHORT YEAR OR PLACE",
+      "narration": "Detailed 45-65 word scholarly narration...",
+      "visual_prompt": "Detailed faceless visual prompt...",
+      "pixabay_query": "2-3 faceless keywords",
+      "ambient_sfx": "wind"
+    }}
+  ]
+}}
+"""
+            try:
+                chunk = self._call_gemini_json(exp_prompt, temperature=0.6)
+                new_scenes = chunk.get("scenes") or []
+                for idx, sc in enumerate(new_scenes):
+                    sc["scene_number"] = len(scenes) + 1
+                    scenes.append(sc)
+            except Exception as exc:
+                print(f"[ScriptGen:{mode}] Chapter {ch_idx} expansion warning: {exc}")
+                break
+
+        print(f"[ScriptGen:{mode}] Final expanded script: {len(scenes)} scenes, {self._count_words(scenes)} words")
+        return scenes
 
     def localize_script(self, master: Dict[str, Any], lang_code: str, mode: str) -> Dict[str, Any]:
         """Natively localize narration, title, description, tags, and thumbnail headline for a target channel."""
@@ -166,22 +234,22 @@ Return strict JSON:
             }
             for s in master["scenes"]
         ]
+        first_batch = narrations[:12]
         loc_prompt = f"""
 You are a native {ch['language_name']} documentary writer for '{ch['channel_name']}'.
 Translate and NATIVELY ADAPT (not robotic literal translation) the following script and metadata into natural, dignified {ch['language_name']}.
 
 RULES:
-- Keep the exact same number of scenes ({len(narrations)}) and preserve all historical facts, Qur'an/Hadith references, and scholarly dignity.
+- Keep the exact same number of scenes ({len(first_batch)}) and preserve all historical facts, Qur'an/Hadith references, and scholarly dignity.
 - SCENE 1 HOOK: Do NOT translate word-for-word! Craft a natural, dignified, spoken {ch['language_name']} hook for Scene 1 (no generic "Welcome/In this video" intros) that sparks curiosity in 1.5-3 seconds.
-- FINAL SCENE: Preserve a resonant closing reflection or smooth narrative loop in natural {ch['language_name']}.
-- Keep narration length proportional so spoken duration matches {spec.min_duration_sec}-{spec.max_duration_sec} seconds.
+- Preserve full narration depth and sentence count—NEVER summarize or shorten scenes.
 - Include CTA naturally in description: "{ch['cta_short'] if spec.is_short else ch['cta_long']}"
 - Generate a short, complementary `thumbnail_headline` of strictly 2 to 4 punchy words in {ch['language_name']} (never copy the title).
 
 Master Title: {master['topic_title']}
 Master Thumbnail Headline: {master.get('thumbnail_headline', '')}
 Master Scenes JSON:
-{json.dumps(narrations, ensure_ascii=False)}
+{json.dumps(first_batch, ensure_ascii=False)}
 
 Return strict JSON:
 {{
@@ -202,6 +270,33 @@ Return strict JSON:
 """
         loc = self._call_gemini_json(loc_prompt, temperature=0.55)
         loc_map = {int(s["scene_number"]): s for s in loc.get("scenes", []) if "scene_number" in s}
+
+        # Translate remaining scenes in batches of 12 so long-form scripts are never truncated
+        for start in range(12, len(narrations), 12):
+            batch = narrations[start : start + 12]
+            batch_prompt = f"""
+You are a native {ch['language_name']} documentary writer for '{ch['channel_name']}'.
+Translate and NATIVELY ADAPT these {len(batch)} scenes into natural, dignified {ch['language_name']}.
+Preserve every historical fact and full narration length—do NOT summarize. Keep exact `scene_number` values.
+
+Scenes JSON:
+{json.dumps(batch, ensure_ascii=False)}
+
+Return strict JSON:
+{{
+  "scenes": [
+    {{
+      "scene_number": {batch[0]['scene_number']},
+      "era_label": "Short year/place in {ch['language_name']} (max 24 chars)",
+      "narration": "Full native {ch['language_name']} narration..."
+    }}
+  ]
+}}
+"""
+            batch_loc = self._call_gemini_json(batch_prompt, temperature=0.55)
+            for s in batch_loc.get("scenes", []):
+                if "scene_number" in s:
+                    loc_map[int(s["scene_number"])] = s
 
         merged_scenes = []
         for idx, orig in enumerate(master["scenes"], start=1):
