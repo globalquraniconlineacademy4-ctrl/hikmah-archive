@@ -29,12 +29,16 @@ class ScriptGenerator:
         self.client = genai.Client(api_key=api_key)
         self.model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 
-    def _call_gemini_json(self, prompt: str, temperature: float = 0.65, retries: int = 3) -> Dict[str, Any]:
+    def _call_gemini_json(self, prompt: str, temperature: float = 0.65, retries: int = 5) -> Dict[str, Any]:
+        fallback_models = [self.model, "gemini-3.5-flash", "gemini-2.5-flash-lite"]
+        # Deduplicate while preserving order
+        models_to_try = list(dict.fromkeys(fallback_models))
         last_err: Optional[Exception] = None
         for attempt in range(1, retries + 1):
+            model_name = models_to_try[(attempt - 1) % len(models_to_try)]
             try:
                 resp = self.client.models.generate_content(
-                    model=self.model,
+                    model=model_name,
                     contents=prompt,
                     config=types.GenerateContentConfig(
                         temperature=temperature,
@@ -47,8 +51,8 @@ class ScriptGenerator:
                 return json.loads(text)
             except Exception as exc:
                 last_err = exc
-                print(f"[ScriptGen] Gemini attempt {attempt}/{retries} failed: {exc}")
-                time.sleep(2 * attempt)
+                print(f"[ScriptGen] Gemini attempt {attempt}/{retries} ({model_name}) failed: {exc}")
+                time.sleep(min(20, 3 * attempt))
         raise RuntimeError(f"Gemini JSON generation failed after {retries} attempts: {last_err}")
 
     def generate_master_topic_and_script(

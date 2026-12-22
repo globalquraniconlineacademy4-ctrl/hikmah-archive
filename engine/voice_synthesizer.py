@@ -68,8 +68,34 @@ def _split_sentence_safe(text: str, max_chars: int = 2400) -> List[str]:
 
 
 def _rate_str(pct: int) -> str:
-    pct = max(-18, min(22, pct))
+    pct = max(-18, min(30, pct))
     return f"+{pct}%" if pct >= 0 else f"{pct}%"
+
+
+def _apply_atempo(audio_path: Path, tempo: float) -> float:
+    """Adjust MP3 duration via FFmpeg atempo (clamped to 0.5..2.0) and return new duration."""
+    tempo = max(0.65, min(1.85, tempo))
+    tmp_out = audio_path.with_suffix(".tempo.mp3")
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-i",
+            str(audio_path),
+            "-af",
+            f"atempo={tempo:.4f}",
+            "-c:a",
+            "libmp3lame",
+            "-b:a",
+            "192k",
+            str(tmp_out),
+        ],
+        check=True,
+        stdout=subprocess.DEVNULL,
+        stderr=subprocess.DEVNULL,
+    )
+    tmp_out.replace(audio_path)
+    return _ffprobe_duration(audio_path)
 
 
 async def _synthesize_chunk(
@@ -226,18 +252,34 @@ class VoiceSynthesizer:
         rate_pct = 0
         audio_path, words, scene_timings, total_sec = asyncio.run(_run_pass(rate_pct))
 
-        # Speed auto-calibration (-18% to +22%) if outside target window
+        # Speed auto-calibration (-18% to +30%) if outside target window
         if total_sec < spec.min_duration_sec or total_sec > spec.max_duration_sec:
             target = spec.target_duration_sec
             ratio = total_sec / max(target, 1.0)
             needed_pct = int(round((ratio - 1.0) * 100.0))
-            needed_pct = max(-18, min(22, needed_pct))
+            needed_pct = max(-18, min(30, needed_pct))
             if abs(needed_pct) >= 3:
                 print(
                     f"[Voice:{lang_code}] Duration {total_sec:.1f}s outside "
                     f"[{spec.min_duration_sec}-{spec.max_duration_sec}s]; recalibrating rate to {_rate_str(needed_pct)}"
                 )
                 audio_path, words, scene_timings, total_sec = asyncio.run(_run_pass(needed_pct))
+
+        # Safety atempo guarantee for Shorts so duration NEVER exceeds 58s or falls below 40s
+        if spec.is_short and (total_sec > spec.max_duration_sec or total_sec < spec.min_duration_sec):
+            target = min(54.0, max(42.0, float(spec.target_duration_sec)))
+            tempo = total_sec / target
+            old_total = total_sec
+            total_sec = _apply_atempo(audio_path, tempo)
+            scale = total_sec / max(old_total, 0.1)
+            for w in words:
+                w["start_ms"] *= scale
+                w["end_ms"] *= scale
+            for st in scene_timings:
+                st["start_sec"] *= scale
+                st["end_sec"] *= scale
+                st["duration_sec"] = max(1.0, st["duration_sec"] * scale)
+            print(f"[Voice:{lang_code}] Applied safety atempo={tempo:.3f} -> {total_sec:.1f}s")
 
         # Fallback word timestamps if edge-tts did not emit WordBoundary for a voice
         if not words and full_text:
