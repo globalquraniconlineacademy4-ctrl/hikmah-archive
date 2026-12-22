@@ -51,6 +51,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-22T01:32:14.993698+00:00"
+    },
+    {
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "topic_title": "Maryam al-Astrolabiya and the Mechanics of the Heavens",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "medium",
+      "created_at": "2026-12-22T04:32:13.942489+00:00"
     }
   ],
   "used_media_ids": [
@@ -131,6 +138,84 @@
       "media_id": "10476496",
       "query": "islamic architecture dome architecture",
       "used_at": "2026-12-21T20:32:13.461444+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2630491",
+      "query": "brass astrolabe ancient architecture",
+      "used_at": "2026-12-22T04:32:15.630011+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "9280053",
+      "query": "islamic courtyard architecture architecture",
+      "used_at": "2026-12-22T04:32:16.430390+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "9883781",
+      "query": "ancient manuscript astronomy architecture",
+      "used_at": "2026-12-22T04:32:17.245044+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1388070",
+      "query": "astrolabe instrument brass architecture",
+      "used_at": "2026-12-22T04:32:18.197452+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4516601",
+      "query": "historic arch night sky architecture",
+      "used_at": "2026-12-22T04:32:19.016790+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4159961",
+      "query": "islamic geometry mosaic architecture",
+      "used_at": "2026-12-22T04:32:19.883323+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7592447",
+      "query": "brass compass vintage architecture",
+      "used_at": "2026-12-22T04:32:20.738153+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8283309",
+      "query": "desert horizon twilight architecture",
+      "used_at": "2026-12-22T04:32:21.623507+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1629308",
+      "query": "ancient books library architecture",
+      "used_at": "2026-12-22T04:32:22.487446+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1604007",
+      "query": "minaret silhouette night architecture",
+      "used_at": "2026-12-22T04:32:23.318557+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5431661",
+      "query": "historic fountain courtyard architecture",
+      "used_at": "2026-12-22T04:32:24.079899+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7390546",
+      "query": "historic dome architecture architecture",
+      "used_at": "2026-12-22T04:32:24.909348+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "615415",
+      "query": "islamic architecture dome architecture",
+      "used_at": "2026-12-22T04:32:25.967541+00:00"
     }
   ],
   "videos": [
@@ -592,6 +677,125 @@
       "facebook_publish_at": "2026-12-22T13:00:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-22T01:49:57.560619+00:00"
+    },
+    {
+      "run_id": "20261222_043202_b98b88",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Maryam al-Astrolabiya: A Mestres dos Céus e da Engenharia Islâmica",
+      "duration_sec": 151.704,
+      "youtube_video_id": "NtLcv_Ls8KQ",
+      "youtube_url": "https://www.youtube.com/watch?v=NtLcv_Ls8KQ",
+      "youtube_publish_at": "2026-12-22T22:30:00+00:00",
+      "facebook_video_id": "1229931762690300",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/1229931762690300",
+      "facebook_publish_at": "2026-12-22T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T04:40:57.701782+00:00"
+    },
+    {
+      "run_id": "20261222_043202_b98b88",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Maryam al-Astrolabiya: La Maestra del Astrolabio Islámico",
+      "duration_sec": 150.24,
+      "youtube_video_id": "Gkt7quilAA4",
+      "youtube_url": "https://www.youtube.com/watch?v=Gkt7quilAA4",
+      "youtube_publish_at": "2026-12-23T01:00:00+00:00",
+      "facebook_video_id": "2443624009744650",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/2443624009744650",
+      "facebook_publish_at": "2026-12-23T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T04:40:58.638793+00:00"
+    },
+    {
+      "run_id": "20261222_043202_b98b88",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Maryam al-Astrolabiya: Crafting the Mechanics of the Heavens",
+      "duration_sec": 163.68,
+      "youtube_video_id": "p3mWM2j-9as",
+      "youtube_url": "https://www.youtube.com/watch?v=p3mWM2j-9as",
+      "youtube_publish_at": "2026-12-23T00:30:00+00:00",
+      "facebook_video_id": "1637971137616185",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/1637971137616185",
+      "facebook_publish_at": "2026-12-23T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T04:49:44.078366+00:00"
+    },
+    {
+      "run_id": "20261222_043202_b98b88",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Maryam al-Astrolabiya : Le Génie Mécanique des Étoiles",
+      "duration_sec": 135.648,
+      "youtube_video_id": "joiSDzeJ_K0",
+      "youtube_url": "https://www.youtube.com/watch?v=joiSDzeJ_K0",
+      "youtube_publish_at": "2026-12-22T19:00:00+00:00",
+      "facebook_video_id": "1492671148916829",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/1492671148916829",
+      "facebook_publish_at": "2026-12-22T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T04:51:40.950482+00:00"
+    },
+    {
+      "run_id": "20261222_043202_b98b88",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Maryam al-Astrolabiya: Die Meisterin des Astrolabiums",
+      "duration_sec": 164.448,
+      "youtube_video_id": "66_z2OdyHmg",
+      "youtube_url": "https://www.youtube.com/watch?v=66_z2OdyHmg",
+      "youtube_publish_at": "2026-12-22T18:30:00+00:00",
+      "facebook_video_id": "1540422417965929",
+      "facebook_url": "https://www.facebook.com/1430916140114831/videos/1540422417965929",
+      "facebook_publish_at": "2026-12-22T18:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T04:52:07.711317+00:00"
+    },
+    {
+      "run_id": "20261222_043202_b98b88",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "マリヤム・アル＝アストゥルラービーヤ：夜空を盤上に刻んだイスラム黄金期の天才女性職人",
+      "duration_sec": 171.144,
+      "youtube_video_id": "ow7D-Yy7Cpk",
+      "youtube_url": "https://www.youtube.com/watch?v=ow7D-Yy7Cpk",
+      "youtube_publish_at": "2026-12-22T11:00:00+00:00",
+      "facebook_video_id": "1481902190114052",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/1481902190114052",
+      "facebook_publish_at": "2026-12-22T11:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T04:59:10.367368+00:00"
+    },
+    {
+      "run_id": "20261222_043202_b98b88",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "밤하늘을 손안에 담다: 아스트롤라베의 위대한 여장인, 마리얌 알-이스툴라비야",
+      "duration_sec": 166.728,
+      "youtube_video_id": "yNqO9XGCl9E",
+      "youtube_url": "https://www.youtube.com/watch?v=yNqO9XGCl9E",
+      "youtube_publish_at": "2026-12-22T11:30:00+00:00",
+      "facebook_video_id": "1852326718985090",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1852326718985090",
+      "facebook_publish_at": "2026-12-22T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T04:59:56.657094+00:00"
     }
   ],
   "job_locks": {},
@@ -763,6 +967,14 @@
       "message": "Short duration 65.1s exceeds 60s limit for ko",
       "metadata": {},
       "created_at": "2026-12-22T01:53:11.083119+00:00"
+    },
+    {
+      "run_id": "20261222_043202_b98b88",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Maryam al-Astrolabiya and the Mechanics of the Heavens",
+      "metadata": {},
+      "created_at": "2026-12-22T04:32:14.372305+00:00"
     }
   ],
   "first_commented_records": {
@@ -914,6 +1126,69 @@
       "youtube_publish_at": "2026-12-22T13:00:00+00:00",
       "facebook_video_id": "2445395726224745",
       "facebook_publish_at": "2026-12-22T13:00:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "title": "Maryam al-Astrolabiya: A Mestres dos Céus e da Engenharia Islâmica",
+      "youtube_video_id": "NtLcv_Ls8KQ",
+      "youtube_publish_at": "2026-12-22T22:30:00+00:00",
+      "facebook_video_id": "1229931762690300",
+      "facebook_publish_at": "2026-12-22T22:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "title": "Maryam al-Astrolabiya: La Maestra del Astrolabio Islámico",
+      "youtube_video_id": "Gkt7quilAA4",
+      "youtube_publish_at": "2026-12-23T01:00:00+00:00",
+      "facebook_video_id": "2443624009744650",
+      "facebook_publish_at": "2026-12-23T01:00:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "title": "Maryam al-Astrolabiya: Crafting the Mechanics of the Heavens",
+      "youtube_video_id": "p3mWM2j-9as",
+      "youtube_publish_at": "2026-12-23T00:30:00+00:00",
+      "facebook_video_id": "1637971137616185",
+      "facebook_publish_at": "2026-12-23T00:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "title": "Maryam al-Astrolabiya : Le Génie Mécanique des Étoiles",
+      "youtube_video_id": "joiSDzeJ_K0",
+      "youtube_publish_at": "2026-12-22T19:00:00+00:00",
+      "facebook_video_id": "1492671148916829",
+      "facebook_publish_at": "2026-12-22T19:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "title": "Maryam al-Astrolabiya: Die Meisterin des Astrolabiums",
+      "youtube_video_id": "66_z2OdyHmg",
+      "youtube_publish_at": "2026-12-22T18:30:00+00:00",
+      "facebook_video_id": "1540422417965929",
+      "facebook_publish_at": "2026-12-22T18:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "title": "マリヤム・アル＝アストゥルラービーヤ：夜空を盤上に刻んだイスラム黄金期の天才女性職人",
+      "youtube_video_id": "ow7D-Yy7Cpk",
+      "youtube_publish_at": "2026-12-22T11:00:00+00:00",
+      "facebook_video_id": "1481902190114052",
+      "facebook_publish_at": "2026-12-22T11:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
+      "title": "밤하늘을 손안에 담다: 아스트롤라베의 위대한 여장인, 마리얌 알-이스툴라비야",
+      "youtube_video_id": "yNqO9XGCl9E",
+      "youtube_publish_at": "2026-12-22T11:30:00+00:00",
+      "facebook_video_id": "1852326718985090",
+      "facebook_publish_at": "2026-12-22T11:30:00+00:00"
     }
   ]
 }
