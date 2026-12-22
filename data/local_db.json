@@ -58,6 +58,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "medium",
       "created_at": "2026-12-22T04:32:13.942489+00:00"
+    },
+    {
+      "topic_key": "al-biruni-earth-radius",
+      "topic_title": "Al-Biruni: Measuring the Earth from a Mountain",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-22T20:32:53.333529+00:00"
     }
   ],
   "used_media_ids": [
@@ -796,6 +803,125 @@
       "facebook_publish_at": "2026-12-22T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-22T04:59:56.657094+00:00"
+    },
+    {
+      "run_id": "20261222_203226_5e820a",
+      "topic_key": "al-biruni-earth-radius",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Biruni: Cómo se midió la Tierra desde una montaña",
+      "duration_sec": 71.784,
+      "youtube_video_id": "ZhT7-O_mV7o",
+      "youtube_url": "https://www.youtube.com/shorts/ZhT7-O_mV7o",
+      "youtube_publish_at": "2026-12-23T14:30:00+00:00",
+      "facebook_video_id": "1496965015899450",
+      "facebook_url": "https://www.facebook.com/reel/1496965015899450",
+      "facebook_publish_at": "2026-12-23T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T20:38:42.779894+00:00"
+    },
+    {
+      "run_id": "20261222_203226_5e820a",
+      "topic_key": "al-biruni-earth-radius",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Como Al-Biruni Mediu a Terra Usando Apenas Uma Montanha",
+      "duration_sec": 69.576,
+      "youtube_video_id": "DKrsBoc-HQk",
+      "youtube_url": "https://www.youtube.com/shorts/DKrsBoc-HQk",
+      "youtube_publish_at": "2026-12-23T11:30:00+00:00",
+      "facebook_video_id": "1204014292489647",
+      "facebook_url": "https://www.facebook.com/reel/1204014292489647",
+      "facebook_publish_at": "2026-12-23T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T20:41:38.092204+00:00"
+    },
+    {
+      "run_id": "20261222_203226_5e820a",
+      "topic_key": "al-biruni-earth-radius",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "How Al-Biruni Measured the Earth From a Mountain Peak",
+      "duration_sec": 57.72,
+      "youtube_video_id": "d6sDQ9k8DXw",
+      "youtube_url": "https://www.youtube.com/shorts/d6sDQ9k8DXw",
+      "youtube_publish_at": "2026-12-23T14:00:00+00:00",
+      "facebook_video_id": "1182376737484821",
+      "facebook_url": "https://www.facebook.com/reel/1182376737484821",
+      "facebook_publish_at": "2026-12-23T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T20:42:47.810573+00:00"
+    },
+    {
+      "run_id": "20261222_203226_5e820a",
+      "topic_key": "al-biruni-earth-radius",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Biruni : Comment il a mesuré la Terre depuis une montagne",
+      "duration_sec": 57.024,
+      "youtube_video_id": "0ararVSbcuU",
+      "youtube_url": "https://www.youtube.com/shorts/0ararVSbcuU",
+      "youtube_publish_at": "2026-12-23T08:30:00+00:00",
+      "facebook_video_id": "1872265610451784",
+      "facebook_url": "https://www.facebook.com/reel/1872265610451784",
+      "facebook_publish_at": "2026-12-23T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T20:44:50.182487+00:00"
+    },
+    {
+      "run_id": "20261222_203226_5e820a",
+      "topic_key": "al-biruni-earth-radius",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Biruni: Wie er die Erde von einem Berg aus vermass",
+      "duration_sec": 61.344,
+      "youtube_video_id": "D1yqknO-1Hk",
+      "youtube_url": "https://www.youtube.com/shorts/D1yqknO-1Hk",
+      "youtube_publish_at": "2026-12-23T08:00:00+00:00",
+      "facebook_video_id": "1697034281892463",
+      "facebook_url": "https://www.facebook.com/reel/1697034281892463",
+      "facebook_publish_at": "2026-12-23T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T20:46:34.675503+00:00"
+    },
+    {
+      "run_id": "20261222_203226_5e820a",
+      "topic_key": "al-biruni-earth-radius",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "【イスラム黄金期】人工衛星のない時代に、たったひとつの山から地球の大きさを割り出した天才学者アル・ビールーニー",
+      "duration_sec": 74.424,
+      "youtube_video_id": "2LOlIrtMPQg",
+      "youtube_url": "https://www.youtube.com/shorts/2LOlIrtMPQg",
+      "youtube_publish_at": "2026-12-23T01:00:00+00:00",
+      "facebook_video_id": "1195912242821910",
+      "facebook_url": "https://www.facebook.com/reel/1195912242821910",
+      "facebook_publish_at": "2026-12-23T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T20:49:52.359893+00:00"
+    },
+    {
+      "run_id": "20261222_203226_5e820a",
+      "topic_key": "al-biruni-earth-radius",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "인공위성 없이 지구의 크기를 측정한 11세기의 천재, 알 비루니",
+      "duration_sec": 78.456,
+      "youtube_video_id": "k3ekkr5lm0k",
+      "youtube_url": "https://www.youtube.com/shorts/k3ekkr5lm0k",
+      "youtube_publish_at": "2026-12-23T01:30:00+00:00",
+      "facebook_video_id": "1502736241829342",
+      "facebook_url": "https://www.facebook.com/reel/1502736241829342",
+      "facebook_publish_at": "2026-12-23T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-22T20:52:04.592320+00:00"
     }
   ],
   "job_locks": {},
@@ -975,6 +1101,14 @@
       "message": "Generated topic: Maryam al-Astrolabiya and the Mechanics of the Heavens",
       "metadata": {},
       "created_at": "2026-12-22T04:32:14.372305+00:00"
+    },
+    {
+      "run_id": "20261222_203226_5e820a",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Biruni: Measuring the Earth from a Mountain",
+      "metadata": {},
+      "created_at": "2026-12-22T20:32:54.065084+00:00"
     }
   ],
   "first_commented_records": {
@@ -1123,6 +1257,69 @@
       "youtube_publish_at": "2026-12-23T00:30:00+00:00",
       "facebook_video_id": "1637971137616185",
       "facebook_publish_at": "2026-12-23T00:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-biruni-earth-radius",
+      "title": "Al-Biruni: Cómo se midió la Tierra desde una montaña",
+      "youtube_video_id": "ZhT7-O_mV7o",
+      "youtube_publish_at": "2026-12-23T14:30:00+00:00",
+      "facebook_video_id": "1496965015899450",
+      "facebook_publish_at": "2026-12-23T14:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-biruni-earth-radius",
+      "title": "Como Al-Biruni Mediu a Terra Usando Apenas Uma Montanha",
+      "youtube_video_id": "DKrsBoc-HQk",
+      "youtube_publish_at": "2026-12-23T11:30:00+00:00",
+      "facebook_video_id": "1204014292489647",
+      "facebook_publish_at": "2026-12-23T11:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-biruni-earth-radius",
+      "title": "How Al-Biruni Measured the Earth From a Mountain Peak",
+      "youtube_video_id": "d6sDQ9k8DXw",
+      "youtube_publish_at": "2026-12-23T14:00:00+00:00",
+      "facebook_video_id": "1182376737484821",
+      "facebook_publish_at": "2026-12-23T14:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-biruni-earth-radius",
+      "title": "Al-Biruni : Comment il a mesuré la Terre depuis une montagne",
+      "youtube_video_id": "0ararVSbcuU",
+      "youtube_publish_at": "2026-12-23T08:30:00+00:00",
+      "facebook_video_id": "1872265610451784",
+      "facebook_publish_at": "2026-12-23T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-biruni-earth-radius",
+      "title": "Al-Biruni: Wie er die Erde von einem Berg aus vermass",
+      "youtube_video_id": "D1yqknO-1Hk",
+      "youtube_publish_at": "2026-12-23T08:00:00+00:00",
+      "facebook_video_id": "1697034281892463",
+      "facebook_publish_at": "2026-12-23T08:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-biruni-earth-radius",
+      "title": "【イスラム黄金期】人工衛星のない時代に、たったひとつの山から地球の大きさを割り出した天才学者アル・ビールーニー",
+      "youtube_video_id": "2LOlIrtMPQg",
+      "youtube_publish_at": "2026-12-23T01:00:00+00:00",
+      "facebook_video_id": "1195912242821910",
+      "facebook_publish_at": "2026-12-23T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-biruni-earth-radius",
+      "title": "인공위성 없이 지구의 크기를 측정한 11세기의 천재, 알 비루니",
+      "youtube_video_id": "k3ekkr5lm0k",
+      "youtube_publish_at": "2026-12-23T01:30:00+00:00",
+      "facebook_video_id": "1502736241829342",
+      "facebook_publish_at": "2026-12-23T01:30:00+00:00"
     }
   ]
 }
