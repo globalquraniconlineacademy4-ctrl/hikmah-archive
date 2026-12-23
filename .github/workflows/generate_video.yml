@@ -170,7 +170,7 @@ jobs:
         run: |
           git config user.name "Hikmah Archive Bot"
           git config user.email "bot@hikmah-archive.local"
-          git add data/local_db.json
+          git add data/local_db.json data/recent_thumbnails.json
           if ! git diff --cached --quiet; then
             git commit -m "chore(db): update local_db.json after ${{ steps.resolve.outputs.mode }} run [skip ci]"
             git pull --rebase -X ours origin main || true

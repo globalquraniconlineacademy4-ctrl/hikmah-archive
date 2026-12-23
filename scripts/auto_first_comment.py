@@ -15,7 +15,7 @@ from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 
-from engine.config import get_channels
+from engine.config import ENABLE_YOUTUBE_AUTO_COMMENT, get_channels
 from engine.db import DatabaseManager
 
 
@@ -230,10 +230,10 @@ def main() -> None:
         yt_key = f"yt:{yt_id}" if yt_id else ""
         fb_key = f"fb:{fb_id}" if fb_id else ""
 
-        yt_done = (not yt_id) or (yt_key in commented_map)
+        yt_done = (not ENABLE_YOUTUBE_AUTO_COMMENT) or (not yt_id) or (yt_key in commented_map)
         fb_done = (not fb_id) or (fb_key in commented_map)
 
-        need_yt = bool(yt_id and not yt_done and yt_dt and yt_dt <= now)
+        need_yt = bool(ENABLE_YOUTUBE_AUTO_COMMENT and yt_id and not yt_done and yt_dt and yt_dt <= now)
         need_fb = bool(fb_id and not fb_done and fb_dt and fb_dt <= now)
 
         if need_yt or need_fb:
@@ -260,35 +260,36 @@ def main() -> None:
         if not (yt_done and fb_done) and not is_expired:
             remaining_pending.append(item)
 
-    # 2. 48-hour live catch-up scan across all 7 YouTube & 7 Facebook channels (catches manual/untracked videos)
+    # 2. 48-hour live catch-up scan across channels (catches manual/untracked videos)
     for lang, ch in channels.items():
-        try:
-            yt = _get_yt(lang)
-            if yt:
-                ch_info = yt.channels().list(part="contentDetails", mine=True).execute()
-                uploads_id = (ch_info.get("items") or [{}])[0].get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
-                if uploads_id:
-                    pl = yt.playlistItems().list(part="contentDetails", maxResults=4, playlistId=uploads_id).execute()
-                    vids = [x["contentDetails"]["videoId"] for x in pl.get("items", []) if x.get("contentDetails", {}).get("videoId")]
-                    if vids:
-                        v_res = yt.videos().list(part="snippet,status", id=",".join(vids)).execute()
-                        for item in v_res.get("items", []):
-                            vid = item["id"]
-                            if f"yt:{vid}" in commented_map:
-                                continue
-                            if item.get("status", {}).get("privacyStatus") != "public":
-                                continue
-                            pub_dt = _parse_dt(item.get("snippet", {}).get("publishedAt", ""))
-                            if pub_dt and pub_dt >= cutoff_48h:
-                                recent_list = recent_comments_by_lang.get(lang, [])
-                                txt = _generate_unique_comment(lang, item["snippet"].get("title", "Hikmah Archive"), "islamic-history", recent_list)
-                                if _post_youtube_comment(lang, yt, vid, txt):
-                                    commented_map[f"yt:{vid}"] = now_iso
-                                    recent_comments_by_lang.setdefault(lang, []).append(txt)
-                                    recent_comments_by_lang[lang] = recent_comments_by_lang[lang][-10:]
-                                    new_comments += 1
-        except Exception as exc:
-            print(f"[FirstComment:Catchup:YT:{lang}] Warning: {exc}")
+        if ENABLE_YOUTUBE_AUTO_COMMENT:
+            try:
+                yt = _get_yt(lang)
+                if yt:
+                    ch_info = yt.channels().list(part="contentDetails", mine=True).execute()
+                    uploads_id = (ch_info.get("items") or [{}])[0].get("contentDetails", {}).get("relatedPlaylists", {}).get("uploads")
+                    if uploads_id:
+                        pl = yt.playlistItems().list(part="contentDetails", maxResults=4, playlistId=uploads_id).execute()
+                        vids = [x["contentDetails"]["videoId"] for x in pl.get("items", []) if x.get("contentDetails", {}).get("videoId")]
+                        if vids:
+                            v_res = yt.videos().list(part="snippet,status", id=",".join(vids)).execute()
+                            for item in v_res.get("items", []):
+                                vid = item["id"]
+                                if f"yt:{vid}" in commented_map:
+                                    continue
+                                if item.get("status", {}).get("privacyStatus") != "public":
+                                    continue
+                                pub_dt = _parse_dt(item.get("snippet", {}).get("publishedAt", ""))
+                                if pub_dt and pub_dt >= cutoff_48h:
+                                    recent_list = recent_comments_by_lang.get(lang, [])
+                                    txt = _generate_unique_comment(lang, item["snippet"].get("title", "Hikmah Archive"), "islamic-history", recent_list)
+                                    if _post_youtube_comment(lang, yt, vid, txt):
+                                        commented_map[f"yt:{vid}"] = now_iso
+                                        recent_comments_by_lang.setdefault(lang, []).append(txt)
+                                        recent_comments_by_lang[lang] = recent_comments_by_lang[lang][-10:]
+                                        new_comments += 1
+            except Exception as exc:
+                print(f"[FirstComment:Catchup:YT:{lang}] Warning: {exc}")
 
         try:
             page_id = os.getenv(ch["fb_page_id_env"], "").strip()

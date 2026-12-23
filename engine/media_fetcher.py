@@ -129,7 +129,13 @@ class MediaFetcher:
                     tags = (hit.get("tags") or "").lower()
                     if not mid or mid in self._used_pixabay_ids:
                         continue
-                    if any(bad in tags for bad in ("woman", "man", "portrait", "face", "people", "girl", "boy", "animal")):
+                    if any(
+                        bad in tags
+                        for bad in (
+                            "woman", "man", "portrait", "face", "people", "girl", "boy", "animal",
+                            "watermark", "logo", "frame", "border", "magazine", "mockup", "banner", "text",
+                        )
+                    ):
                         continue
                     img_url = hit.get("largeImageURL") or hit.get("fullHDURL") or hit.get("webformatURL")
                     if not img_url:

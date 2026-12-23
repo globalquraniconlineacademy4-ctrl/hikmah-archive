@@ -18,6 +18,7 @@ load_dotenv(BASE_DIR / ".env")
 
 CONFIG_PATH = BASE_DIR / "config" / "channels.json"
 LOCAL_DB_PATH = BASE_DIR / "data" / "local_db.json"
+RECENT_THUMBNAILS_PATH = BASE_DIR / "data" / "recent_thumbnails.json"
 SFX_DIR = BASE_DIR / "sfx"
 FONTS_DIR = BASE_DIR / "fonts"
 TEMP_DIR = BASE_DIR / "temp"
@@ -25,6 +26,7 @@ OUTPUT_DIR = BASE_DIR / "output"
 
 BRAND_NAME = "Hikmah Archive"
 WATERMARK_TEXT = "Hikmah Archive"
+ENABLE_YOUTUBE_AUTO_COMMENT = False
 
 # Dignified Dark Navy Blue & Antique Golden Theme
 THEME_NAVY_HEX = "#0A1128"
