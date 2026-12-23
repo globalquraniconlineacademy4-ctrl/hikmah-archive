@@ -1439,7 +1439,8 @@
     "fb:1747162227002985": "2026-12-23T19:02:44.276172+00:00",
     "fb:1674442460193821": "2026-12-23T19:02:44.276172+00:00",
     "fb:1819929399240972": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1810555086904736": "2026-12-23T19:02:44.276172+00:00"
+    "fb:1810555086904736": "2026-12-23T19:02:44.276172+00:00",
+    "fb:1896105431813471": "2026-12-23T19:32:47.454809+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -1455,7 +1456,6 @@
       "Gente, é incrível ver como o Cânone de Ibn Sina uniu a medicina grega, persa e islâmica em bases que moldaram os hospitais do mundo inteiro por gerações. Já imaginaram o trabalho colossal que foi organizar todo esse saber médico séculos atrás? 🩺"
     ],
     "es": [
-      "¡Qué increíble era ver a Bagdad como el gran punto de encuentro donde científicos de tantas fes trabajaban codo a codo! ¿Cuál de todos los inventos de esa época te sorprende más que haya llegado hasta nuestros días? 📚",
       "¡Impresiona pensar que Al-Kashi logró calcular Pi con tanta precisión siglos antes de las computadoras! ¿Cuál crees que fue su mayor secreto para tanta paciencia con las matemáticas? 📐",
       "¡Impresiona pensar que Ibn Nafís descubrió la circulación pulmonar siglos antes de que se reconociera en Occidente, combinando su rigor médico con una profunda visión de la creación! ¿Qué otro avance de la medicina islámica clásica te gustaría que exploremos por aquí? 🫀",
       "¡Qué increíble pensar que Maryam diseñaba instrumentos tan precisos mirando el cielo hace más de mil años! ¿Cuál de todas las estrellas crees que era su favorita para calibrar el astrolabio? 🧭",
@@ -1464,7 +1464,8 @@
       "Me vuela la cabeza pensar que Al-Biruni calculó la circunferencia de la Tierra casi perfecto desde la cima de una sola montaña, solo usando trigonometría e ingenio puro hace mil años. ¿Te imaginas qué tipo de cálculos harías tú si te tocara medir el horizonte desde ahí arriba? 🏔️",
       "Es fascinante ver cómo Al-Biruni usó la trigonometría para medir la Tierra desde esa cima, demostrando que la ciencia y la observación de la creación van de la mano. ¿Se te ocurre algún otro paisaje o maravilla natural que te gustaría que analicemos desde esta perspectiva histórica? 🏔️",
       "Me fascina cómo Al-Biruni usó la trigonometría para medir la Tierra desde la cima de esa montaña, reflejando el ingenio que surge al contemplar la creación. ¿Te habías imaginado alguna vez que hace tantos siglos ya se podía calcular algo así con tanta precisión? ⛰️",
-      "Ver a Al-Biruni calcular el radio de nuestro planeta usando solo trigonometría y la altura de una montaña nos recuerda la inmensidad del ingenio que Dios le otorgó al ser humano. ¿Cuál crees que ha sido el descubrimiento científico del mundo islámico que más ha cambiado nuestra forma de ver la vida hoy? 🌍"
+      "Ver a Al-Biruni calcular el radio de nuestro planeta usando solo trigonometría y la altura de una montaña nos recuerda la inmensidad del ingenio que Dios le otorgó al ser humano. ¿Cuál crees que ha sido el descubrimiento científico del mundo islámico que más ha cambiado nuestra forma de ver la vida hoy? 🌍",
+      "Es increíble pensar que un solo libro médico escrito por Ibn Sina haya dictado la salud en Europa durante más de medio milenio. ¿Te imaginabas que el padre de la medicina moderna había dejado un legado tan imponente en Occidente? 📚"
     ],
     "en": [
       "It’s wild realizing Ibn al-Nafis figured out how blood circulates through the lungs all the way back in the 13th century, long before modern labs existed. What historical discovery still blows your mind the most? 🫀",
@@ -1528,15 +1529,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "ibn-sihna-law-of-medicine",
-      "title": "Ibn Sina y el Canon de la Medicina: La Obra que Gobernó Europa",
-      "youtube_video_id": "O8RXvtPJ-UY",
-      "youtube_publish_at": "2026-12-23T19:30:00+00:00",
-      "facebook_video_id": "1896105431813471",
-      "facebook_publish_at": "2026-12-23T19:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-kindi-cryptanalysis-ciphers",
