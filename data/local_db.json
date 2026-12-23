@@ -1177,7 +1177,11 @@
     "yt:NtLcv_Ls8KQ": "2026-12-22T23:02:41.488529+00:00",
     "fb:1229931762690300": "2026-12-22T23:02:41.488529+00:00",
     "yt:p3mWM2j-9as": "2026-12-23T00:32:49.362727+00:00",
-    "fb:1637971137616185": "2026-12-23T00:32:49.362727+00:00"
+    "fb:1637971137616185": "2026-12-23T00:32:49.362727+00:00",
+    "yt:Gkt7quilAA4": "2026-12-23T01:02:58.427570+00:00",
+    "fb:2443624009744650": "2026-12-23T01:02:58.427570+00:00",
+    "yt:2LOlIrtMPQg": "2026-12-23T01:02:58.427570+00:00",
+    "fb:1195912242821910": "2026-12-23T01:02:58.427570+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -1194,7 +1198,8 @@
       "El astrolabio demuestra cómo los eruditos del pasado unieron la geometría con la orientación espiritual para medir el tiempo y el espacio bajo una misma mirada unificada del universo. ¿Cómo podemos inspirarnos en ese rigor intelectual para entender nuestro lugar en el cosmos actual? ⏳",
       "¡Qué increíble era ver a Bagdad como el gran punto de encuentro donde científicos de tantas fes trabajaban codo a codo! ¿Cuál de todos los inventos de esa época te sorprende más que haya llegado hasta nuestros días? 📚",
       "¡Impresiona pensar que Al-Kashi logró calcular Pi con tanta precisión siglos antes de las computadoras! ¿Cuál crees que fue su mayor secreto para tanta paciencia con las matemáticas? 📐",
-      "¡Impresiona pensar que Ibn Nafís descubrió la circulación pulmonar siglos antes de que se reconociera en Occidente, combinando su rigor médico con una profunda visión de la creación! ¿Qué otro avance de la medicina islámica clásica te gustaría que exploremos por aquí? 🫀"
+      "¡Impresiona pensar que Ibn Nafís descubrió la circulación pulmonar siglos antes de que se reconociera en Occidente, combinando su rigor médico con una profunda visión de la creación! ¿Qué otro avance de la medicina islámica clásica te gustaría que exploremos por aquí? 🫀",
+      "¡Qué increíble pensar que Maryam diseñaba instrumentos tan precisos mirando el cielo hace más de mil años! ¿Cuál de todas las estrellas crees que era su favorita para calibrar el astrolabio? 🧭"
     ],
     "en": [
       "To watch how Islamic scholarship married rigorous geometric precision with the vastness of the heavens reminds us that early science was an act of profound spiritual reflection. When scholars designed the astrolabe as a pocket universe, how might recovering this holistic worldview reshape our modern approach to knowledge and faith? 🌌",
@@ -1225,7 +1230,8 @@
       "中世の学者たちがアストロラールを用いて星々の運行から宇宙の秩序を読み解いた営みには、学問を通じて創造主の精緻な御業に迫ろうとする深い探求心が表れていますね。私たちはこの豊かな遺産から、現代において科学と信仰をどのように調和させるべきかを学ぶことができるでしょうか。🌌",
       "当時のバグダッドが世界中から学者を集め、信仰と科学を共存させながら知を追求していた姿には本当にロマンを感じますよね。皆さんは、もし現代にあの「知恵の館」が蘇ったら、まずどんな分野の研究を見てみたいですか？📚",
       "15世紀のサマルカンドで、砂漠のオアシス都市からこれほど途方もない精度で円周率を導き出したアル＝カーシーの情熱には圧倒されますよね。皆さんは、当時の限られた道具だけで何桁も計算し続けた彼の頭の中を、一度でいいから覗いてみたいと思いませんか？π",
-      "アストロラール盤に星を刻み続けたマリヤムの手仕事からは、知性を磨くことも美しい信仰の形だったんだなと感じさせられますよね。皆さんは、夜空の星を見上げる時、どんなことに思いを馳せますか？✨"
+      "アストロラール盤に星を刻み続けたマリヤムの手仕事からは、知性を磨くことも美しい信仰の形だったんだなと感じさせられますよね。皆さんは、夜空の星を見上げる時、どんなことに思いを馳せますか？✨",
+      "人工衛星もGPSもない時代に、測量器ひとつで地球の大きさを正確に出しちゃうなんてロマンの塊ですよね。皆さんは、もし昔の学者みたいに自分の足と頭だけで世界を測るとしたら、まずどこに行って何を調べてみたいですか？🌍"
     ],
     "ko": [
       "시간을 측정하고 별의 운행을 계산하던 아스트롤라베의 정교함 속에서, 인간의 지성과 우주를 향한 경외가 어떻게 조화를 이루었는지 깊이 돌아보게 됩니다. 현대의 디지털 기기들이 지니지 못한 그 시절의 아날로그적 사유가 우리에게 전하는 메시지는 무엇일까요? 🌌",
@@ -1237,15 +1243,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "maryam-al-astrolabiya-and-celestial-navigation",
-      "title": "Maryam al-Astrolabiya: La Maestra del Astrolabio Islámico",
-      "youtube_video_id": "Gkt7quilAA4",
-      "youtube_publish_at": "2026-12-23T01:00:00+00:00",
-      "facebook_video_id": "2443624009744650",
-      "facebook_publish_at": "2026-12-23T01:00:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-biruni-earth-radius",
@@ -1290,15 +1287,6 @@
       "youtube_publish_at": "2026-12-23T08:00:00+00:00",
       "facebook_video_id": "1697034281892463",
       "facebook_publish_at": "2026-12-23T08:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "al-biruni-earth-radius",
-      "title": "【イスラム黄金期】人工衛星のない時代に、たったひとつの山から地球の大きさを割り出した天才学者アル・ビールーニー",
-      "youtube_video_id": "2LOlIrtMPQg",
-      "youtube_publish_at": "2026-12-23T01:00:00+00:00",
-      "facebook_video_id": "1195912242821910",
-      "facebook_publish_at": "2026-12-23T01:00:00+00:00"
     },
     {
       "language_code": "ko",
