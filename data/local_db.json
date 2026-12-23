@@ -79,6 +79,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "deep_dive",
       "created_at": "2026-12-23T04:35:16.707190+00:00"
+    },
+    {
+      "topic_key": "the-bridge-of-cordoba",
+      "topic_title": "The Roman-Islamic Bridge of Cordoba",
+      "category": "Historic Architecture",
+      "video_mode": "short",
+      "created_at": "2026-12-23T20:32:08.519454+00:00"
     }
   ],
   "used_media_ids": [
@@ -237,6 +244,72 @@
       "media_id": "615415",
       "query": "islamic architecture dome architecture",
       "used_at": "2026-12-22T04:32:25.967541+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5064637",
+      "query": "stone bridge ancient architecture architecture",
+      "used_at": "2026-12-23T20:32:11.682268+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7189712",
+      "query": "ancient stone wall texture architecture",
+      "used_at": "2026-12-23T20:32:12.875208+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "258906",
+      "query": "stone arches corridor architecture",
+      "used_at": "2026-12-23T20:32:14.164941+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2822962",
+      "query": "old stone path perspective architecture",
+      "used_at": "2026-12-23T20:32:15.486080+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2072839",
+      "query": "river reflection night sky architecture",
+      "used_at": "2026-12-23T20:32:16.820846+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4390973",
+      "query": "ancient stone wheel mechanism architecture",
+      "used_at": "2026-12-23T20:32:18.085075+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4680960",
+      "query": "geometric stone carving architecture",
+      "used_at": "2026-12-23T20:32:19.318963+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5656740",
+      "query": "historic bridge river dusk architecture",
+      "used_at": "2026-12-23T20:32:20.202406+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7085836",
+      "query": "river water stones reflection architecture",
+      "used_at": "2026-12-23T20:32:21.441635+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4902814",
+      "query": "arch silhouette twilight architecture",
+      "used_at": "2026-12-23T20:32:22.177659+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4657867",
+      "query": "islamic architecture dome architecture",
+      "used_at": "2026-12-23T20:32:23.063204+00:00"
     }
   ],
   "videos": [
@@ -1157,6 +1230,125 @@
       "facebook_publish_at": null,
       "status": "scheduled",
       "created_at": "2026-12-23T07:48:40.646966+00:00"
+    },
+    {
+      "run_id": "20261223_203202_2e355c",
+      "topic_key": "the-bridge-of-cordoba",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "A Ponte Romana que o Islão Transformou em Obra-Prima",
+      "duration_sec": 55.92,
+      "youtube_video_id": "7ZTC2Z_5JP0",
+      "youtube_url": "https://www.youtube.com/shorts/7ZTC2Z_5JP0",
+      "youtube_publish_at": "2026-12-24T11:30:00+00:00",
+      "facebook_video_id": "1188085333735770",
+      "facebook_url": "https://www.facebook.com/reel/1188085333735770",
+      "facebook_publish_at": "2026-12-24T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-23T20:41:36.327541+00:00"
+    },
+    {
+      "run_id": "20261223_203202_2e355c",
+      "topic_key": "the-bridge-of-cordoba",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "When Rome Met Islam: The Engineering Wonder of Cordoba’s Bridge",
+      "duration_sec": 51.888,
+      "youtube_video_id": "uQI6bm0nDqM",
+      "youtube_url": "https://www.youtube.com/shorts/uQI6bm0nDqM",
+      "youtube_publish_at": "2026-12-24T14:00:00+00:00",
+      "facebook_video_id": "1674405936866578",
+      "facebook_url": "https://www.facebook.com/reel/1674405936866578",
+      "facebook_publish_at": "2026-12-24T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-23T20:44:05.952351+00:00"
+    },
+    {
+      "run_id": "20261223_203202_2e355c",
+      "topic_key": "the-bridge-of-cordoba",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "El Puente Romano-Islámico de Córdoba: La Joya Arquitectónica de Al-Ándalus",
+      "duration_sec": 66.504,
+      "youtube_video_id": "oFckJRO10r4",
+      "youtube_url": "https://www.youtube.com/shorts/oFckJRO10r4",
+      "youtube_publish_at": "2026-12-24T14:30:00+00:00",
+      "facebook_video_id": "1219736303711854",
+      "facebook_url": "https://www.facebook.com/reel/1219736303711854",
+      "facebook_publish_at": "2026-12-24T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-23T20:44:06.203242+00:00"
+    },
+    {
+      "run_id": "20261223_203202_2e355c",
+      "topic_key": "the-bridge-of-cordoba",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Le Pont Romain et Islamique de Cordoue : Le Chef-d'Œuvre d'Al-Andalus",
+      "duration_sec": 48.864,
+      "youtube_video_id": "9SQXpKzMIe0",
+      "youtube_url": "https://www.youtube.com/shorts/9SQXpKzMIe0",
+      "youtube_publish_at": "2026-12-24T08:30:00+00:00",
+      "facebook_video_id": "1154136860819775",
+      "facebook_url": "https://www.facebook.com/reel/1154136860819775",
+      "facebook_publish_at": "2026-12-24T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-23T20:49:58.164070+00:00"
+    },
+    {
+      "run_id": "20261223_203202_2e355c",
+      "topic_key": "the-bridge-of-cordoba",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Die römisch-islamische Brücke von Córdoba",
+      "duration_sec": 57.384,
+      "youtube_video_id": "kE3ZDgHcQOw",
+      "youtube_url": "https://www.youtube.com/shorts/kE3ZDgHcQOw",
+      "youtube_publish_at": "2026-12-24T08:00:00+00:00",
+      "facebook_video_id": "1160846133533322",
+      "facebook_url": "https://www.facebook.com/reel/1160846133533322",
+      "facebook_publish_at": "2026-12-24T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-23T20:54:34.542076+00:00"
+    },
+    {
+      "run_id": "20261223_203202_2e355c",
+      "topic_key": "the-bridge-of-cordoba",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "歴史を繋ぐ石橋：コルドバに眠るローマとイスラムの融合",
+      "duration_sec": 70.272,
+      "youtube_video_id": "SpB5f4HMzwA",
+      "youtube_url": "https://www.youtube.com/shorts/SpB5f4HMzwA",
+      "youtube_publish_at": "2026-12-24T01:00:00+00:00",
+      "facebook_video_id": "1496304955913164",
+      "facebook_url": "https://www.facebook.com/reel/1496304955913164",
+      "facebook_publish_at": "2026-12-24T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-23T20:56:12.993312+00:00"
+    },
+    {
+      "run_id": "20261223_203202_2e355c",
+      "topic_key": "the-bridge-of-cordoba",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "로마와 이슬람의 기술이 만난 코르도바의 위대한 다리",
+      "duration_sec": 70.632,
+      "youtube_video_id": "TqaGmCZqsTA",
+      "youtube_url": "https://www.youtube.com/shorts/TqaGmCZqsTA",
+      "youtube_publish_at": "2026-12-24T01:30:00+00:00",
+      "facebook_video_id": "2057790115581034",
+      "facebook_url": "https://www.facebook.com/reel/2057790115581034",
+      "facebook_publish_at": "2026-12-24T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-23T20:58:26.670810+00:00"
     }
   ],
   "job_locks": {},
@@ -1368,6 +1560,14 @@
       "message": "Gemini JSON generation failed after 5 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
       "metadata": {},
       "created_at": "2026-12-23T06:46:10.419813+00:00"
+    },
+    {
+      "run_id": "20261223_203202_2e355c",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: The Roman-Islamic Bridge of Cordoba",
+      "metadata": {},
+      "created_at": "2026-12-23T20:32:09.235406+00:00"
     }
   ],
   "first_commented_records": {
@@ -1546,6 +1746,69 @@
       "youtube_publish_at": "2026-12-23T22:30:00+00:00",
       "facebook_video_id": "1788680768872800",
       "facebook_publish_at": "2026-12-23T22:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "the-bridge-of-cordoba",
+      "title": "A Ponte Romana que o Islão Transformou em Obra-Prima",
+      "youtube_video_id": "7ZTC2Z_5JP0",
+      "youtube_publish_at": "2026-12-24T11:30:00+00:00",
+      "facebook_video_id": "1188085333735770",
+      "facebook_publish_at": "2026-12-24T11:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "the-bridge-of-cordoba",
+      "title": "When Rome Met Islam: The Engineering Wonder of Cordoba’s Bridge",
+      "youtube_video_id": "uQI6bm0nDqM",
+      "youtube_publish_at": "2026-12-24T14:00:00+00:00",
+      "facebook_video_id": "1674405936866578",
+      "facebook_publish_at": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "the-bridge-of-cordoba",
+      "title": "El Puente Romano-Islámico de Córdoba: La Joya Arquitectónica de Al-Ándalus",
+      "youtube_video_id": "oFckJRO10r4",
+      "youtube_publish_at": "2026-12-24T14:30:00+00:00",
+      "facebook_video_id": "1219736303711854",
+      "facebook_publish_at": "2026-12-24T14:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "the-bridge-of-cordoba",
+      "title": "Le Pont Romain et Islamique de Cordoue : Le Chef-d'Œuvre d'Al-Andalus",
+      "youtube_video_id": "9SQXpKzMIe0",
+      "youtube_publish_at": "2026-12-24T08:30:00+00:00",
+      "facebook_video_id": "1154136860819775",
+      "facebook_publish_at": "2026-12-24T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "the-bridge-of-cordoba",
+      "title": "Die römisch-islamische Brücke von Córdoba",
+      "youtube_video_id": "kE3ZDgHcQOw",
+      "youtube_publish_at": "2026-12-24T08:00:00+00:00",
+      "facebook_video_id": "1160846133533322",
+      "facebook_publish_at": "2026-12-24T08:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "the-bridge-of-cordoba",
+      "title": "歴史を繋ぐ石橋：コルドバに眠るローマとイスラムの融合",
+      "youtube_video_id": "SpB5f4HMzwA",
+      "youtube_publish_at": "2026-12-24T01:00:00+00:00",
+      "facebook_video_id": "1496304955913164",
+      "facebook_publish_at": "2026-12-24T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "the-bridge-of-cordoba",
+      "title": "로마와 이슬람의 기술이 만난 코르도바의 위대한 다리",
+      "youtube_video_id": "TqaGmCZqsTA",
+      "youtube_publish_at": "2026-12-24T01:30:00+00:00",
+      "facebook_video_id": "2057790115581034",
+      "facebook_publish_at": "2026-12-24T01:30:00+00:00"
     }
   ]
 }
