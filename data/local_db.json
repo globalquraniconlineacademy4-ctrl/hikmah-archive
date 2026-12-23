@@ -72,6 +72,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-23T01:31:59.852100+00:00"
+    },
+    {
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "topic_title": "Al-Kindi and the Birth of Cryptanalysis",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "deep_dive",
+      "created_at": "2026-12-23T04:35:16.707190+00:00"
     }
   ],
   "used_media_ids": [
@@ -1048,6 +1055,108 @@
       "facebook_publish_at": "2026-12-23T06:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-23T01:41:58.238096+00:00"
+    },
+    {
+      "run_id": "20261223_043152_a8278d",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "deep_dive",
+      "title": "Al-Kindi y el Nacimiento del Criptoanálisis",
+      "duration_sec": 2363.016,
+      "youtube_video_id": "trHWgtcLoBU",
+      "youtube_url": "https://www.youtube.com/watch?v=trHWgtcLoBU",
+      "youtube_publish_at": "2026-12-24T01:00:00+00:00",
+      "facebook_video_id": "1426332499386905",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/1426332499386905",
+      "facebook_publish_at": "2026-12-24T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-23T05:46:35.693054+00:00"
+    },
+    {
+      "run_id": "20261223_043152_a8278d",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "deep_dive",
+      "title": "Como Al-Kindi Inventou a Criptoanálise no Século IX",
+      "duration_sec": 2391.528,
+      "youtube_video_id": "QY_SKnvE7Ug",
+      "youtube_url": "https://www.youtube.com/watch?v=QY_SKnvE7Ug",
+      "youtube_publish_at": "2026-12-23T22:30:00+00:00",
+      "facebook_video_id": "1788680768872800",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/1788680768872800",
+      "facebook_publish_at": "2026-12-23T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-23T05:47:21.719621+00:00"
+    },
+    {
+      "run_id": "20261223_043152_a8278d",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "deep_dive",
+      "title": "Al-Kindi : Le génie musulman qui a inventé le décryptage",
+      "duration_sec": 2173.704,
+      "youtube_video_id": "7JAzgCT-xVY",
+      "youtube_url": "https://www.youtube.com/watch?v=7JAzgCT-xVY",
+      "youtube_publish_at": "2026-12-23T19:00:00+00:00",
+      "facebook_video_id": null,
+      "facebook_url": null,
+      "facebook_publish_at": null,
+      "status": "scheduled",
+      "created_at": "2026-12-23T06:44:53.159767+00:00"
+    },
+    {
+      "run_id": "20261223_043152_a8278d",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "deep_dive",
+      "title": "Al-Kindi und die Entschlüsselung des Unbekannten",
+      "duration_sec": 2268.528,
+      "youtube_video_id": "vVDDGhHjPCM",
+      "youtube_url": "https://www.youtube.com/watch?v=vVDDGhHjPCM",
+      "youtube_publish_at": "2026-12-23T18:30:00+00:00",
+      "facebook_video_id": null,
+      "facebook_url": null,
+      "facebook_publish_at": null,
+      "status": "scheduled",
+      "created_at": "2026-12-23T07:10:47.895111+00:00"
+    },
+    {
+      "run_id": "20261223_043152_a8278d",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "deep_dive",
+      "title": "Al-Kindi & the Birth of Cryptanalysis: How Muslim Scholars Cracked Secret Codes",
+      "duration_sec": 2196.72,
+      "youtube_video_id": "YToDncowjX0",
+      "youtube_url": "https://www.youtube.com/watch?v=YToDncowjX0",
+      "youtube_publish_at": "2026-12-24T00:30:00+00:00",
+      "facebook_video_id": null,
+      "facebook_url": null,
+      "facebook_publish_at": null,
+      "status": "scheduled",
+      "created_at": "2026-12-23T07:26:03.040949+00:00"
+    },
+    {
+      "run_id": "20261223_043152_a8278d",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "deep_dive",
+      "title": "암호 해독의 역사를 바꾼 이슬람 황금기의 천재 학자, 알 킨디",
+      "duration_sec": 2284.752,
+      "youtube_video_id": "1v6ktqBn_EQ",
+      "youtube_url": "https://www.youtube.com/watch?v=1v6ktqBn_EQ",
+      "youtube_publish_at": "2026-12-23T11:30:00+00:00",
+      "facebook_video_id": null,
+      "facebook_url": null,
+      "facebook_publish_at": null,
+      "status": "scheduled",
+      "created_at": "2026-12-23T07:48:40.646966+00:00"
     }
   ],
   "job_locks": {},
@@ -1243,6 +1352,22 @@
       "message": "Generated topic: Ibn Sina and the Canon of Medicine",
       "metadata": {},
       "created_at": "2026-12-23T01:32:00.025001+00:00"
+    },
+    {
+      "run_id": "20261223_043152_a8278d",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Kindi and the Birth of Cryptanalysis",
+      "metadata": {},
+      "created_at": "2026-12-23T04:35:17.392276+00:00"
+    },
+    {
+      "run_id": "20261223_043152_a8278d",
+      "level": "ERROR",
+      "module": "lang_ja",
+      "message": "Gemini JSON generation failed after 5 attempts: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+      "metadata": {},
+      "created_at": "2026-12-23T06:46:10.419813+00:00"
     }
   ],
   "first_commented_records": {
@@ -1487,6 +1612,60 @@
       "youtube_publish_at": "2026-12-23T06:30:00+00:00",
       "facebook_video_id": "1810555086904736",
       "facebook_publish_at": "2026-12-23T06:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "title": "Al-Kindi y el Nacimiento del Criptoanálisis",
+      "youtube_video_id": "trHWgtcLoBU",
+      "youtube_publish_at": "2026-12-24T01:00:00+00:00",
+      "facebook_video_id": "1426332499386905",
+      "facebook_publish_at": "2026-12-24T01:00:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "title": "Como Al-Kindi Inventou a Criptoanálise no Século IX",
+      "youtube_video_id": "QY_SKnvE7Ug",
+      "youtube_publish_at": "2026-12-23T22:30:00+00:00",
+      "facebook_video_id": "1788680768872800",
+      "facebook_publish_at": "2026-12-23T22:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "title": "Al-Kindi : Le génie musulman qui a inventé le décryptage",
+      "youtube_video_id": "7JAzgCT-xVY",
+      "youtube_publish_at": "2026-12-23T19:00:00+00:00",
+      "facebook_video_id": null,
+      "facebook_publish_at": null
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "title": "Al-Kindi und die Entschlüsselung des Unbekannten",
+      "youtube_video_id": "vVDDGhHjPCM",
+      "youtube_publish_at": "2026-12-23T18:30:00+00:00",
+      "facebook_video_id": null,
+      "facebook_publish_at": null
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "title": "Al-Kindi & the Birth of Cryptanalysis: How Muslim Scholars Cracked Secret Codes",
+      "youtube_video_id": "YToDncowjX0",
+      "youtube_publish_at": "2026-12-24T00:30:00+00:00",
+      "facebook_video_id": null,
+      "facebook_publish_at": null
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-kindi-cryptanalysis-ciphers",
+      "title": "암호 해독의 역사를 바꾼 이슬람 황금기의 천재 학자, 알 킨디",
+      "youtube_video_id": "1v6ktqBn_EQ",
+      "youtube_publish_at": "2026-12-23T11:30:00+00:00",
+      "facebook_video_id": null,
+      "facebook_publish_at": null
     }
   ]
 }
