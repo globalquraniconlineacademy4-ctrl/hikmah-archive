@@ -455,10 +455,14 @@ class Publisher:
         ordered_langs = [l for l in LANG_DISPLAY_ORDER if l in results] + [l for l in results if l not in LANG_DISPLAY_ORDER]
         for lang in ordered_langs:
             info = results[lang]
+            if info.get("fatal_error"):
+                lines.append(f"❌ {lang.upper()} — Failed: {html.escape(info['fatal_error'])}")
+                continue
+
             yt_url = info.get("youtube_url")
             fb_url = info.get("facebook_url")
-            yt_link = f'<a href="{html.escape(yt_url)}">YT</a>' if yt_url else "YT —"
-            fb_link = f'<a href="{html.escape(fb_url)}">FB</a>' if fb_url else "FB —"
+            yt_link = f'<a href="{html.escape(yt_url)}">YT</a>' if yt_url else ("YT ❌" if info.get("youtube_error") else "YT —")
+            fb_link = f'<a href="{html.escape(fb_url)}">FB</a>' if fb_url else ("FB ❌" if info.get("facebook_error") else "FB —")
 
             pub_utc: Optional[datetime] = info.get("publish_at")
             if pub_utc:
@@ -490,3 +494,19 @@ class Publisher:
                 print(f"[Telegram] Summary HTTP {r.status_code}: {r.text}")
         except Exception as exc:
             print(f"[Telegram] Summary send warning: {exc}")
+
+    def send_telegram_error(self, mode: str, error_msg: str) -> None:
+        if not self.tg_token or not self.tg_chat_id:
+            return
+        text = (
+            f"🚨 <b>{html.escape(BRAND_NAME)} — {html.escape(mode)} Run Failed</b>\n"
+            f"<code>{html.escape(error_msg[:500])}</code>"
+        )
+        try:
+            requests.post(
+                f"https://api.telegram.org/bot{self.tg_token}/sendMessage",
+                json={"chat_id": self.tg_chat_id, "text": text, "parse_mode": "HTML"},
+                timeout=15,
+            )
+        except Exception as exc:
+            print(f"[Telegram] Error alert warning: {exc}")

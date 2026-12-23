@@ -95,8 +95,8 @@ class VideoFactoryPipeline:
                 f"Short duration {voice_res['duration_sec']:.1f}s exceeds 80s limit for {lang_code}"
             )
 
-        yt_id, yt_url = None, None
-        fb_id, fb_url = None, None
+        yt_id, yt_url, yt_err = None, None, ""
+        fb_id, fb_url, fb_err = None, None, ""
 
         if target_platform in ("all", "youtube"):
             try:
@@ -112,7 +112,9 @@ class VideoFactoryPipeline:
                     hashtags=loc.get("hashtags"),
                 )
             except Exception as exc:
+                yt_err = str(exc)[:120]
                 print(f"[Pipeline:{lang_code}] YouTube publish error: {exc}")
+                self.db.log_activity(run_id, "ERROR", f"yt_{lang_code}", yt_err)
 
         if target_platform in ("all", "facebook"):
             try:
@@ -127,7 +129,9 @@ class VideoFactoryPipeline:
                     thumb_path=thumb_out,
                 )
             except Exception as exc:
+                fb_err = str(exc)[:120]
                 print(f"[Pipeline:{lang_code}] Facebook publish error: {exc}")
+                self.db.log_activity(run_id, "ERROR", f"fb_{lang_code}", fb_err)
 
         ch = get_channels("all")[lang_code]
         self.db.record_video(
@@ -179,8 +183,10 @@ class VideoFactoryPipeline:
             "publish_at": publish_at,
             "youtube_id": yt_id,
             "youtube_url": yt_url,
+            "youtube_error": yt_err,
             "facebook_id": fb_id,
             "facebook_url": fb_url,
+            "facebook_error": fb_err,
         }
 
     def run(
@@ -248,6 +254,10 @@ class VideoFactoryPipeline:
                     except Exception as exc:
                         print(f"[Pipeline:{lang}] Fatal language error: {exc}")
                         self.db.log_activity(run_id, "ERROR", f"lang_{lang}", str(exc))
+                        results[lang] = {
+                            "language_code": lang,
+                            "fatal_error": str(exc)[:120],
+                        }
 
             en_title = (results.get("en") or {}).get("title") or master["topic_title"]
             durations = [r["duration_sec"] for r in results.values() if r.get("duration_sec")]
@@ -261,6 +271,10 @@ class VideoFactoryPipeline:
                 master_title=en_title,
                 avg_duration_sec=avg_dur,
             )
+        except Exception as exc:
+            self.db.log_activity(run_id, "ERROR", "pipeline_fatal", str(exc))
+            self.publisher.send_telegram_error(mode, str(exc))
+            raise
         finally:
             shutil.rmtree(work_dir, ignore_errors=True)
             self.db.release_job_lock(lock_key, run_id)

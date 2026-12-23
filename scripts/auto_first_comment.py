@@ -88,7 +88,8 @@ def _generate_unique_comment(lang_code: str, title: str, topic_key: str, recent_
                 contents=prompt,
                 config=types.GenerateContentConfig(temperature=0.8),
             )
-            text = re.sub(r"\s+", " ", (resp.text or "")).strip().strip('"')
+            text = re.sub(r"https?://\S+", "", (resp.text or ""))
+            text = re.sub(r"\s+", " ", text).strip().strip('"')
             if text and text not in recent_list:
                 return text[:450]
         except Exception as exc:

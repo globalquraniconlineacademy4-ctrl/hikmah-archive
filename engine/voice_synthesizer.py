@@ -373,11 +373,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 e_t = _format_ass_time(min(st["end_sec"], st["start_sec"] + 3.2) * 1000.0)
                 events.append(f"Dialogue: 1,{s_t},{e_t},EraBadge,,0,0,0,,{{\\fad(180,220)}}{era}")
 
-        # 3. Karaoke Gold-Highlight Subtitles (never overflows MarginL/MarginR=80)
-        for i in range(0, len(words), words_per_cue):
-            group = words[i : i + words_per_cue]
-            if not group:
-                continue
+        # 3. Karaoke Gold-Highlight Subtitles (merge trailing 1-word orphan into previous cue)
+        cue_groups: List[List[Dict]] = [
+            words[i : i + words_per_cue] for i in range(0, len(words), words_per_cue) if words[i : i + words_per_cue]
+        ]
+        if len(cue_groups) >= 2 and len(cue_groups[-1]) == 1 and lang_code not in ("ja", "ko"):
+            cue_groups[-2].extend(cue_groups.pop())
+
+        for group in cue_groups:
             start_ms = group[0]["start_ms"]
             end_ms = max(group[-1]["end_ms"], start_ms + 250)
             start_str = _format_ass_time(start_ms)
