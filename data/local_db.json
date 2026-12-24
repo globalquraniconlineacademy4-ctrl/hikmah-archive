@@ -100,6 +100,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "medium",
       "created_at": "2026-12-24T04:33:43.161891+00:00"
+    },
+    {
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "topic_title": "Ulugh Beg and the Grand Observatory of Samarkand",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-24T20:32:04.551979+00:00"
     }
   ],
   "used_media_ids": [
@@ -1889,6 +1896,125 @@
       "facebook_publish_at": "2026-12-24T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-24T05:49:36.380529+00:00"
+    },
+    {
+      "run_id": "20261224_203159_b4ff0e",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Ulugh Beg: El Rey Astrónomo y el Gran Observatorio de Samarcanda",
+      "duration_sec": 58.056,
+      "youtube_video_id": "YXVf2sRz6SE",
+      "youtube_url": "https://www.youtube.com/shorts/YXVf2sRz6SE",
+      "youtube_publish_at": "2026-12-25T14:30:00+00:00",
+      "facebook_video_id": "2371437800272882",
+      "facebook_url": "https://www.facebook.com/reel/2371437800272882",
+      "facebook_publish_at": "2026-12-25T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T20:40:10.547514+00:00"
+    },
+    {
+      "run_id": "20261224_203159_b4ff0e",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Ulugh Beg: O Rei Astrônomo de Samarcanda e o Céu",
+      "duration_sec": 57.672,
+      "youtube_video_id": "OF8D_3b4D1Q",
+      "youtube_url": "https://www.youtube.com/shorts/OF8D_3b4D1Q",
+      "youtube_publish_at": "2026-12-25T11:30:00+00:00",
+      "facebook_video_id": "1187677073651161",
+      "facebook_url": "https://www.facebook.com/reel/1187677073651161",
+      "facebook_publish_at": "2026-12-25T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T20:40:49.035210+00:00"
+    },
+    {
+      "run_id": "20261224_203159_b4ff0e",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "How a Timurid Sultan Measured the Stars: The Legacy of Ulugh Beg",
+      "duration_sec": 55.728,
+      "youtube_video_id": "ozdeu-yMoKo",
+      "youtube_url": "https://www.youtube.com/shorts/ozdeu-yMoKo",
+      "youtube_publish_at": "2026-12-25T14:00:00+00:00",
+      "facebook_video_id": "2581344038942583",
+      "facebook_url": "https://www.facebook.com/reel/2581344038942583",
+      "facebook_publish_at": "2026-12-25T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T20:43:53.242315+00:00"
+    },
+    {
+      "run_id": "20261224_203159_b4ff0e",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Ulugh Beg : Le Sultan Astronome et le Grand Observatoire de Samarcande",
+      "duration_sec": 58.488,
+      "youtube_video_id": "NWZ8ULBYwKE",
+      "youtube_url": "https://www.youtube.com/shorts/NWZ8ULBYwKE",
+      "youtube_publish_at": "2026-12-25T08:30:00+00:00",
+      "facebook_video_id": "2201972863744968",
+      "facebook_url": "https://www.facebook.com/reel/2201972863744968",
+      "facebook_publish_at": "2026-12-25T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T20:48:16.658318+00:00"
+    },
+    {
+      "run_id": "20261224_203159_b4ff0e",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Ulugh Beg: Als ein Sultan die Sterne maß",
+      "duration_sec": 59.304,
+      "youtube_video_id": "axDfKA1BRmo",
+      "youtube_url": "https://www.youtube.com/shorts/axDfKA1BRmo",
+      "youtube_publish_at": "2026-12-25T08:00:00+00:00",
+      "facebook_video_id": "1641267997291380",
+      "facebook_url": "https://www.facebook.com/reel/1641267997291380",
+      "facebook_publish_at": "2026-12-25T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T20:50:50.748540+00:00"
+    },
+    {
+      "run_id": "20261224_203159_b4ff0e",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "サマルカンドの星空を刻んだ王：ウルグ・ベクと巨石天文台の奇跡",
+      "duration_sec": 78.12,
+      "youtube_video_id": "iiD0J8BWIHU",
+      "youtube_url": "https://www.youtube.com/shorts/iiD0J8BWIHU",
+      "youtube_publish_at": "2026-12-25T01:00:00+00:00",
+      "facebook_video_id": "1154104914286109",
+      "facebook_url": "https://www.facebook.com/reel/1154104914286109",
+      "facebook_publish_at": "2026-12-25T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T20:55:11.486338+00:00"
+    },
+    {
+      "run_id": "20261224_203159_b4ff0e",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "지배를 넘어 우주를 측정한 왕: 울루그 베그와 사마르칸트 천문대",
+      "duration_sec": 70.08,
+      "youtube_video_id": "TwFhD233hUM",
+      "youtube_url": "https://www.youtube.com/shorts/TwFhD233hUM",
+      "youtube_publish_at": "2026-12-25T01:30:00+00:00",
+      "facebook_video_id": "1612428820691196",
+      "facebook_url": "https://www.facebook.com/reel/1612428820691196",
+      "facebook_publish_at": "2026-12-25T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T20:56:10.510993+00:00"
     }
   ],
   "job_locks": {},
@@ -2124,6 +2250,14 @@
       "message": "Generated topic: Al-Khwarizmi: The Architect of Algebra and Algorithms",
       "metadata": {},
       "created_at": "2026-12-24T04:33:44.237887+00:00"
+    },
+    {
+      "run_id": "20261224_203159_b4ff0e",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Ulugh Beg and the Grand Observatory of Samarkand",
+      "metadata": {},
+      "created_at": "2026-12-24T20:32:05.250229+00:00"
     }
   ],
   "first_commented_records": {
@@ -2313,6 +2447,69 @@
       "youtube_publish_at": "2026-12-25T00:30:00+00:00",
       "facebook_video_id": "1197804002784864",
       "facebook_publish_at": "2026-12-25T00:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "title": "Ulugh Beg: El Rey Astrónomo y el Gran Observatorio de Samarcanda",
+      "youtube_video_id": "YXVf2sRz6SE",
+      "youtube_publish_at": "2026-12-25T14:30:00+00:00",
+      "facebook_video_id": "2371437800272882",
+      "facebook_publish_at": "2026-12-25T14:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "title": "Ulugh Beg: O Rei Astrônomo de Samarcanda e o Céu",
+      "youtube_video_id": "OF8D_3b4D1Q",
+      "youtube_publish_at": "2026-12-25T11:30:00+00:00",
+      "facebook_video_id": "1187677073651161",
+      "facebook_publish_at": "2026-12-25T11:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "title": "How a Timurid Sultan Measured the Stars: The Legacy of Ulugh Beg",
+      "youtube_video_id": "ozdeu-yMoKo",
+      "youtube_publish_at": "2026-12-25T14:00:00+00:00",
+      "facebook_video_id": "2581344038942583",
+      "facebook_publish_at": "2026-12-25T14:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "title": "Ulugh Beg : Le Sultan Astronome et le Grand Observatoire de Samarcande",
+      "youtube_video_id": "NWZ8ULBYwKE",
+      "youtube_publish_at": "2026-12-25T08:30:00+00:00",
+      "facebook_video_id": "2201972863744968",
+      "facebook_publish_at": "2026-12-25T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "title": "Ulugh Beg: Als ein Sultan die Sterne maß",
+      "youtube_video_id": "axDfKA1BRmo",
+      "youtube_publish_at": "2026-12-25T08:00:00+00:00",
+      "facebook_video_id": "1641267997291380",
+      "facebook_publish_at": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "title": "サマルカンドの星空を刻んだ王：ウルグ・ベクと巨石天文台の奇跡",
+      "youtube_video_id": "iiD0J8BWIHU",
+      "youtube_publish_at": "2026-12-25T01:00:00+00:00",
+      "facebook_video_id": "1154104914286109",
+      "facebook_publish_at": "2026-12-25T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "ulug-beg-samarkand-observatory",
+      "title": "지배를 넘어 우주를 측정한 왕: 울루그 베그와 사마르칸트 천문대",
+      "youtube_video_id": "TwFhD233hUM",
+      "youtube_publish_at": "2026-12-25T01:30:00+00:00",
+      "facebook_video_id": "1612428820691196",
+      "facebook_publish_at": "2026-12-25T01:30:00+00:00"
     }
   ]
 }
