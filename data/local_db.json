@@ -1641,7 +1641,9 @@
     "fb:1819929399240972": "2026-12-23T19:02:44.276172+00:00",
     "fb:1810555086904736": "2026-12-23T19:02:44.276172+00:00",
     "fb:1896105431813471": "2026-12-23T19:32:47.454809+00:00",
-    "fb:1788680768872800": "2026-12-23T23:02:44.043160+00:00"
+    "fb:1788680768872800": "2026-12-23T23:02:44.043160+00:00",
+    "fb:1426332499386905": "2026-12-24T01:02:46.725693+00:00",
+    "fb:1496304955913164": "2026-12-24T01:02:46.725693+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -1657,7 +1659,6 @@
       "Gente, é impressionante ver como Al-Kindi decifrou códigos secretos usando a frequência das letras lá no século IX, muito antes de qualquer computador existir. Você já parou para pensar em como seria tentar quebrar uma cifra complexa apenas no papel e na base da lógica? 🔍"
     ],
     "es": [
-      "¡Impresiona pensar que Al-Kashi logró calcular Pi con tanta precisión siglos antes de las computadoras! ¿Cuál crees que fue su mayor secreto para tanta paciencia con las matemáticas? 📐",
       "¡Impresiona pensar que Ibn Nafís descubrió la circulación pulmonar siglos antes de que se reconociera en Occidente, combinando su rigor médico con una profunda visión de la creación! ¿Qué otro avance de la medicina islámica clásica te gustaría que exploremos por aquí? 🫀",
       "¡Qué increíble pensar que Maryam diseñaba instrumentos tan precisos mirando el cielo hace más de mil años! ¿Cuál de todas las estrellas crees que era su favorita para calibrar el astrolabio? 🧭",
       "¡Qué locura pensar que Al-Biruni calculó el radio de la tierra casi exacto solo subiéndose a una montaña y usando trigonometría pura hace mil años! 🏔️ ¿Te imaginas qué hubiera logrado hacer con la tecnología que tenemos hoy en día?",
@@ -1666,7 +1667,8 @@
       "Es fascinante ver cómo Al-Biruni usó la trigonometría para medir la Tierra desde esa cima, demostrando que la ciencia y la observación de la creación van de la mano. ¿Se te ocurre algún otro paisaje o maravilla natural que te gustaría que analicemos desde esta perspectiva histórica? 🏔️",
       "Me fascina cómo Al-Biruni usó la trigonometría para medir la Tierra desde la cima de esa montaña, reflejando el ingenio que surge al contemplar la creación. ¿Te habías imaginado alguna vez que hace tantos siglos ya se podía calcular algo así con tanta precisión? ⛰️",
       "Ver a Al-Biruni calcular el radio de nuestro planeta usando solo trigonometría y la altura de una montaña nos recuerda la inmensidad del ingenio que Dios le otorgó al ser humano. ¿Cuál crees que ha sido el descubrimiento científico del mundo islámico que más ha cambiado nuestra forma de ver la vida hoy? 🌍",
-      "Es increíble pensar que un solo libro médico escrito por Ibn Sina haya dictado la salud en Europa durante más de medio milenio. ¿Te imaginabas que el padre de la medicina moderna había dejado un legado tan imponente en Occidente? 📚"
+      "Es increíble pensar que un solo libro médico escrito por Ibn Sina haya dictado la salud en Europa durante más de medio milenio. ¿Te imaginabas que el padre de la medicina moderna había dejado un legado tan imponente en Occidente? 📚",
+      "Me vuela la cabeza pensar que Al-Kindi logró descifrar mensajes secretos usando solo la frecuencia de las letras hace más de mil años, mucho antes de que existieran las computadoras. ¿Alguna vez te has puesto a descifrar algún código o mensaje oculto por pura diversión? 🧩"
     ],
     "en": [
       "It’s wild realizing Ibn al-Nafis figured out how blood circulates through the lungs all the way back in the 13th century, long before modern labs existed. What historical discovery still blows your mind the most? 🫀",
@@ -1705,7 +1707,6 @@
       "Es ist schon Wahnsinn, dass Ibn Sinas medizinisches Standardwerk in Europa jahrhundertelang als das absolute Fundament galt. Wusstet ihr, dass viele seiner Ansätze zur Quarantäne und klinischen Erprobung im Grunde schon den Weg für die moderne Medizin geebnet haben? 🩺"
     ],
     "ja": [
-      "何百年も前にまとめられた『医学典範』の中に、心と身体のつながりを大切にする東洋の深いまなざしを感じて胸が熱くなりました。皆さんは、日々の健康を守るために先人から受け継がれた知恵で、何か大切にしているものはありますか？🌿",
       "何百年も前にイブン・シーナが心身のバランスまで見据えて医療を体系化していたなんて、当時の知性の深さに圧倒されますよね。皆さんは、現代の忙しい毎日の中で、心と体の健やかさを保つために大切にしている習慣は何かありますか？🌿",
       "何百年も前に『医学典範』の中で心と体の結びつきを説いていたイブン・シーナの慧眼には、本当に驚かされますよね。皆さんは、日々の暮らしの中で心身のバランスを整えるために、何か意識している習慣はありますか？🌿",
       "「西洋医学の礎となった東洋の巨匠：イブン・シーナと『医学典範』」について、以前からご存知でしたか？一番印象に残ったポイントをぜひ教えてください！",
@@ -1714,7 +1715,8 @@
       "中世の東洋で生まれた知恵が、巡り巡って西洋医学の土台になったなんて、歴史のロマンを感じますよね。皆さんは、昔から受け継がれてきた知恵や習慣で、今でも大切にしているものはありますか？📜",
       "中世の東洋から生まれた『医学典範』が、いかにして西洋の医療の礎となったのかを知ると、先人たちの知性の深さに驚かされますよね。皆さんは、日々の健康を守るために昔から大切にされている習慣などはありますか？✨",
       "中世の東洋で編まれた『医学典範』が西洋医学の土台になったという歴史には、先人たちの豊かな探究心が感じられて本当に興味深いですよね。皆さんは、現代まで受け継がれている昔からの知恵や健康法で、普段から意識して取り入れているものは何かありますか？🌿",
-      "中世の東洋で生まれた『医学典範』が、いこうにして西洋医学全体の礎となったのかを知ると、知識を求める先人たちの真摯な姿勢に胸を打たれますね。皆さんは、日々の生活の中で大切にしている健康の知恵や習慣は何かありますか？🌿"
+      "中世の東洋で生まれた『医学典範』が、いこうにして西洋医学全体の礎となったのかを知ると、知識を求める先人たちの真摯な姿勢に胸を打たれますね。皆さんは、日々の生活の中で大切にしている健康の知恵や習慣は何かありますか？🌿",
+      "ローマとイスラムの文化がひとつの橋で美しく調和している姿を見ていると、時を超えた建築のロマンを感じずにはいられませんよね。皆さんは、旅先で異なる歴史や文化が融合した風景に出会ったとき、特にどんなところに惹かれますか？🏛️"
     ],
     "ko": [
       "중세 유럽의 의대생들이 이븐 시나의 의학서로 공부했다는 걸 처음 알았을 때 저도 정말 신기했는데요, 여러분은 요즘 어떤 분야의 오래된 지혜에서 깊은 영감을 받고 계신가요? 📜",
@@ -1730,15 +1732,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-kindi-cryptanalysis-ciphers",
-      "title": "Al-Kindi y el Nacimiento del Criptoanálisis",
-      "youtube_video_id": "trHWgtcLoBU",
-      "youtube_publish_at": "2026-12-24T01:00:00+00:00",
-      "facebook_video_id": "1426332499386905",
-      "facebook_publish_at": "2026-12-24T01:00:00+00:00"
-    },
     {
       "language_code": "pt",
       "topic_key": "the-bridge-of-cordoba",
@@ -1783,15 +1776,6 @@
       "youtube_publish_at": "2026-12-24T08:00:00+00:00",
       "facebook_video_id": "1160846133533322",
       "facebook_publish_at": "2026-12-24T08:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "the-bridge-of-cordoba",
-      "title": "歴史を繋ぐ石橋：コルドバに眠るローマとイスラムの融合",
-      "youtube_video_id": "SpB5f4HMzwA",
-      "youtube_publish_at": "2026-12-24T01:00:00+00:00",
-      "facebook_video_id": "1496304955913164",
-      "facebook_publish_at": "2026-12-24T01:00:00+00:00"
     },
     {
       "language_code": "ko",
