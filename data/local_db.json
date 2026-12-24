@@ -2200,11 +2200,13 @@
     "fb:1154136860819775": "2026-12-24T09:02:50.232475+00:00",
     "fb:1160846133533322": "2026-12-24T09:02:50.232475+00:00",
     "fb:1185470550643050": "2026-12-24T09:02:50.232475+00:00",
-    "fb:1491040366533336": "2026-12-24T09:02:50.232475+00:00"
+    "fb:1491040366533336": "2026-12-24T09:02:50.232475+00:00",
+    "fb:1188085333735770": "2026-12-24T11:32:48.874086+00:00",
+    "fb:1193489909811539": "2026-12-24T11:32:48.874086+00:00",
+    "fb:1532203809104424": "2026-12-24T11:32:48.874086+00:00"
   },
   "recent_first_comments": {
     "pt": [
-      "Gente, é incrível pensar que Al-Biruni calculou o raio da Terra lá no século XI usando apenas a trigonometria e a vista lá do alto de um pico, muito antes de qualquer tecnologia moderna. Qual será que foi a sensação dele ao terminar os cálculos e perceber que a matemática tinha desvendado a grandiosidade da criação de Allah daquele jeito? 🏔️",
       "É incrível ver como Al-Biruni uniu sua fé e genialidade científica para calcular o raio da Terra com tanta precisão, usando apenas a geometria e a grandeza da criação de Allah ao seu redor. Qual será que foi a sensação dele ao terminar os cálculos lá no topo daquela montanha? 🏔️",
       "É impressionante como Al-Biruni conseguiu decifrar a geometria do nosso planeta usando só a altura de um pico e a própria natureza ao seu redor, por puro amor ao conhecimento. Qual será que foi a reação dele ao descer daquela montanha sabendo que havia alcançado uma precisão tão espantosa para a época? 🏔️",
       "Subir uma montanha só para calcular o raio da Terra mostra como a ciência islâmica sempre viu o estudo do universo como um reflexo da sabedoria do Criador. Você teria coragem de encarar essa escalada histórica para testar os cálculos lá no topo? 🏔️",
@@ -2213,7 +2215,8 @@
       "Gente, é impressionante ver como as bases que Ibn Sina reuniu no Cânone da Medicina continuaram moldando os hospitais e os tratamentos do mundo inteiro por tantas gerações. Já imaginaram como seria estudar medicina hoje se ele não tivesse tido essa dedicação extraordinária lá atrás? 🩺",
       "Fascinante demais pensar que Al-Biruni calculou o raio da Terra usando só trigonometria e a vista lá do alto de um pico, né? Você teria coragem de subir uma montanha hoje só para testar essa matemática toda? 🏔️",
       "Gente, é incrível ver como o Cânone de Ibn Sina uniu a medicina grega, persa e islâmica em bases que moldaram os hospitais do mundo inteiro por gerações. Já imaginaram o trabalho colossal que foi organizar todo esse saber médico séculos atrás? 🩺",
-      "Gente, é impressionante ver como Al-Kindi decifrou códigos secretos usando a frequência das letras lá no século IX, muito antes de qualquer computador existir. Você já parou para pensar em como seria tentar quebrar uma cifra complexa apenas no papel e na base da lógica? 🔍"
+      "Gente, é impressionante ver como Al-Kindi decifrou códigos secretos usando a frequência das letras lá no século IX, muito antes de qualquer computador existir. Você já parou para pensar em como seria tentar quebrar uma cifra complexa apenas no papel e na base da lógica? 🔍",
+      "É impressionante ver como os engenheiros islâmicos pegaram a velha estrutura romana da ponte de Córdoba e a transformaram naquela obra-prima de arcos e simetria que dura até hoje. Você já conhecia a história por trás dessa transformação arquitetônica lá na Andaluzia? 🌉"
     ],
     "es": [
       "¡Impresiona pensar que Ibn Nafís descubrió la circulación pulmonar siglos antes de que se reconociera en Occidente, combinando su rigor médico con una profunda visión de la creación! ¿Qué otro avance de la medicina islámica clásica te gustaría que exploremos por aquí? 🫀",
@@ -2264,7 +2267,6 @@
       "Es ist schon faszinierend, wie diese Brücke in Córdoba jahrhundertelang antike römische Ingenieurskunst mit islamischer Baukunst verbunden und so viele Generationen getragen hat. Hättet ihr gedacht, dass dieses historische Bauwerk auch heute noch den Weg für uns so greifbar macht? 🌉"
     ],
     "ja": [
-      "「西洋医学の礎となった東洋の巨匠：イブン・シーナと『医学典範』」について、以前からご存知でしたか？一番印象に残ったポイントをぜひ教えてください！",
       "西洋医学の土台を築いたのが中世の東洋の医者だったなんて、本当に知的好くをくすぐられますよね。皆さんは、今回の動画の中で一番意外だったり興味深いと感じたエピソードは何でしたか？📖",
       "中世に東洋から西洋医学の基礎を形作ったイブン・シーナの探究心には、本当に頭が下がる思いがしますよね。皆さんは歴史上の人物や学者の中で、時代を超えて現代まで影響を与え続けていると感じる方は誰か思い浮かびますか？",
       "中世の東洋で生まれた知恵が、巡り巡って西洋医学の土台になったなんて、歴史のロマンを感じますよね。皆さんは、昔から受け継がれてきた知恵や習慣で、今でも大切にしているものはありますか？📜",
@@ -2273,10 +2275,10 @@
       "中世の東洋で生まれた『医学典範』が、いこうにして西洋医学全体の礎となったのかを知ると、知識を求める先人たちの真摯な姿勢に胸を打たれますね。皆さんは、日々の生活の中で大切にしている健康の知恵や習慣は何かありますか？🌿",
       "ローマとイスラムの文化がひとつの橋で美しく調和している姿を見ていると、時を超えた建築のロマンを感じずにはいられませんよね。皆さんは、旅先で異なる歴史や文化が融合した風景に出会ったとき、特にどんなところに惹かれますか？🏛️",
       "デカルトより何百年も前に、イブン・サハルがすでに光の屈折の法則を見抜いていたなんて、数学と自然のロマンを感じますよね。皆さんは、教科書で習った歴史の「定説」が覆るような瞬間に出会ったとき、どんなふうに感じますか？✨",
-      "私たちが普段何気なく使っている「アルゴリズム」という言葉の語源が、こんな昔の偉大な学者にあったなんて面白いですよね。皆さんは、日常の中で「これって誰が最初に考えたんだろう？」とふと気になった言葉や仕組みはありますか？📐"
+      "私たちが普段何気なく使っている「アルゴリズム」という言葉の語源が、こんな昔の偉大な学者にあったなんて面白いですよね。皆さんは、日常の中で「これって誰が最初に考えたんだろう？」とふと気になった言葉や仕組みはありますか？📐",
+      "私たちが何気なく使っている「アルゴリズム」という言葉の由来が、千年以上前の偉大な数学者にあるなんてロマンを感じますよね。皆さんは、日常の中で使っている言葉のルーツに驚いた経験はありますか？📐"
     ],
     "ko": [
-      "\"유럽 의대를 700년 동안 지배했던 동양의 위대한 의학서\" 이야기 중 가장 놀라웠던 부분은 무엇인가요? 여러분의 생각이 궁금합니다.",
       "솔직히 \"유럽 의대를 700년 동안 지배했던 동양의 위대한 의학서\"를 보면 역사가 새롭게 보이네요. 오늘 가장 크게 와닿은 점은 무엇인가요?",
       "이븐 시나의 의학서가 그 오랜 세월 동안 유럽 전역의 교과서였다는 사실이 참 놀랍지 않나요? 오늘 영상에서 가장 흥미로웠던 대목은 무엇이었는지 나누어주세요. 📚",
       "\"유럽 의대를 700년 동안 지배했던 동양의 위대한 의학서\"에 대해 원래 알고 계셨나요, 아니면 새롭게 알게 되셨나요? 댓글로 의견 남겨주세요!",
@@ -2285,19 +2287,11 @@
       "중세 유럽의 의학을 이끌었던 이븐 시나의 지혜를 파헤쳐보면서, 진정한 지식은 국경과 시대를 초월한다는 걸 다시 한번 느꼈습니다. 여러분은 오늘 영상에서 가장 흥미로웠던 대목이 무엇이었나요? 🌿",
       "중세 유럽인들이 동양의 의학서로 사람을 치료했다는 게 새삼 시대를 초월한 지식의 힘을 느끼게 하네요. 여러분은 오늘 영상 속 이야기 중 어떤 부분이 가장 기억에 남으시나요? 🩺",
       "로마의 튼튼한 토대 위에 이슬람의 섬세한 아치가 더해져 수백 년을 버텨왔다는 게 새삼 참 경이롭더라고요. 여러분은 여행 중 우연히 마주친 서로 다른 문화의 조화가 가장 인상 깊었던 적이 있으신가요? 🌉",
-      "유럽보다 훨씬 앞서 빛의 굴절 법칙을 찾아냈다는 사실이 새삼 참 신기하고 대단하게 느껴지더라고요. 여러분은 오늘 영상에서 이슬람 과학자들의 숨겨진 발견 중 어떤 부분이 가장 놀라우셨나요? 💡"
+      "유럽보다 훨씬 앞서 빛의 굴절 법칙을 찾아냈다는 사실이 새삼 참 신기하고 대단하게 느껴지더라고요. 여러분은 오늘 영상에서 이슬람 과학자들의 숨겨진 발견 중 어떤 부분이 가장 놀라우셨나요? 💡",
+      "알고리즘이라는 단어의 유래가 이슬람 수학자 이름에서 시작됐다는 게 새삼 정말 흥미롭더라고요. 여러분은 평소에 우리가 매일 쓰는 기술 속에 숨겨진 뜻밖의 역사적 배경을 마주하면 어떤 기분이 드시나요? 📐"
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "pt",
-      "topic_key": "the-bridge-of-cordoba",
-      "title": "A Ponte Romana que o Islão Transformou em Obra-Prima",
-      "youtube_video_id": "7ZTC2Z_5JP0",
-      "youtube_publish_at": "2026-12-24T11:30:00+00:00",
-      "facebook_video_id": "1188085333735770",
-      "facebook_publish_at": "2026-12-24T11:30:00+00:00"
-    },
     {
       "language_code": "en",
       "topic_key": "the-bridge-of-cordoba",
@@ -2405,24 +2399,6 @@
       "youtube_publish_at": "2026-12-24T18:30:00+00:00",
       "facebook_video_id": "29833666866265736",
       "facebook_publish_at": "2026-12-24T18:30:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "al-khwarizmi-and-algebra",
-      "title": "アル＝フワーリズミ：代数学とアルゴリズムを築いた天才学者",
-      "youtube_video_id": "zTXC5vEXUP8",
-      "youtube_publish_at": "2026-12-24T11:00:00+00:00",
-      "facebook_video_id": "1193489909811539",
-      "facebook_publish_at": "2026-12-24T11:00:00+00:00"
-    },
-    {
-      "language_code": "ko",
-      "topic_key": "al-khwarizmi-and-algebra",
-      "title": "우리가 쓰는 알고리즘의 원조: 이슬람 황금기를 이끈 수학의 아버지 알콰리즈미",
-      "youtube_video_id": "pD2aln1OqYI",
-      "youtube_publish_at": "2026-12-24T11:30:00+00:00",
-      "facebook_video_id": "1532203809104424",
-      "facebook_publish_at": "2026-12-24T11:30:00+00:00"
     }
   ]
 }
