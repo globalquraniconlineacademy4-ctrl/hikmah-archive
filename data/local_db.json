@@ -2127,8 +2127,6 @@
     }
   ],
   "first_commented_records": {
-    "yt:QZGXO0K8JyQ": "2026-12-21T19:02:46.280959+00:00",
-    "fb:2455460308526321": "2026-12-21T19:02:46.280959+00:00",
     "yt:k99HGyJsLwQ": "2026-12-21T20:32:48.268647+00:00",
     "fb:1047698491002873": "2026-12-21T20:32:48.268647+00:00",
     "yt:1vctcU6MOug": "2026-12-21T21:02:47.976961+00:00",
@@ -2199,7 +2197,8 @@
     "fb:1474848584808177": "2026-12-24T16:32:44.995552+00:00",
     "fb:1043308494831052": "2026-12-24T19:02:39.288428+00:00",
     "fb:1454634894407295": "2026-12-24T19:02:39.288428+00:00",
-    "fb:29833666866265736": "2026-12-24T19:02:39.288428+00:00"
+    "fb:29833666866265736": "2026-12-24T19:02:39.288428+00:00",
+    "fb:3591875024306231": "2026-12-24T19:32:43.148966+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -2215,7 +2214,6 @@
       "É impressionante ver como Ibn Sahl desenhou aquelas fórmulas sobre a refração da luz séculos antes de Snell e Descartes sequer imaginarem. Já parou para pensar em como os estudos dele sobre os raios de luz acabaram iluminando a base das lentes e da ótica que a gente usa hoje em dia? 🔍"
     ],
     "es": [
-      "¡Qué increíble pensar que Maryam diseñaba instrumentos tan precisos mirando el cielo hace más de mil años! ¿Cuál de todas las estrellas crees que era su favorita para calibrar el astrolabio? 🧭",
       "¡Qué locura pensar que Al-Biruni calculó el radio de la tierra casi exacto solo subiéndose a una montaña y usando trigonometría pura hace mil años! 🏔️ ¿Te imaginas qué hubiera logrado hacer con la tecnología que tenemos hoy en día?",
       "¡Qué genial fue ver a Al-Biruni calcular el tamaño de nuestro planeta con tanta precisión usando solo trigonometría y una simple montaña! ¿Alguna vez te habías puesto a pensar en la genialidad que hay detrás de medir la Tierra sin salir a recorrerla entera? 🏔️",
       "Me vuela la cabeza pensar que Al-Biruni calculó la circunferencia de la Tierra casi perfecto desde la cima de una sola montaña, solo usando trigonometría e ingenio puro hace mil años. ¿Te imaginas qué tipo de cálculos harías tú si te tocara medir el horizonte desde ahí arriba? 🏔️",
@@ -2224,7 +2222,8 @@
       "Ver a Al-Biruni calcular el radio de nuestro planeta usando solo trigonometría y la altura de una montaña nos recuerda la inmensidad del ingenio que Dios le otorgó al ser humano. ¿Cuál crees que ha sido el descubrimiento científico del mundo islámico que más ha cambiado nuestra forma de ver la vida hoy? 🌍",
       "Es increíble pensar que un solo libro médico escrito por Ibn Sina haya dictado la salud en Europa durante más de medio milenio. ¿Te imaginabas que el padre de la medicina moderna había dejado un legado tan imponente en Occidente? 📚",
       "Me vuela la cabeza pensar que Al-Kindi logró descifrar mensajes secretos usando solo la frecuencia de las letras hace más de mil años, mucho antes de que existieran las computadoras. ¿Alguna vez te has puesto a descifrar algún código o mensaje oculto por pura diversión? 🧩",
-      "¿Habías escuchado antes sobre \"El Puente Romano-Islámico de Córdoba: La Joya Arquitectónica\"? ¡Te leemos abajo!"
+      "¿Habías escuchado antes sobre \"El Puente Romano-Islámico de Córdoba: La Joya Arquitectónica\"? ¡Te leemos abajo!",
+      "Me vuela la cabeza pensar que Ibn Sahl ya estaba calculando las leyes de la luz y la refracción siglos antes de que se inventaran los telescopios modernos. ¿Sabías que su trabajo sentó las bases para la óptica tal como la conocemos hoy? 💡"
     ],
     "en": [
       "It’s crazy to think al-Biruni pulled off that kind of trigonometric genius standing on a random mountain peak with just an astrolabe and sheer grit. Would you ever brave a hike like that just to test a math theory, or are you staying safely at sea level? 🏔️",
@@ -2288,15 +2287,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "ibn-sahl-law-of-refraction",
-      "title": "Ibn Sahl y el secreto milenario de la refracción de la luz",
-      "youtube_video_id": "ccZqNvemcyA",
-      "youtube_publish_at": "2026-12-24T19:30:00+00:00",
-      "facebook_video_id": "3591875024306231",
-      "facebook_publish_at": "2026-12-24T19:30:00+00:00"
-    },
     {
       "language_code": "pt",
       "topic_key": "al-khwarizmi-and-algebra",
