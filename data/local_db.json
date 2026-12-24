@@ -2127,10 +2127,6 @@
     }
   ],
   "first_commented_records": {
-    "yt:FgXMCQ87VRw": "2026-12-21T12:33:05.287835+00:00",
-    "fb:1692291809003219": "2026-12-21T12:33:05.287835+00:00",
-    "yt:IFSXT_5BZJE": "2026-12-21T12:33:05.287835+00:00",
-    "fb:1495631545861427": "2026-12-21T12:33:05.287835+00:00",
     "yt:O3Sler68T8k": "2026-12-21T13:02:47.544685+00:00",
     "fb:1078216961970735": "2026-12-21T13:02:47.544685+00:00",
     "yt:4LhPmJHO7bA": "2026-12-21T16:02:42.118818+00:00",
@@ -2201,7 +2197,8 @@
     "fb:1491040366533336": "2026-12-24T09:02:50.232475+00:00",
     "fb:1188085333735770": "2026-12-24T11:32:48.874086+00:00",
     "fb:1193489909811539": "2026-12-24T11:32:48.874086+00:00",
-    "fb:1532203809104424": "2026-12-24T11:32:48.874086+00:00"
+    "fb:1532203809104424": "2026-12-24T11:32:48.874086+00:00",
+    "fb:30966764926256861": "2026-12-24T13:02:46.337873+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -2253,7 +2250,6 @@
       "Franchement, traverser ce pont de Cordoue, c'est un peu marcher sur les traces d'un génie architectural qui liait l'utile au beau avec une maîtrise incroyable. Est-ce qu'il y a un détail dans cette fusion entre héritage romain et islamique qui vous a le plus marqué dans la vidéo ? 🌉"
     ],
     "de": [
-      "Schon krass, wie Ibn Sinas medizinischer Kanon damals Europa und die islamische Welt gleichermaßen revolutioniert hat. Welches Detail aus seinem Werk hat euch beim Schauen am meisten überrascht? 🩺",
       "Schon faszinierend, wie Al-Biruni vor über 1000 Jahren nur mit Trigonometrie und einem weiten Blick von diesem Berggipfel den Erdradius fast exakt bestimmen konnte. Hättet ihr gedacht, dass man damals ohne moderne Technik auf so eine genaue Zahl kommt? ⛰️",
       "Hattest du vorher schon von \"Ibn Sina und der Kanon der Medizin: Wie ein Gelehrter die He\" gehört? Lass uns unten diskutieren!",
       "Al-Birunis Methode, sich einfach auf diesen Berg zu stellen und die Erdkrümmung mathematisch zu greifen, zeigt echt, wie weit die islamische Wissenschaft damals schon war. Habt ihr beim Schauen gedacht, dass man allein mit Trigonometrie auf so ein krasses Ergebnis kommt? ⛰️",
@@ -2262,7 +2258,8 @@
       "Echt beeindruckend, wie Ibn Sina mit seinem Werk über Jahrhunderte hinweg das Fundament für die moderne Medizin gelegt hat. Habt ihr beim Schauen gewusst, dass der Kanon sogar an europäischen Universitäten so lange die wichtigste Grundlage war? 🌿",
       "Ehrlich gesagt lässt einen \"Al-Biruni: Wie er die Erde von einem Berg aus vermass\" ganz neu über Geschichte nachdenken – was meinst du?",
       "Es ist schon Wahnsinn, dass Ibn Sinas medizinisches Standardwerk in Europa jahrhundertelang als das absolute Fundament galt. Wusstet ihr, dass viele seiner Ansätze zur Quarantäne und klinischen Erprobung im Grunde schon den Weg für die moderne Medizin geebnet haben? 🩺",
-      "Es ist schon faszinierend, wie diese Brücke in Córdoba jahrhundertelang antike römische Ingenieurskunst mit islamischer Baukunst verbunden und so viele Generationen getragen hat. Hättet ihr gedacht, dass dieses historische Bauwerk auch heute noch den Weg für uns so greifbar macht? 🌉"
+      "Es ist schon faszinierend, wie diese Brücke in Córdoba jahrhundertelang antike römische Ingenieurskunst mit islamischer Baukunst verbunden und so viele Generationen getragen hat. Hättet ihr gedacht, dass dieses historische Bauwerk auch heute noch den Weg für uns so greifbar macht? 🌉",
+      "Man vergisst oft, dass Ibn Sahl die Mathematik schon so lange vor Snellius genutzt hat, um zu zeigen, wie Lichtstrahlen im Winkel abknicken. Hättet ihr gedacht, dass die Physik des Brechungsgesetzes so tief in der islamischen Gelehrsamkeit verwurzelt ist? 📐"
     ],
     "ja": [
       "西洋医学の土台を築いたのが中世の東洋の医者だったなんて、本当に知的好くをくすぐられますよね。皆さんは、今回の動画の中で一番意外だったり興味深いと感じたエピソードは何でしたか？📖",
@@ -2343,15 +2340,6 @@
       "youtube_publish_at": "2026-12-24T13:30:00+00:00",
       "facebook_video_id": "2059577684739002",
       "facebook_publish_at": "2026-12-24T13:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "ibn-sahl-law-of-refraction",
-      "title": "Wie ein islamischer Gelehrter das Licht bricht",
-      "youtube_video_id": "tRr4BQtTQ10",
-      "youtube_publish_at": "2026-12-24T13:00:00+00:00",
-      "facebook_video_id": "30966764926256861",
-      "facebook_publish_at": "2026-12-24T13:00:00+00:00"
     },
     {
       "language_code": "pt",
