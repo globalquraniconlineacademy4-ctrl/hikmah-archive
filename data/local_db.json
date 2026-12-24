@@ -93,6 +93,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-24T01:32:01.368851+00:00"
+    },
+    {
+      "topic_key": "al-khwarizmi-and-algebra",
+      "topic_title": "Al-Khwarizmi: The Architect of Algebra and Algorithms",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "medium",
+      "created_at": "2026-12-24T04:33:43.161891+00:00"
     }
   ],
   "used_media_ids": [
@@ -395,6 +402,216 @@
       "media_id": "866692",
       "query": "islamic architecture dome architecture",
       "used_at": "2026-12-24T01:32:13.250962+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7431063",
+      "query": "ancient manuscript parchment quill architecture",
+      "used_at": "2026-12-24T04:33:45.570497+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5238913",
+      "query": "historic islamic archway architecture architecture",
+      "used_at": "2026-12-24T04:33:46.334609+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "9274758",
+      "query": "islamic geometric tiles pattern architecture",
+      "used_at": "2026-12-24T04:33:47.571450+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1659717",
+      "query": "ancient leather book dark architecture",
+      "used_at": "2026-12-24T04:33:48.824616+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5167943",
+      "query": "vintage math compass blueprint architecture",
+      "used_at": "2026-12-24T04:33:50.053832+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4519435",
+      "query": "night starry sky ancient architecture architecture",
+      "used_at": "2026-12-24T04:33:51.458524+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "388989",
+      "query": "brass astrolabe ancient instrument architecture",
+      "used_at": "2026-12-24T04:33:52.702369+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "182842",
+      "query": "wooden lattice arabesque pattern architecture",
+      "used_at": "2026-12-24T04:33:55.027668+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4233412",
+      "query": "minaret twilight sky architecture architecture",
+      "used_at": "2026-12-24T04:33:56.220947+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "484481",
+      "query": "reflection pool islamic architecture architecture",
+      "used_at": "2026-12-24T04:33:57.725546+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "869061",
+      "query": "islamic library architecture architecture",
+      "used_at": "2026-12-24T04:33:58.535053+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6769577",
+      "query": "arabic calligraphy manuscript architecture",
+      "used_at": "2026-12-24T04:33:59.804995+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2528477",
+      "query": "ancient geometry map architecture",
+      "used_at": "2026-12-24T04:34:00.546583+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2355458",
+      "query": "brass astrolabe astronomy architecture",
+      "used_at": "2026-12-24T04:34:01.836513+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2946959",
+      "query": "antique map calligraphy architecture",
+      "used_at": "2026-12-24T04:34:03.079504+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "200888",
+      "query": "abstract gold geometric architecture",
+      "used_at": "2026-12-24T04:34:04.146402+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5118010",
+      "query": "astrolabe manuscript brass architecture",
+      "used_at": "2026-12-24T04:34:04.996256+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1680993",
+      "query": "islamic geometry architecture architecture",
+      "used_at": "2026-12-24T04:34:06.290235+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6970895",
+      "query": "antique map parchment architecture",
+      "used_at": "2026-12-24T04:34:07.529846+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1091638",
+      "query": "ocean waves night architecture",
+      "used_at": "2026-12-24T04:34:08.325827+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4984484",
+      "query": "arabic calligraphy gold architecture",
+      "used_at": "2026-12-24T04:34:09.052993+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7670868",
+      "query": "mosque dome twilight architecture",
+      "used_at": "2026-12-24T04:34:09.808745+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "10460078",
+      "query": "ancient mathematics parchment architecture",
+      "used_at": "2026-12-24T04:34:11.111505+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1281581",
+      "query": "arabic library manuscript architecture",
+      "used_at": "2026-12-24T04:34:12.421814+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "220128",
+      "query": "astrolabe medieval science architecture",
+      "used_at": "2026-12-24T04:34:13.830550+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4984529",
+      "query": "islamic geometric art architecture",
+      "used_at": "2026-12-24T04:34:15.058462+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "3441673",
+      "query": "medieval quill parchment architecture",
+      "used_at": "2026-12-24T04:34:15.877896+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6750555",
+      "query": "cosmos golden light architecture",
+      "used_at": "2026-12-24T04:34:17.145645+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "9298784",
+      "query": "geometry manuscript gold architecture",
+      "used_at": "2026-12-24T04:34:18.487665+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "953904",
+      "query": "brass astrolabe stars architecture",
+      "used_at": "2026-12-24T04:34:19.234402+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6880626",
+      "query": "arabic numerals gold architecture",
+      "used_at": "2026-12-24T04:34:20.755382+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "11595",
+      "query": "ancient world map architecture",
+      "used_at": "2026-12-24T04:34:22.160113+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8594725",
+      "query": "old leather books architecture",
+      "used_at": "2026-12-24T04:34:22.864659+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5841992",
+      "query": "digital abstract gold architecture",
+      "used_at": "2026-12-24T04:34:23.860082+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "10078698",
+      "query": "islamic architecture dome architecture",
+      "used_at": "2026-12-24T04:34:25.332870+00:00"
     }
   ],
   "videos": [
@@ -1553,6 +1770,125 @@
       "facebook_publish_at": "2026-12-24T06:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-24T01:58:13.004511+00:00"
+    },
+    {
+      "run_id": "20261224_043232_ab71b2",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Khwarizmi: O Gênio Islâmico que Criou a Álgebra",
+      "duration_sec": 661.392,
+      "youtube_video_id": "18eae2RoFkg",
+      "youtube_url": "https://www.youtube.com/watch?v=18eae2RoFkg",
+      "youtube_publish_at": "2026-12-24T22:30:00+00:00",
+      "facebook_video_id": "1140907305436522",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/1140907305436522",
+      "facebook_publish_at": "2026-12-24T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T04:59:38.387894+00:00"
+    },
+    {
+      "run_id": "20261224_043232_ab71b2",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Juarismi: El Arquitecto del Álgebra y los Algoritmos",
+      "duration_sec": 646.392,
+      "youtube_video_id": "lq9c_rdOaGE",
+      "youtube_url": "https://www.youtube.com/watch?v=lq9c_rdOaGE",
+      "youtube_publish_at": "2026-12-25T01:00:00+00:00",
+      "facebook_video_id": "2255861608660049",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/2255861608660049",
+      "facebook_publish_at": "2026-12-25T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T05:00:27.887038+00:00"
+    },
+    {
+      "run_id": "20261224_043232_ab71b2",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Khwarizmi: The Architect of Algebra and Algorithms",
+      "duration_sec": 671.616,
+      "youtube_video_id": "PuBHPOYjxSo",
+      "youtube_url": "https://www.youtube.com/watch?v=PuBHPOYjxSo",
+      "youtube_publish_at": "2026-12-25T00:30:00+00:00",
+      "facebook_video_id": "1197804002784864",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/1197804002784864",
+      "facebook_publish_at": "2026-12-25T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T05:16:57.323552+00:00"
+    },
+    {
+      "run_id": "20261224_043232_ab71b2",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Khwarizmi : L'Architecte de l'Algèbre et des Algorithmes",
+      "duration_sec": 601.896,
+      "youtube_video_id": "AXnB9Rll3eY",
+      "youtube_url": "https://www.youtube.com/watch?v=AXnB9Rll3eY",
+      "youtube_publish_at": "2026-12-24T19:00:00+00:00",
+      "facebook_video_id": "1454634894407295",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/1454634894407295",
+      "facebook_publish_at": "2026-12-24T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T05:28:27.555512+00:00"
+    },
+    {
+      "run_id": "20261224_043232_ab71b2",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Chwarizmi: Der Architekt der Algebra und Algorithmen",
+      "duration_sec": 664.56,
+      "youtube_video_id": "t61NzVkgJ_s",
+      "youtube_url": "https://www.youtube.com/watch?v=t61NzVkgJ_s",
+      "youtube_publish_at": "2026-12-24T18:30:00+00:00",
+      "facebook_video_id": "29833666866265736",
+      "facebook_url": "https://www.facebook.com/1430916140114831/videos/29833666866265736",
+      "facebook_publish_at": "2026-12-24T18:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T05:30:54.051394+00:00"
+    },
+    {
+      "run_id": "20261224_043232_ab71b2",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "アル＝フワーリズミ：代数学とアルゴリズムを築いた天才学者",
+      "duration_sec": 675.984,
+      "youtube_video_id": "zTXC5vEXUP8",
+      "youtube_url": "https://www.youtube.com/watch?v=zTXC5vEXUP8",
+      "youtube_publish_at": "2026-12-24T11:00:00+00:00",
+      "facebook_video_id": "1193489909811539",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/1193489909811539",
+      "facebook_publish_at": "2026-12-24T11:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T05:45:31.622498+00:00"
+    },
+    {
+      "run_id": "20261224_043232_ab71b2",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "우리가 쓰는 알고리즘의 원조: 이슬람 황금기를 이끈 수학의 아버지 알콰리즈미",
+      "duration_sec": 685.824,
+      "youtube_video_id": "pD2aln1OqYI",
+      "youtube_url": "https://www.youtube.com/watch?v=pD2aln1OqYI",
+      "youtube_publish_at": "2026-12-24T11:30:00+00:00",
+      "facebook_video_id": "1532203809104424",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1532203809104424",
+      "facebook_publish_at": "2026-12-24T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-24T05:49:36.380529+00:00"
     }
   ],
   "job_locks": {},
@@ -1780,6 +2116,14 @@
       "message": "Generated topic: Ibn Sahl and the Discovery of Light Refraction",
       "metadata": {},
       "created_at": "2026-12-24T01:32:01.521627+00:00"
+    },
+    {
+      "run_id": "20261224_043232_ab71b2",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Khwarizmi: The Architect of Algebra and Algorithms",
+      "metadata": {},
+      "created_at": "2026-12-24T04:33:44.237887+00:00"
     }
   ],
   "first_commented_records": {
@@ -2048,6 +2392,69 @@
       "youtube_publish_at": "2026-12-24T06:30:00+00:00",
       "facebook_video_id": "1491040366533336",
       "facebook_publish_at": "2026-12-24T06:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "title": "Al-Khwarizmi: O Gênio Islâmico que Criou a Álgebra",
+      "youtube_video_id": "18eae2RoFkg",
+      "youtube_publish_at": "2026-12-24T22:30:00+00:00",
+      "facebook_video_id": "1140907305436522",
+      "facebook_publish_at": "2026-12-24T22:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "title": "Al-Juarismi: El Arquitecto del Álgebra y los Algoritmos",
+      "youtube_video_id": "lq9c_rdOaGE",
+      "youtube_publish_at": "2026-12-25T01:00:00+00:00",
+      "facebook_video_id": "2255861608660049",
+      "facebook_publish_at": "2026-12-25T01:00:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "title": "Al-Khwarizmi: The Architect of Algebra and Algorithms",
+      "youtube_video_id": "PuBHPOYjxSo",
+      "youtube_publish_at": "2026-12-25T00:30:00+00:00",
+      "facebook_video_id": "1197804002784864",
+      "facebook_publish_at": "2026-12-25T00:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "title": "Al-Khwarizmi : L'Architecte de l'Algèbre et des Algorithmes",
+      "youtube_video_id": "AXnB9Rll3eY",
+      "youtube_publish_at": "2026-12-24T19:00:00+00:00",
+      "facebook_video_id": "1454634894407295",
+      "facebook_publish_at": "2026-12-24T19:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "title": "Al-Chwarizmi: Der Architekt der Algebra und Algorithmen",
+      "youtube_video_id": "t61NzVkgJ_s",
+      "youtube_publish_at": "2026-12-24T18:30:00+00:00",
+      "facebook_video_id": "29833666866265736",
+      "facebook_publish_at": "2026-12-24T18:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "title": "アル＝フワーリズミ：代数学とアルゴリズムを築いた天才学者",
+      "youtube_video_id": "zTXC5vEXUP8",
+      "youtube_publish_at": "2026-12-24T11:00:00+00:00",
+      "facebook_video_id": "1193489909811539",
+      "facebook_publish_at": "2026-12-24T11:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-khwarizmi-and-algebra",
+      "title": "우리가 쓰는 알고리즘의 원조: 이슬람 황금기를 이끈 수학의 아버지 알콰리즈미",
+      "youtube_video_id": "pD2aln1OqYI",
+      "youtube_publish_at": "2026-12-24T11:30:00+00:00",
+      "facebook_video_id": "1532203809104424",
+      "facebook_publish_at": "2026-12-24T11:30:00+00:00"
     }
   ]
 }
