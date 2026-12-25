@@ -121,6 +121,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "medium",
       "created_at": "2026-12-25T04:33:48.035484+00:00"
+    },
+    {
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "topic_title": "The Historic Evolution of the Prophet's Mosque",
+      "category": "Historic Architecture",
+      "video_mode": "short",
+      "created_at": "2026-12-25T20:32:07.471287+00:00"
     }
   ],
   "used_media_ids": [
@@ -633,6 +640,72 @@
       "media_id": "10078698",
       "query": "islamic architecture dome architecture",
       "used_at": "2026-12-24T04:34:25.332870+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5747420",
+      "query": "ancient mud brick wall architecture architecture",
+      "used_at": "2026-12-25T20:32:08.577286+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4716573",
+      "query": "islamic geometric mosaic architecture",
+      "used_at": "2026-12-25T20:32:09.581370+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4800099",
+      "query": "historic dome architecture architecture",
+      "used_at": "2026-12-25T20:32:10.367623+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4687909",
+      "query": "ancient stone pillars architecture",
+      "used_at": "2026-12-25T20:32:11.302306+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6668445",
+      "query": "ancient brick archway architecture",
+      "used_at": "2026-12-25T20:32:12.480202+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "3782640",
+      "query": "green dome mosque architecture architecture",
+      "used_at": "2026-12-25T20:32:13.234678+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1233827",
+      "query": "empty mosque courtyard night architecture",
+      "used_at": "2026-12-25T20:32:14.120181+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2435391",
+      "query": "islamic arches corridor architecture",
+      "used_at": "2026-12-25T20:32:14.849823+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7622608",
+      "query": "ancient arabic manuscript calligraphy architecture",
+      "used_at": "2026-12-25T20:32:15.606179+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "166738",
+      "query": "desert palm tree silhouette architecture",
+      "used_at": "2026-12-25T20:32:16.486624+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "9274767",
+      "query": "islamic architecture dome architecture",
+      "used_at": "2026-12-25T20:32:17.267615+00:00"
     }
   ],
   "videos": [
@@ -2267,6 +2340,125 @@
       "facebook_publish_at": "2026-12-25T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-25T06:39:02.734322+00:00"
+    },
+    {
+      "run_id": "20261225_203202_7e6f1f",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "La Evolución Histórica de la Mezquita del Profeta",
+      "duration_sec": 60.936,
+      "youtube_video_id": "DDHIKmaqqho",
+      "youtube_url": "https://www.youtube.com/shorts/DDHIKmaqqho",
+      "youtube_publish_at": "2026-12-26T14:30:00+00:00",
+      "facebook_video_id": "2250800312531705",
+      "facebook_url": "https://www.facebook.com/reel/2250800312531705",
+      "facebook_publish_at": "2026-12-26T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T20:41:17.795347+00:00"
+    },
+    {
+      "run_id": "20261225_203202_7e6f1f",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "A Incrível Evolução da Mesquita do Profeta ao Longo dos Séculos",
+      "duration_sec": 67.728,
+      "youtube_video_id": "v1j4eYR4ky4",
+      "youtube_url": "https://www.youtube.com/shorts/v1j4eYR4ky4",
+      "youtube_publish_at": "2026-12-26T11:30:00+00:00",
+      "facebook_video_id": "2397020394387949",
+      "facebook_url": "https://www.facebook.com/reel/2397020394387949",
+      "facebook_publish_at": "2026-12-26T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T20:41:36.563994+00:00"
+    },
+    {
+      "run_id": "20261225_203202_7e6f1f",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "How the Prophet's Mosque Evolved Through History",
+      "duration_sec": 63.024,
+      "youtube_video_id": "2P_TLd_tZuA",
+      "youtube_url": "https://www.youtube.com/shorts/2P_TLd_tZuA",
+      "youtube_publish_at": "2026-12-26T14:00:00+00:00",
+      "facebook_video_id": "1852605052527029",
+      "facebook_url": "https://www.facebook.com/reel/1852605052527029",
+      "facebook_publish_at": "2026-12-26T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T20:44:57.205208+00:00"
+    },
+    {
+      "run_id": "20261225_203202_7e6f1f",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "L'Évolution Historique de la Mosquée du Prophète",
+      "duration_sec": 61.056,
+      "youtube_video_id": "uqA1VtBidpc",
+      "youtube_url": "https://www.youtube.com/shorts/uqA1VtBidpc",
+      "youtube_publish_at": "2026-12-26T08:30:00+00:00",
+      "facebook_video_id": "1472136251345023",
+      "facebook_url": "https://www.facebook.com/reel/1472136251345023",
+      "facebook_publish_at": "2026-12-26T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T20:51:31.915969+00:00"
+    },
+    {
+      "run_id": "20261225_203202_7e6f1f",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Die historische Evolution der Prophetendschee: Vom Palmdach zum Meisterwerk",
+      "duration_sec": 62.952,
+      "youtube_video_id": "-pI7-8NrYV0",
+      "youtube_url": "https://www.youtube.com/shorts/-pI7-8NrYV0",
+      "youtube_publish_at": "2026-12-26T08:00:00+00:00",
+      "facebook_video_id": "1190953693867538",
+      "facebook_url": "https://www.facebook.com/reel/1190953693867538",
+      "facebook_publish_at": "2026-12-26T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T20:52:20.926569+00:00"
+    },
+    {
+      "run_id": "20261225_203202_7e6f1f",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "預言者のモスクの歴史的変遷：謙虚な泥壁から世界的な聖域へ",
+      "duration_sec": 68.52,
+      "youtube_video_id": "UxM4wJDmBC4",
+      "youtube_url": "https://www.youtube.com/shorts/UxM4wJDmBC4",
+      "youtube_publish_at": "2026-12-26T01:00:00+00:00",
+      "facebook_video_id": "29561221956867181",
+      "facebook_url": "https://www.facebook.com/reel/29561221956867181",
+      "facebook_publish_at": "2026-12-26T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T20:54:19.744651+00:00"
+    },
+    {
+      "run_id": "20261225_203202_7e6f1f",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "황량한 대지 위 세워진 소박한 움막에서 전 세계의 안식처가 되기까지, 예언자의 모스크는 어떻게 진화했을까요?",
+      "duration_sec": 77.616,
+      "youtube_video_id": "0bMTYAXIXh8",
+      "youtube_url": "https://www.youtube.com/shorts/0bMTYAXIXh8",
+      "youtube_publish_at": "2026-12-26T01:30:00+00:00",
+      "facebook_video_id": "3911186865687973",
+      "facebook_url": "https://www.facebook.com/reel/3911186865687973",
+      "facebook_publish_at": "2026-12-26T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T20:57:38.454785+00:00"
     }
   ],
   "job_locks": {},
@@ -2526,6 +2718,14 @@
       "message": "Generated topic: Ibn al-Haytham and the Foundations of Modern Optics",
       "metadata": {},
       "created_at": "2026-12-25T04:33:49.189289+00:00"
+    },
+    {
+      "run_id": "20261225_203202_7e6f1f",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: The Historic Evolution of the Prophet's Mosque",
+      "metadata": {},
+      "created_at": "2026-12-25T20:32:07.665195+00:00"
     }
   ],
   "first_commented_records": {
@@ -2706,6 +2906,69 @@
       "youtube_publish_at": "2026-12-26T00:30:00+00:00",
       "facebook_video_id": "1974064113564519",
       "facebook_publish_at": "2026-12-26T00:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "title": "La Evolución Histórica de la Mezquita del Profeta",
+      "youtube_video_id": "DDHIKmaqqho",
+      "youtube_publish_at": "2026-12-26T14:30:00+00:00",
+      "facebook_video_id": "2250800312531705",
+      "facebook_publish_at": "2026-12-26T14:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "title": "A Incrível Evolução da Mesquita do Profeta ao Longo dos Séculos",
+      "youtube_video_id": "v1j4eYR4ky4",
+      "youtube_publish_at": "2026-12-26T11:30:00+00:00",
+      "facebook_video_id": "2397020394387949",
+      "facebook_publish_at": "2026-12-26T11:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "title": "How the Prophet's Mosque Evolved Through History",
+      "youtube_video_id": "2P_TLd_tZuA",
+      "youtube_publish_at": "2026-12-26T14:00:00+00:00",
+      "facebook_video_id": "1852605052527029",
+      "facebook_publish_at": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "title": "L'Évolution Historique de la Mosquée du Prophète",
+      "youtube_video_id": "uqA1VtBidpc",
+      "youtube_publish_at": "2026-12-26T08:30:00+00:00",
+      "facebook_video_id": "1472136251345023",
+      "facebook_publish_at": "2026-12-26T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "title": "Die historische Evolution der Prophetendschee: Vom Palmdach zum Meisterwerk",
+      "youtube_video_id": "-pI7-8NrYV0",
+      "youtube_publish_at": "2026-12-26T08:00:00+00:00",
+      "facebook_video_id": "1190953693867538",
+      "facebook_publish_at": "2026-12-26T08:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "title": "預言者のモスクの歴史的変遷：謙虚な泥壁から世界的な聖域へ",
+      "youtube_video_id": "UxM4wJDmBC4",
+      "youtube_publish_at": "2026-12-26T01:00:00+00:00",
+      "facebook_video_id": "29561221956867181",
+      "facebook_publish_at": "2026-12-26T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "the-green-dome-and-prophetic-sanctuary",
+      "title": "황량한 대지 위 세워진 소박한 움막에서 전 세계의 안식처가 되기까지, 예언자의 모스크는 어떻게 진화했을까요?",
+      "youtube_video_id": "0bMTYAXIXh8",
+      "youtube_publish_at": "2026-12-26T01:30:00+00:00",
+      "facebook_video_id": "3911186865687973",
+      "facebook_publish_at": "2026-12-26T01:30:00+00:00"
     }
   ]
 }
