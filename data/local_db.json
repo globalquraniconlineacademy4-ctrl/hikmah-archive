@@ -2529,8 +2529,6 @@
     }
   ],
   "first_commented_records": {
-    "yt:LnMcAl3zu9c": "2026-12-22T13:02:38.574094+00:00",
-    "fb:2445395726224745": "2026-12-22T13:02:38.574094+00:00",
     "yt:J2-WDLOuh2c": "2026-12-22T16:32:45.917575+00:00",
     "fb:1102877726139000": "2026-12-22T16:32:45.917575+00:00",
     "yt:H6m5Sh04fpA": "2026-12-22T19:02:46.225574+00:00",
@@ -2594,7 +2592,8 @@
     "fb:1167721769375433": "2026-12-25T09:03:04.780460+00:00",
     "fb:2110415343011255": "2026-12-25T11:02:43.412803+00:00",
     "fb:1187677073651161": "2026-12-25T11:32:41.185015+00:00",
-    "fb:1146728524860971": "2026-12-25T11:32:41.185015+00:00"
+    "fb:1146728524860971": "2026-12-25T11:32:41.185015+00:00",
+    "fb:1164542663002521": "2026-12-25T13:02:41.302947+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -2646,7 +2645,6 @@
       "Franchement, mesurer le mouvement des étoiles avec autant de précision depuis Samarcande au XVe siècle, ça donne le vertige. Est-ce que vous imaginiez qu'un souverain ait pu bâtir un observatoire d'une telle envergure au milieu de ses responsabilités politiques ? 🌌"
     ],
     "de": [
-      "Al-Birunis Methode, sich einfach auf diesen Berg zu stellen und die Erdkrümmung mathematisch zu greifen, zeigt echt, wie weit die islamische Wissenschaft damals schon war. Habt ihr beim Schauen gedacht, dass man allein mit Trigonometrie auf so ein krasses Ergebnis kommt? ⛰️",
       "Es ist faszinierend zu sehen, wie Ibn Sina schon damals ganzheitlich dachte und Körper sowie Geist als Einheit betrachtete. Welche seiner Erkenntnisse aus dem Kanon hat euch am meisten zum Nachdenken angeregt? 🩺",
       "Dass Al-Biruni da oben auf dem Gipfel stand und allein mit Geometrie die Erdkugel vermessen hat, zeigt echt, wie krass die islamische Wissenschaft damals war. Habt ihr euch beim Schauen auch gefragt, wie er wohl auf diese genaue Idee mit dem Horizont kam? 🏔️",
       "Echt beeindruckend, wie Ibn Sina mit seinem Werk über Jahrhunderte hinweg das Fundament für die moderne Medizin gelegt hat. Habt ihr beim Schauen gewusst, dass der Kanon sogar an europäischen Universitäten so lange die wichtigste Grundlage war? 🌿",
@@ -2655,7 +2653,8 @@
       "Es ist schon faszinierend, wie diese Brücke in Córdoba jahrhundertelang antike römische Ingenieurskunst mit islamischer Baukunst verbunden und so viele Generationen getragen hat. Hättet ihr gedacht, dass dieses historische Bauwerk auch heute noch den Weg für uns so greifbar macht? 🌉",
       "Man vergisst oft, dass Ibn Sahl die Mathematik schon so lange vor Snellius genutzt hat, um zu zeigen, wie Lichtstrahlen im Winkel abknicken. Hättet ihr gedacht, dass die Physik des Brechungsgesetzes so tief in der islamischen Gelehrsamkeit verwurzelt ist? 📐",
       "Es ist faszinierend zu sehen, wie Al-Chwarizmi mit seinen Rechenmethoden im Haus der Weisheit den Grundstein für unsere heutigen Computer-Algorithmen gelegt hat. Habt ihr euch beim Schauen auch vorgestellt, wie er damals wohl auf die Idee kam, alltägliche Probleme in feste mathematische Schritte zu zerlegen? 📐",
-      "Es ist schon faszinierend, wie Ulugh Beg damals in Samarkand mit bloßem Auge und riesigen Instrumenten den Kosmos vermessen hat, lange bevor es moderne Teleskope gab. Hättet ihr gedacht, dass seine Sternkataloge damals so präzise waren? 🌌"
+      "Es ist schon faszinierend, wie Ulugh Beg damals in Samarkand mit bloßem Auge und riesigen Instrumenten den Kosmos vermessen hat, lange bevor es moderne Teleskope gab. Hättet ihr gedacht, dass seine Sternkataloge damals so präzise waren? 🌌",
+      "Es ist kaum zu glauben, dass diese automatischen Musikinstrumente und genialen Maschinen der Banu Musa Brüder im 9. Jahrhundert schon so ausgeklügelt waren – welche Erfindung aus dem Video hat euch am meisten überrascht? ⚙️"
     ],
     "ja": [
       "中世の東洋から生まれた『医学典範』が、いかにして西洋の医療の礎となったのかを知ると、先人たちの知性の深さに驚かされますよね。皆さんは、日々の健康を守るために昔から大切にされている習慣などはありますか？✨",
@@ -2736,15 +2735,6 @@
       "youtube_publish_at": "2026-12-25T13:30:00+00:00",
       "facebook_video_id": "30259068097051661",
       "facebook_publish_at": "2026-12-25T13:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "banu-musa-mechanical-marvels",
-      "title": "Die Banu Musa Brüder: Das vergessene Buch der genialen Maschinen",
-      "youtube_video_id": "Rs2R9pLvDNI",
-      "youtube_publish_at": "2026-12-25T13:00:00+00:00",
-      "facebook_video_id": "1164542663002521",
-      "facebook_publish_at": "2026-12-25T13:00:00+00:00"
     },
     {
       "language_code": "es",
