@@ -2529,14 +2529,6 @@
     }
   ],
   "first_commented_records": {
-    "yt:H6m5Sh04fpA": "2026-12-22T19:02:46.225574+00:00",
-    "fb:29861551886838844": "2026-12-22T19:02:46.225574+00:00",
-    "yt:joiSDzeJ_K0": "2026-12-22T19:02:46.225574+00:00",
-    "fb:1492671148916829": "2026-12-22T19:02:46.225574+00:00",
-    "yt:66_z2OdyHmg": "2026-12-22T19:02:46.225574+00:00",
-    "fb:1540422417965929": "2026-12-22T19:02:46.225574+00:00",
-    "yt:cYTjuel0eW4": "2026-12-22T19:30:40.806575+00:00",
-    "fb:1472240348392296": "2026-12-22T19:30:40.806575+00:00",
     "yt:NtLcv_Ls8KQ": "2026-12-22T23:02:41.488529+00:00",
     "fb:1229931762690300": "2026-12-22T23:02:41.488529+00:00",
     "yt:p3mWM2j-9as": "2026-12-23T00:32:49.362727+00:00",
@@ -2598,7 +2590,8 @@
     "fb:2440728402998065": "2026-12-25T16:32:50.629608+00:00",
     "fb:1799608874459261": "2026-12-25T19:02:45.610353+00:00",
     "fb:1191933293345858": "2026-12-25T19:02:45.610353+00:00",
-    "fb:1920076732482694": "2026-12-25T19:02:45.610353+00:00"
+    "fb:1920076732482694": "2026-12-25T19:02:45.610353+00:00",
+    "fb:1714866616973254": "2026-12-25T19:32:38.243404+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -2614,7 +2607,6 @@
       "Gente, é fascinante ver como os irmãos Banu Musa criaram aquelas engindades hidráulicas e autômatos complexos lá no século IX combinando pura genialidade mecânica com arte. Já imaginou a paciência que eles tinham para montar engrenagens tão perfeitas sem nenhuma tecnologia moderna? ⚙️"
     ],
     "es": [
-      "Me vuela la cabeza pensar que Al-Biruni calculó la circunferencia de la Tierra casi perfecto desde la cima de una sola montaña, solo usando trigonometría e ingenio puro hace mil años. ¿Te imaginas qué tipo de cálculos harías tú si te tocara medir el horizonte desde ahí arriba? 🏔️",
       "Es fascinante ver cómo Al-Biruni usó la trigonometría para medir la Tierra desde esa cima, demostrando que la ciencia y la observación de la creación van de la mano. ¿Se te ocurre algún otro paisaje o maravilla natural que te gustaría que analicemos desde esta perspectiva histórica? 🏔️",
       "Me fascina cómo Al-Biruni usó la trigonometría para medir la Tierra desde la cima de esa montaña, reflejando el ingenio que surge al contemplar la creación. ¿Te habías imaginado alguna vez que hace tantos siglos ya se podía calcular algo así con tanta precisión? ⛰️",
       "Ver a Al-Biruni calcular el radio de nuestro planeta usando solo trigonometría y la altura de una montaña nos recuerda la inmensidad del ingenio que Dios le otorgó al ser humano. ¿Cuál crees que ha sido el descubrimiento científico del mundo islámico que más ha cambiado nuestra forma de ver la vida hoy? 🌍",
@@ -2623,7 +2615,8 @@
       "¿Habías escuchado antes sobre \"El Puente Romano-Islámico de Córdoba: La Joya Arquitectónica\"? ¡Te leemos abajo!",
       "Me vuela la cabeza pensar que Ibn Sahl ya estaba calculando las leyes de la luz y la refracción siglos antes de que se inventaran los telescopios modernos. ¿Sabías que su trabajo sentó las bases para la óptica tal como la conocemos hoy? 💡",
       "Me vuela la cabeza pensar que la palabra \"álgebra\" y hasta la misma palabra \"algoritmo\" nacieron del genio de Al-Juarismi hace más de mil años en la Casa de la Sabiduría. ¿Te imaginabas que usamos su nombre y sus métodos matemáticos todos los días sin darnos cuenta? 📐",
-      "Me vuela la cabeza imaginar a Ulugh Beg midiendo el cielo de Samarcanda con instrumentos gigantescos y precisión matemática hace siglos. ¿Te imaginabas que un gobernante pudiera llegar a ser un astrónomo de ese nivel? 🔭"
+      "Me vuela la cabeza imaginar a Ulugh Beg midiendo el cielo de Samarcanda con instrumentos gigantescos y precisión matemática hace siglos. ¿Te imaginabas que un gobernante pudiera llegar a ser un astrónomo de ese nivel? 🔭",
+      "Me parece fascinante cómo estos hermanos diseñaban autómatas y fuentes mágicas hace más de mil años usando solo pura ingeniería mecánica e ingenio. ¿Cuál de sus inventos curiosos te hubiera gustado ver funcionando en persona? ⚙️"
     ],
     "en": [
       "It’s amazing how Al-Biruni figured out the size of our world using just trigonometry from a single high peak. Have you ever looked out from a high view and tried to imagine the vastness of the creation beneath you? 🌍",
@@ -2687,15 +2680,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "banu-musa-mechanical-marvels",
-      "title": "Los Hermanos Banu Musa y el Libro de los Dispositivos Ingeniosos",
-      "youtube_video_id": "mA9eebGyMdw",
-      "youtube_publish_at": "2026-12-25T19:30:00+00:00",
-      "facebook_video_id": "1714866616973254",
-      "facebook_publish_at": "2026-12-25T19:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "ibn-haytham-optics-cairo",
