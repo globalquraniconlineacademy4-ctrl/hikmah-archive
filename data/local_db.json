@@ -2729,8 +2729,6 @@
     }
   ],
   "first_commented_records": {
-    "yt:NtLcv_Ls8KQ": "2026-12-22T23:02:41.488529+00:00",
-    "fb:1229931762690300": "2026-12-22T23:02:41.488529+00:00",
     "yt:p3mWM2j-9as": "2026-12-23T00:32:49.362727+00:00",
     "fb:1637971137616185": "2026-12-23T00:32:49.362727+00:00",
     "yt:Gkt7quilAA4": "2026-12-23T01:02:58.427570+00:00",
@@ -2791,11 +2789,11 @@
     "fb:1799608874459261": "2026-12-25T19:02:45.610353+00:00",
     "fb:1191933293345858": "2026-12-25T19:02:45.610353+00:00",
     "fb:1920076732482694": "2026-12-25T19:02:45.610353+00:00",
-    "fb:1714866616973254": "2026-12-25T19:32:38.243404+00:00"
+    "fb:1714866616973254": "2026-12-25T19:32:38.243404+00:00",
+    "fb:1974661633904388": "2026-12-25T23:02:58.815474+00:00"
   },
   "recent_first_comments": {
     "pt": [
-      "É fascinante como Al-Biruni usou apenas trigonometria e um horizonte lá do alto para desvendar as medidas do nosso planeta séculos atrás. Você teria paciência para fazer todo esse cálculo de cabeça no topo de uma montanha? 🏔️",
       "Gente, é impressionante ver como as bases que Ibn Sina reuniu no Cânone da Medicina continuaram moldando os hospitais e os tratamentos do mundo inteiro por tantas gerações. Já imaginaram como seria estudar medicina hoje se ele não tivesse tido essa dedicação extraordinária lá atrás? 🩺",
       "Fascinante demais pensar que Al-Biruni calculou o raio da Terra usando só trigonometria e a vista lá do alto de um pico, né? Você teria coragem de subir uma montanha hoje só para testar essa matemática toda? 🏔️",
       "Gente, é incrível ver como o Cânone de Ibn Sina uniu a medicina grega, persa e islâmica em bases que moldaram os hospitais do mundo inteiro por gerações. Já imaginaram o trabalho colossal que foi organizar todo esse saber médico séculos atrás? 🩺",
@@ -2804,7 +2802,8 @@
       "É impressionante ver como Ibn Sahl desenhou aquelas fórmulas sobre a refração da luz séculos antes de Snell e Descartes sequer imaginarem. Já parou para pensar em como os estudos dele sobre os raios de luz acabaram iluminando a base das lentes e da ótica que a gente usa hoje em dia? 🔍",
       "Gente, é fascinante pensar que a palavra \"álgebra\" vem direto do termo *al-jabr* que Al-Khwarizmi usou para equilibrar equações lá no século IX. Já parou para imaginar como seria resolver problemas matemáticos hoje sem usar letras e equações? 📐",
       "Gente, é fascinante ver como Ulugh Beg transformou Samarcanda no centro mundial da astronomia no século XV, construindo um observatório gigante com um sextante colossal só para mapear o céu com tanta precisão. Você já imaginou como ele conseguia calcular a órbita dos planetas e a duração exata do ano com instrumentos analíticos daquela época? 🔭",
-      "Gente, é fascinante ver como os irmãos Banu Musa criaram aquelas engindades hidráulicas e autômatos complexos lá no século IX combinando pura genialidade mecânica com arte. Já imaginou a paciência que eles tinham para montar engrenagens tão perfeitas sem nenhuma tecnologia moderna? ⚙️"
+      "Gente, é fascinante ver como os irmãos Banu Musa criaram aquelas engindades hidráulicas e autômatos complexos lá no século IX combinando pura genialidade mecânica com arte. Já imaginou a paciência que eles tinham para montar engrenagens tão perfeitas sem nenhuma tecnologia moderna? ⚙️",
+      "Gente, é impressionante ver como Ibn al-Haytham arriscou a própria sanidade no Cairo para provar como a luz realmente viaja e revolucionar a ciência da visão. Já parou para pensar em como os experimentos dele mudaram para sempre a forma como entendemos o mundo ao nosso redor? 💡"
     ],
     "es": [
       "Es fascinante ver cómo Al-Biruni usó la trigonometría para medir la Tierra desde esa cima, demostrando que la ciencia y la observación de la creación van de la mano. ¿Se te ocurre algún otro paisaje o maravilla natural que te gustaría que analicemos desde esta perspectiva histórica? 🏔️",
@@ -2888,15 +2887,6 @@
       "youtube_publish_at": "2026-12-26T01:00:00+00:00",
       "facebook_video_id": "1170730659216615",
       "facebook_publish_at": "2026-12-26T01:00:00+00:00"
-    },
-    {
-      "language_code": "pt",
-      "topic_key": "ibn-haytham-optics-cairo",
-      "title": "Ibn al-Haytham e a Invenção da Óptica Moderna",
-      "youtube_video_id": "-ibf9WWmVi4",
-      "youtube_publish_at": "2026-12-25T22:30:00+00:00",
-      "facebook_video_id": "1974661633904388",
-      "facebook_publish_at": "2026-12-25T22:30:00+00:00"
     },
     {
       "language_code": "en",
