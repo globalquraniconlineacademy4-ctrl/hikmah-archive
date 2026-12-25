@@ -2593,7 +2593,9 @@
     "fb:2110415343011255": "2026-12-25T11:02:43.412803+00:00",
     "fb:1187677073651161": "2026-12-25T11:32:41.185015+00:00",
     "fb:1146728524860971": "2026-12-25T11:32:41.185015+00:00",
-    "fb:1164542663002521": "2026-12-25T13:02:41.302947+00:00"
+    "fb:1164542663002521": "2026-12-25T13:02:41.302947+00:00",
+    "fb:2581344038942583": "2026-12-25T14:16:06.948197+00:00",
+    "fb:30259068097051661": "2026-12-25T14:16:06.948197+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -2621,7 +2623,6 @@
       "Me vuela la cabeza pensar que la palabra \"álgebra\" y hasta la misma palabra \"algoritmo\" nacieron del genio de Al-Juarismi hace más de mil años en la Casa de la Sabiduría. ¿Te imaginabas que usamos su nombre y sus métodos matemáticos todos los días sin darnos cuenta? 📐"
     ],
     "en": [
-      "It’s wild to think al-Biruni figured out the Earth's radius using just trigonometry and a view from a single mountain peak. Would you have the patience to climb up there and crunch those numbers by hand, or would you take one look at the height and turn right back around? ⛰️",
       "It’s incredible how al-Biruni used a simple mountain horizon and pure geometry to calculate the Earth's radius over a thousand years ago. Have you ever looked out from a high peak and wondered just how vast the world really is? 🌄",
       "It’s amazing how Al-Biruni figured out the size of our world using just trigonometry from a single high peak. Have you ever looked out from a high view and tried to imagine the vastness of the creation beneath you? 🌍",
       "It blows my mind how Al-Biruni calculated the radius of the entire Earth using just a mountain view and some clever geometry. Have you ever looked out from a high peak and tried to picture the sheer scale of the world beneath you? 🌄",
@@ -2630,10 +2631,10 @@
       "It’s crazy that doctors in Europe were still teaching from Ibn Sina’s *Canon* centuries after he wrote it. Have you ever come across an old book or recipe that somehow still beats out everything modern technology has to offer today? 📚",
       "Walking across that Roman foundation and seeing the Islamic arches up close really makes you appreciate how they blended ancient grit with such brilliant engineering. Have you ever visited a historic landmark that completely blew your mind with how well it still stands today? 🌉",
       "It's wild to think Ibn Sahl mapped out the exact math for bending light centuries before anyone else, yet we still grew up learning it as Snell's Law. Did any of your high school physics teachers ever mention the actual origins of these formulas, or was it a surprise to you too? 📐",
-      "It's wild to think that the word \"algorithm\" we use every day is actually a latinized version of Al-Khwarizmi's name. Did you ever connect the dots on where that word came from while slogging through algebra homework? 📐"
+      "It's wild to think that the word \"algorithm\" we use every day is actually a latinized version of Al-Khwarizmi's name. Did you ever connect the dots on where that word came from while slogging through algebra homework? 📐",
+      "It blows my mind how Ulugh Beg calculated the length of a sidereal year with a margin of error of just seconds using a giant marble sextant. Have you ever tried building or measuring something with your own hands and been completely amazed by how accurate you could get without digital tools? 🔭"
     ],
     "fr": [
-      "Franchement, poser des calculs aussi précis sur la circonférence de la Terre juste en observant l'horizon depuis un sommet, ça montre une sacrée perspicacité. Vous auriez imaginé qu'un tel exploit mathématique était réalisable à cette époque ? 📐",
       "En étudiant les écrits d'Ibn Sina, on réalise à quel point son intuition médicale a posé des jalons essentiels pour l'humanité. Est-ce que vous saviez que ses protocoles sur les essais cliniques étaient déjà aussi rigoureux à une telle époque ? 🩺",
       "Franchement, réussir à calculer le rayon de notre planète avec une simple vue plongeante depuis un sommet, c'est du génie pur. Vous auriez pensé qu'un tel exploit géométrique était possible rien qu'avec de la trigo ? 🌍",
       "En feuilletant les pages du Canon, ce qui m'a le plus marqué c'est la façon dont Ibn Sina mariait la rigueur scientifique avec une profonde éthique du soin. Est-ce qu'il y a un aspect de sa vision de la médecine qui vous a particulièrement surpris dans cette vidéo ? 🩺",
@@ -2642,7 +2643,8 @@
       "Franchement, traverser ce pont de Cordoue, c'est un peu marcher sur les traces d'un génie architectural qui liait l'utile au beau avec une maîtrise incroyable. Est-ce qu'il y a un détail dans cette fusion entre héritage romain et islamique qui vous a le plus marqué dans la vidéo ? 🌉",
       "C'est fascinant de voir comment Ibn Sahl a formalisé la loi de la réfraction bien avant Descartes, rien qu'en étudiant la géométrie des miroirs ardents. Est-ce que vous saviez que ses travaux sur les lentilles avaient ouvert la voie à toute l'optique moderne ? 🔭",
       "Franchement, poser les bases de l'algèbre et donner son nom aux algorithmes à partir de simples calculs de succession, c'est vertigineux. Est-ce que vous imaginiez que nos outils numériques modernes trouvaient en partie leurs racines dans ces textes du IXe siècle ? 📐",
-      "Franchement, mesurer le mouvement des étoiles avec autant de précision depuis Samarcande au XVe siècle, ça donne le vertige. Est-ce que vous imaginiez qu'un souverain ait pu bâtir un observatoire d'une telle envergure au milieu de ses responsabilités politiques ? 🌌"
+      "Franchement, mesurer le mouvement des étoiles avec autant de précision depuis Samarcande au XVe siècle, ça donne le vertige. Est-ce que vous imaginiez qu'un souverain ait pu bâtir un observatoire d'une telle envergure au milieu de ses responsabilités politiques ? 🌌",
+      "Franchement, concevoir des automates sophistiqués et des fontaines magiques dès le IXe siècle, c'est juste bluffant. Est-ce qu'il y a une invention de ces frères surprenants qui vous a particulièrement intrigué dans la vidéo ? ⚙️"
     ],
     "de": [
       "Es ist faszinierend zu sehen, wie Ibn Sina schon damals ganzheitlich dachte und Körper sowie Geist als Einheit betrachtete. Welche seiner Erkenntnisse aus dem Kanon hat euch am meisten zum Nachdenken angeregt? 🩺",
@@ -2692,15 +2694,6 @@
       "facebook_publish_at": "2026-12-25T14:30:00+00:00"
     },
     {
-      "language_code": "en",
-      "topic_key": "ulug-beg-samarkand-observatory",
-      "title": "How a Timurid Sultan Measured the Stars: The Legacy of Ulugh Beg",
-      "youtube_video_id": "ozdeu-yMoKo",
-      "youtube_publish_at": "2026-12-25T14:00:00+00:00",
-      "facebook_video_id": "2581344038942583",
-      "facebook_publish_at": "2026-12-25T14:00:00+00:00"
-    },
-    {
       "language_code": "es",
       "topic_key": "banu-musa-mechanical-marvels",
       "title": "Los Hermanos Banu Musa y el Libro de los Dispositivos Ingeniosos",
@@ -2726,15 +2719,6 @@
       "youtube_publish_at": "2026-12-25T19:00:00+00:00",
       "facebook_video_id": "1799608874459261",
       "facebook_publish_at": "2026-12-25T19:00:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "banu-musa-mechanical-marvels",
-      "title": "Les Frères Banu Musa : Les Maîtres Oubliés de l'Automatisation Antique",
-      "youtube_video_id": "R3jIS-7x34o",
-      "youtube_publish_at": "2026-12-25T13:30:00+00:00",
-      "facebook_video_id": "30259068097051661",
-      "facebook_publish_at": "2026-12-25T13:30:00+00:00"
     },
     {
       "language_code": "es",
