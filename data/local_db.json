@@ -2529,10 +2529,6 @@
     }
   ],
   "first_commented_records": {
-    "yt:D8EUA2FVP1k": "2026-12-22T09:02:41.379035+00:00",
-    "fb:1185983993964176": "2026-12-22T09:02:41.379035+00:00",
-    "yt:AtK3Cp4qM3U": "2026-12-22T09:02:41.379035+00:00",
-    "fb:1738658197974568": "2026-12-22T09:02:41.379035+00:00",
     "yt:KXOtIk09IHE": "2026-12-22T09:32:42.166561+00:00",
     "fb:1488032942859626": "2026-12-22T09:32:42.166561+00:00",
     "yt:ow7D-Yy7Cpk": "2026-12-22T11:02:46.490302+00:00",
@@ -2597,7 +2593,11 @@
     "fb:1197804002784864": "2026-12-25T00:32:45.849371+00:00",
     "fb:2255861608660049": "2026-12-25T01:03:04.145859+00:00",
     "fb:1154104914286109": "2026-12-25T01:03:04.145859+00:00",
-    "fb:1612428820691196": "2026-12-25T02:03:01.137797+00:00"
+    "fb:1612428820691196": "2026-12-25T02:03:01.137797+00:00",
+    "fb:2201972863744968": "2026-12-25T09:03:04.780460+00:00",
+    "fb:1641267997291380": "2026-12-25T09:03:04.780460+00:00",
+    "fb:1888762112445638": "2026-12-25T09:03:04.780460+00:00",
+    "fb:1167721769375433": "2026-12-25T09:03:04.780460+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -2637,7 +2637,6 @@
       "It's wild to think that the word \"algorithm\" we use every day is actually a latinized version of Al-Khwarizmi's name. Did you ever connect the dots on where that word came from while slogging through algebra homework? 📐"
     ],
     "fr": [
-      "Ce qui m'a le plus fasciné en plongeant dans le Canon d'Avicenne, c'est de voir à quel point son approche clinique et ses tests sur les médicaments ont inspiré les siècles suivants. Vous pensiez qu'un ouvrage écrit il y a mille ans pouvait encore autant résonner avec nos pratiques médicales d'aujourd'hui ? 💊",
       "Franchement, poser des calculs aussi précis sur la circonférence de la Terre juste en observant l'horizon depuis un sommet, ça montre une sacrée perspicacité. Vous auriez imaginé qu'un tel exploit mathématique était réalisable à cette époque ? 📐",
       "En étudiant les écrits d'Ibn Sina, on réalise à quel point son intuition médicale a posé des jalons essentiels pour l'humanité. Est-ce que vous saviez que ses protocoles sur les essais cliniques étaient déjà aussi rigoureux à une telle époque ? 🩺",
       "Franchement, réussir à calculer le rayon de notre planète avec une simple vue plongeante depuis un sommet, c'est du génie pur. Vous auriez pensé qu'un tel exploit géométrique était possible rien qu'avec de la trigo ? 🌍",
@@ -2646,10 +2645,10 @@
       "C'est fascinant de voir comment Ibn Sina a structuré toute une science de la santé en insistant sur la quarantaine et l'observation clinique dès le XIe siècle. Est-ce qu'il y a un remède ou une intuition médicale de sa part qui vous a le plus surpris en visionnant la vidéo ? 🌿",
       "Franchement, traverser ce pont de Cordoue, c'est un peu marcher sur les traces d'un génie architectural qui liait l'utile au beau avec une maîtrise incroyable. Est-ce qu'il y a un détail dans cette fusion entre héritage romain et islamique qui vous a le plus marqué dans la vidéo ? 🌉",
       "C'est fascinant de voir comment Ibn Sahl a formalisé la loi de la réfraction bien avant Descartes, rien qu'en étudiant la géométrie des miroirs ardents. Est-ce que vous saviez que ses travaux sur les lentilles avaient ouvert la voie à toute l'optique moderne ? 🔭",
-      "Franchement, poser les bases de l'algèbre et donner son nom aux algorithmes à partir de simples calculs de succession, c'est vertigineux. Est-ce que vous imaginiez que nos outils numériques modernes trouvaient en partie leurs racines dans ces textes du IXe siècle ? 📐"
+      "Franchement, poser les bases de l'algèbre et donner son nom aux algorithmes à partir de simples calculs de succession, c'est vertigineux. Est-ce que vous imaginiez que nos outils numériques modernes trouvaient en partie leurs racines dans ces textes du IXe siècle ? 📐",
+      "Franchement, mesurer le mouvement des étoiles avec autant de précision depuis Samarcande au XVe siècle, ça donne le vertige. Est-ce que vous imaginiez qu'un souverain ait pu bâtir un observatoire d'une telle envergure au milieu de ses responsabilités politiques ? 🌌"
     ],
     "de": [
-      "Hattest du vorher schon von \"Ibn Sina und der Kanon der Medizin: Wie ein Gelehrter die He\" gehört? Lass uns unten diskutieren!",
       "Al-Birunis Methode, sich einfach auf diesen Berg zu stellen und die Erdkrümmung mathematisch zu greifen, zeigt echt, wie weit die islamische Wissenschaft damals schon war. Habt ihr beim Schauen gedacht, dass man allein mit Trigonometrie auf so ein krasses Ergebnis kommt? ⛰️",
       "Es ist faszinierend zu sehen, wie Ibn Sina schon damals ganzheitlich dachte und Körper sowie Geist als Einheit betrachtete. Welche seiner Erkenntnisse aus dem Kanon hat euch am meisten zum Nachdenken angeregt? 🩺",
       "Dass Al-Biruni da oben auf dem Gipfel stand und allein mit Geometrie die Erdkugel vermessen hat, zeigt echt, wie krass die islamische Wissenschaft damals war. Habt ihr euch beim Schauen auch gefragt, wie er wohl auf diese genaue Idee mit dem Horizont kam? 🏔️",
@@ -2658,10 +2657,10 @@
       "Es ist schon Wahnsinn, dass Ibn Sinas medizinisches Standardwerk in Europa jahrhundertelang als das absolute Fundament galt. Wusstet ihr, dass viele seiner Ansätze zur Quarantäne und klinischen Erprobung im Grunde schon den Weg für die moderne Medizin geebnet haben? 🩺",
       "Es ist schon faszinierend, wie diese Brücke in Córdoba jahrhundertelang antike römische Ingenieurskunst mit islamischer Baukunst verbunden und so viele Generationen getragen hat. Hättet ihr gedacht, dass dieses historische Bauwerk auch heute noch den Weg für uns so greifbar macht? 🌉",
       "Man vergisst oft, dass Ibn Sahl die Mathematik schon so lange vor Snellius genutzt hat, um zu zeigen, wie Lichtstrahlen im Winkel abknicken. Hättet ihr gedacht, dass die Physik des Brechungsgesetzes so tief in der islamischen Gelehrsamkeit verwurzelt ist? 📐",
-      "Es ist faszinierend zu sehen, wie Al-Chwarizmi mit seinen Rechenmethoden im Haus der Weisheit den Grundstein für unsere heutigen Computer-Algorithmen gelegt hat. Habt ihr euch beim Schauen auch vorgestellt, wie er damals wohl auf die Idee kam, alltägliche Probleme in feste mathematische Schritte zu zerlegen? 📐"
+      "Es ist faszinierend zu sehen, wie Al-Chwarizmi mit seinen Rechenmethoden im Haus der Weisheit den Grundstein für unsere heutigen Computer-Algorithmen gelegt hat. Habt ihr euch beim Schauen auch vorgestellt, wie er damals wohl auf die Idee kam, alltägliche Probleme in feste mathematische Schritte zu zerlegen? 📐",
+      "Es ist schon faszinierend, wie Ulugh Beg damals in Samarkand mit bloßem Auge und riesigen Instrumenten den Kosmos vermessen hat, lange bevor es moderne Teleskope gab. Hättet ihr gedacht, dass seine Sternkataloge damals so präzise waren? 🌌"
     ],
     "ja": [
-      "中世に東洋から西洋医学の基礎を形作ったイブン・シーナの探究心には、本当に頭が下がる思いがしますよね。皆さんは歴史上の人物や学者の中で、時代を超えて現代まで影響を与え続けていると感じる方は誰か思い浮かびますか？",
       "中世の東洋で生まれた知恵が、巡り巡って西洋医学の土台になったなんて、歴史のロマンを感じますよね。皆さんは、昔から受け継がれてきた知恵や習慣で、今でも大切にしているものはありますか？📜",
       "中世の東洋から生まれた『医学典範』が、いかにして西洋の医療の礎となったのかを知ると、先人たちの知性の深さに驚かされますよね。皆さんは、日々の健康を守るために昔から大切にされている習慣などはありますか？✨",
       "中世の東洋で編まれた『医学典範』が西洋医学の土台になったという歴史には、先人たちの豊かな探究心が感じられて本当に興味深いですよね。皆さんは、現代まで受け継がれている昔からの知恵や健康法で、普段から意識して取り入れているものは何かありますか？🌿",
@@ -2670,10 +2669,10 @@
       "デカルトより何百年も前に、イブン・サハルがすでに光の屈折の法則を見抜いていたなんて、数学と自然のロマンを感じますよね。皆さんは、教科書で習った歴史の「定説」が覆るような瞬間に出会ったとき、どんなふうに感じますか？✨",
       "私たちが普段何気なく使っている「アルゴリズム」という言葉の語源が、こんな昔の偉大な学者にあったなんて面白いですよね。皆さんは、日常の中で「これって誰が最初に考えたんだろう？」とふと気になった言葉や仕組みはありますか？📐",
       "私たちが何気なく使っている「アルゴリズム」という言葉の由来が、千年以上前の偉大な数学者にあるなんてロマンを感じますよね。皆さんは、日常の中で使っている言葉のルーツに驚いた経験はありますか？📐",
-      "何百年も昔にサマルカンドの王様が星の動きをこれほど正確に測っていたなんて、ロマンを感じずにはいられませんよね。皆さんは、夜空を見上げて思わず時間を忘れてしまったような美しい星空の思い出はありますか？✨"
+      "何百年も昔にサマルカンドの王様が星の動きをこれほど正確に測っていたなんて、ロマンを感じずにはいられませんよね。皆さんは、夜空を見上げて思わず時間を忘れてしまったような美しい星空の思い出はありますか？✨",
+      "何百年も昔にバヌ・ムースァ兄弟が設計図なしであんな複雑な自動人形を作っていたなんて、当時の人たちの発想力には本当に驚かされますよね。皆さんは、昔の人の知恵や技術で「現代でも通用するすごいな」と感じるものはありますか？⚙️"
     ],
     "ko": [
-      "이븐 시나의 의학서가 그 오랜 세월 동안 유럽 전역의 교과서였다는 사실이 참 놀랍지 않나요? 오늘 영상에서 가장 흥미로웠던 대목은 무엇이었는지 나누어주세요. 📚",
       "\"유럽 의대를 700년 동안 지배했던 동양의 위대한 의학서\"에 대해 원래 알고 계셨나요, 아니면 새롭게 알게 되셨나요? 댓글로 의견 남겨주세요!",
       "이븐 시나가 남긴 방대한 지혜가 수백 년 동안 전혀 다른 문화권의 의학까지 이끌었다는 게 새삼 참 대단하게 느껴지더라고요. 여러분은 평소에 시대를 뛰어넘어 큰 울림을 주는 선조들의 지혜를 어디서 주로 발견하시나요? 🌿",
       "중세 유럽의 의대생들이 이븐 시나의 책으로 공부했다는 게 지금 생각해도 참 신기해요. 여러분은 시대를 뛰어넘는 선조들의 지혜를 접할 때 어떤 생각이 드시나요? 🩺",
@@ -2682,7 +2681,8 @@
       "로마의 튼튼한 토대 위에 이슬람의 섬세한 아치가 더해져 수백 년을 버텨왔다는 게 새삼 참 경이롭더라고요. 여러분은 여행 중 우연히 마주친 서로 다른 문화의 조화가 가장 인상 깊었던 적이 있으신가요? 🌉",
       "유럽보다 훨씬 앞서 빛의 굴절 법칙을 찾아냈다는 사실이 새삼 참 신기하고 대단하게 느껴지더라고요. 여러분은 오늘 영상에서 이슬람 과학자들의 숨겨진 발견 중 어떤 부분이 가장 놀라우셨나요? 💡",
       "알고리즘이라는 단어의 유래가 이슬람 수학자 이름에서 시작됐다는 게 새삼 정말 흥미롭더라고요. 여러분은 평소에 우리가 매일 쓰는 기술 속에 숨겨진 뜻밖의 역사적 배경을 마주하면 어떤 기분이 드시나요? 📐",
-      "왕이 직접 별을 관측하며 우주를 측정한 그 열정이 새삼 정말 대단하게 느껴지더라고요. 여러분은 밤하늘의 별을 보며 그 속의 원리를 처음으로 풀려 했던 옛사람들의 도전 중 어떤 부분이 가장 흥미로우셨나요? ✨"
+      "왕이 직접 별을 관측하며 우주를 측정한 그 열정이 새삼 정말 대단하게 느껴지더라고요. 여러분은 밤하늘의 별을 보며 그 속의 원리를 처음으로 풀려 했던 옛사람들의 도전 중 어떤 부분이 가장 흥미로우셨나요? ✨",
+      "현대 자동화 기술 못지않게 정교한 기계를 그 옛날에 설계해 낸 바누 무사 형제의 상상력이 참 놀랍더라고요. 여러분은 오늘 영상에 나온 발명품들 중 실제로 가장 작동해 보고 싶었던 것이 있으신가요? ⚙️"
     ]
   },
   "pending_first_comments": [
@@ -2712,24 +2712,6 @@
       "youtube_publish_at": "2026-12-25T14:00:00+00:00",
       "facebook_video_id": "2581344038942583",
       "facebook_publish_at": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "ulug-beg-samarkand-observatory",
-      "title": "Ulugh Beg : Le Sultan Astronome et le Grand Observatoire de Samarcande",
-      "youtube_video_id": "NWZ8ULBYwKE",
-      "youtube_publish_at": "2026-12-25T08:30:00+00:00",
-      "facebook_video_id": "2201972863744968",
-      "facebook_publish_at": "2026-12-25T08:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "ulug-beg-samarkand-observatory",
-      "title": "Ulugh Beg: Als ein Sultan die Sterne maß",
-      "youtube_video_id": "axDfKA1BRmo",
-      "youtube_publish_at": "2026-12-25T08:00:00+00:00",
-      "facebook_video_id": "1641267997291380",
-      "facebook_publish_at": "2026-12-25T08:00:00+00:00"
     },
     {
       "language_code": "es",
@@ -2775,24 +2757,6 @@
       "youtube_publish_at": "2026-12-25T13:00:00+00:00",
       "facebook_video_id": "1164542663002521",
       "facebook_publish_at": "2026-12-25T13:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "banu-musa-mechanical-marvels",
-      "title": "バヌ・ムースァ兄弟：知恵の館が生んだ奇跡の機械装置と古代オートマトン",
-      "youtube_video_id": "QSlQ7tmxd6A",
-      "youtube_publish_at": "2026-12-25T06:00:00+00:00",
-      "facebook_video_id": "1888762112445638",
-      "facebook_publish_at": "2026-12-25T06:00:00+00:00"
-    },
-    {
-      "language_code": "ko",
-      "topic_key": "banu-musa-mechanical-marvels",
-      "title": "현대 자동화보다 앞서 기적을 설계했던 바누 무사 형제의 숨겨진 이야기",
-      "youtube_video_id": "G0gx2XsVykQ",
-      "youtube_publish_at": "2026-12-25T06:30:00+00:00",
-      "facebook_video_id": "1167721769375433",
-      "facebook_publish_at": "2026-12-25T06:30:00+00:00"
     },
     {
       "language_code": "es",
