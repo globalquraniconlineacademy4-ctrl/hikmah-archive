@@ -114,6 +114,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-25T01:32:02.120579+00:00"
+    },
+    {
+      "topic_key": "ibn-haytham-optics-cairo",
+      "topic_title": "Ibn al-Haytham and the Foundations of Modern Optics",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "medium",
+      "created_at": "2026-12-25T04:33:48.035484+00:00"
     }
   ],
   "used_media_ids": [
@@ -2141,6 +2148,125 @@
       "facebook_publish_at": "2026-12-25T06:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-25T01:57:06.383217+00:00"
+    },
+    {
+      "run_id": "20261225_043204_ccff11",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Ibn al-Haytham y los fundamentos de la óptica moderna",
+      "duration_sec": 660.552,
+      "youtube_video_id": "Z7NjOZwU6Ig",
+      "youtube_url": "https://www.youtube.com/watch?v=Z7NjOZwU6Ig",
+      "youtube_publish_at": "2026-12-26T01:00:00+00:00",
+      "facebook_video_id": "1170730659216615",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/1170730659216615",
+      "facebook_publish_at": "2026-12-26T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T05:17:36.919143+00:00"
+    },
+    {
+      "run_id": "20261225_043204_ccff11",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Ibn al-Haytham e a Invenção da Óptica Moderna",
+      "duration_sec": 674.928,
+      "youtube_video_id": "-ibf9WWmVi4",
+      "youtube_url": "https://www.youtube.com/watch?v=-ibf9WWmVi4",
+      "youtube_publish_at": "2026-12-25T22:30:00+00:00",
+      "facebook_video_id": "1974661633904388",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/1974661633904388",
+      "facebook_publish_at": "2026-12-25T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T05:23:17.578463+00:00"
+    },
+    {
+      "run_id": "20261225_043204_ccff11",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Ibn al-Haytham: The Father of Modern Optics & The Scientific Method",
+      "duration_sec": 709.56,
+      "youtube_video_id": "OIhds8SFlc4",
+      "youtube_url": "https://www.youtube.com/watch?v=OIhds8SFlc4",
+      "youtube_publish_at": "2026-12-26T00:30:00+00:00",
+      "facebook_video_id": "1974064113564519",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/1974064113564519",
+      "facebook_publish_at": "2026-12-26T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T05:40:00.858224+00:00"
+    },
+    {
+      "run_id": "20261225_043204_ccff11",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Ibn al-Haytham et les fondements de l'optique moderne",
+      "duration_sec": 633.624,
+      "youtube_video_id": "QkXA4n-3kbI",
+      "youtube_url": "https://www.youtube.com/watch?v=QkXA4n-3kbI",
+      "youtube_publish_at": "2026-12-25T19:00:00+00:00",
+      "facebook_video_id": "1191933293345858",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/1191933293345858",
+      "facebook_publish_at": "2026-12-25T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T06:03:23.121296+00:00"
+    },
+    {
+      "run_id": "20261225_043204_ccff11",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Ibn al-Haytham: Der Vater der modernen Optik und Wissenschaft",
+      "duration_sec": 658.584,
+      "youtube_video_id": "fC4KyNPy-v4",
+      "youtube_url": "https://www.youtube.com/watch?v=fC4KyNPy-v4",
+      "youtube_publish_at": "2026-12-25T18:30:00+00:00",
+      "facebook_video_id": "1920076732482694",
+      "facebook_url": "https://www.facebook.com/1430916140114831/videos/1920076732482694",
+      "facebook_publish_at": "2026-12-25T18:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T06:14:32.209194+00:00"
+    },
+    {
+      "run_id": "20261225_043204_ccff11",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "光の真実を暴いた男：イブン・アル・ハイサムと近代光学の夜明け",
+      "duration_sec": 687.48,
+      "youtube_video_id": "pcd0tuepSds",
+      "youtube_url": "https://www.youtube.com/watch?v=pcd0tuepSds",
+      "youtube_publish_at": "2026-12-25T11:00:00+00:00",
+      "facebook_video_id": "2110415343011255",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/2110415343011255",
+      "facebook_publish_at": "2026-12-25T11:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T06:29:57.495065+00:00"
+    },
+    {
+      "run_id": "20261225_043204_ccff11",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "근대 광학의 아버지 이븐 알하이삼: 암흑 속에서 빛의 비밀을 밝혀낸 천재 학자",
+      "duration_sec": 694.536,
+      "youtube_video_id": "E0wptFq0dp8",
+      "youtube_url": "https://www.youtube.com/watch?v=E0wptFq0dp8",
+      "youtube_publish_at": "2026-12-25T11:30:00+00:00",
+      "facebook_video_id": "1146728524860971",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1146728524860971",
+      "facebook_publish_at": "2026-12-25T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-25T06:39:02.734322+00:00"
     }
   ],
   "job_locks": {},
@@ -2392,6 +2518,14 @@
       "message": "Generated topic: The Banu Musa Brothers and the Book of Ingenious Devices",
       "metadata": {},
       "created_at": "2026-12-25T01:32:02.555050+00:00"
+    },
+    {
+      "run_id": "20261225_043204_ccff11",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Ibn al-Haytham and the Foundations of Modern Optics",
+      "metadata": {},
+      "created_at": "2026-12-25T04:33:49.189289+00:00"
     }
   ],
   "first_commented_records": {
@@ -2659,6 +2793,69 @@
       "youtube_publish_at": "2026-12-25T06:30:00+00:00",
       "facebook_video_id": "1167721769375433",
       "facebook_publish_at": "2026-12-25T06:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "title": "Ibn al-Haytham y los fundamentos de la óptica moderna",
+      "youtube_video_id": "Z7NjOZwU6Ig",
+      "youtube_publish_at": "2026-12-26T01:00:00+00:00",
+      "facebook_video_id": "1170730659216615",
+      "facebook_publish_at": "2026-12-26T01:00:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "title": "Ibn al-Haytham e a Invenção da Óptica Moderna",
+      "youtube_video_id": "-ibf9WWmVi4",
+      "youtube_publish_at": "2026-12-25T22:30:00+00:00",
+      "facebook_video_id": "1974661633904388",
+      "facebook_publish_at": "2026-12-25T22:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "title": "Ibn al-Haytham: The Father of Modern Optics & The Scientific Method",
+      "youtube_video_id": "OIhds8SFlc4",
+      "youtube_publish_at": "2026-12-26T00:30:00+00:00",
+      "facebook_video_id": "1974064113564519",
+      "facebook_publish_at": "2026-12-26T00:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "title": "Ibn al-Haytham et les fondements de l'optique moderne",
+      "youtube_video_id": "QkXA4n-3kbI",
+      "youtube_publish_at": "2026-12-25T19:00:00+00:00",
+      "facebook_video_id": "1191933293345858",
+      "facebook_publish_at": "2026-12-25T19:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "title": "Ibn al-Haytham: Der Vater der modernen Optik und Wissenschaft",
+      "youtube_video_id": "fC4KyNPy-v4",
+      "youtube_publish_at": "2026-12-25T18:30:00+00:00",
+      "facebook_video_id": "1920076732482694",
+      "facebook_publish_at": "2026-12-25T18:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "title": "光の真実を暴いた男：イブン・アル・ハイサムと近代光学の夜明け",
+      "youtube_video_id": "pcd0tuepSds",
+      "youtube_publish_at": "2026-12-25T11:00:00+00:00",
+      "facebook_video_id": "2110415343011255",
+      "facebook_publish_at": "2026-12-25T11:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "ibn-haytham-optics-cairo",
+      "title": "근대 광학의 아버지 이븐 알하이삼: 암흑 속에서 빛의 비밀을 밝혀낸 천재 학자",
+      "youtube_video_id": "E0wptFq0dp8",
+      "youtube_publish_at": "2026-12-25T11:30:00+00:00",
+      "facebook_video_id": "1146728524860971",
+      "facebook_publish_at": "2026-12-25T11:30:00+00:00"
     }
   ]
 }
