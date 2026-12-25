@@ -2261,8 +2261,6 @@
     }
   ],
   "first_commented_records": {
-    "yt:Sf7l7ywoIcQ": "2026-12-22T00:32:40.209934+00:00",
-    "fb:1471046545237637": "2026-12-22T00:32:40.209934+00:00",
     "yt:D8EUA2FVP1k": "2026-12-22T09:02:41.379035+00:00",
     "fb:1185983993964176": "2026-12-22T09:02:41.379035+00:00",
     "yt:AtK3Cp4qM3U": "2026-12-22T09:02:41.379035+00:00",
@@ -2327,7 +2325,8 @@
     "fb:1454634894407295": "2026-12-24T19:02:39.288428+00:00",
     "fb:29833666866265736": "2026-12-24T19:02:39.288428+00:00",
     "fb:3591875024306231": "2026-12-24T19:32:43.148966+00:00",
-    "fb:1140907305436522": "2026-12-24T23:02:39.937455+00:00"
+    "fb:1140907305436522": "2026-12-24T23:02:39.937455+00:00",
+    "fb:1197804002784864": "2026-12-25T00:32:45.849371+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -2355,7 +2354,6 @@
       "Me vuela la cabeza pensar que Ibn Sahl ya estaba calculando las leyes de la luz y la refracción siglos antes de que se inventaran los telescopios modernos. ¿Sabías que su trabajo sentó las bases para la óptica tal como la conocemos hoy? 💡"
     ],
     "en": [
-      "It’s crazy to think al-Biruni pulled off that kind of trigonometric genius standing on a random mountain peak with just an astrolabe and sheer grit. Would you ever brave a hike like that just to test a math theory, or are you staying safely at sea level? 🏔️",
       "It’s wild to think al-Biruni figured out the Earth's radius using just trigonometry and a view from a single mountain peak. Would you have the patience to climb up there and crunch those numbers by hand, or would you take one look at the height and turn right back around? ⛰️",
       "It’s incredible how al-Biruni used a simple mountain horizon and pure geometry to calculate the Earth's radius over a thousand years ago. Have you ever looked out from a high peak and wondered just how vast the world really is? 🌄",
       "It’s amazing how Al-Biruni figured out the size of our world using just trigonometry from a single high peak. Have you ever looked out from a high view and tried to imagine the vastness of the creation beneath you? 🌍",
@@ -2364,7 +2362,8 @@
       "It's fascinating how Al-Biruni used nothing more than a mountain view and smart geometry to figure out the size of our world. Have you ever looked out from a high peak and tried to picture the sheer scale of creation beneath you? 🌄",
       "It’s crazy that doctors in Europe were still teaching from Ibn Sina’s *Canon* centuries after he wrote it. Have you ever come across an old book or recipe that somehow still beats out everything modern technology has to offer today? 📚",
       "Walking across that Roman foundation and seeing the Islamic arches up close really makes you appreciate how they blended ancient grit with such brilliant engineering. Have you ever visited a historic landmark that completely blew your mind with how well it still stands today? 🌉",
-      "It's wild to think Ibn Sahl mapped out the exact math for bending light centuries before anyone else, yet we still grew up learning it as Snell's Law. Did any of your high school physics teachers ever mention the actual origins of these formulas, or was it a surprise to you too? 📐"
+      "It's wild to think Ibn Sahl mapped out the exact math for bending light centuries before anyone else, yet we still grew up learning it as Snell's Law. Did any of your high school physics teachers ever mention the actual origins of these formulas, or was it a surprise to you too? 📐",
+      "It's wild to think that the word \"algorithm\" we use every day is actually a latinized version of Al-Khwarizmi's name. Did you ever connect the dots on where that word came from while slogging through algebra homework? 📐"
     ],
     "fr": [
       "Ce qui m'a le plus fasciné en plongeant dans le Canon d'Avicenne, c'est de voir à quel point son approche clinique et ses tests sur les médicaments ont inspiré les siècles suivants. Vous pensiez qu'un ouvrage écrit il y a mille ans pouvait encore autant résonner avec nos pratiques médicales d'aujourd'hui ? 💊",
@@ -2424,15 +2423,6 @@
       "youtube_publish_at": "2026-12-25T01:00:00+00:00",
       "facebook_video_id": "2255861608660049",
       "facebook_publish_at": "2026-12-25T01:00:00+00:00"
-    },
-    {
-      "language_code": "en",
-      "topic_key": "al-khwarizmi-and-algebra",
-      "title": "Al-Khwarizmi: The Architect of Algebra and Algorithms",
-      "youtube_video_id": "PuBHPOYjxSo",
-      "youtube_publish_at": "2026-12-25T00:30:00+00:00",
-      "facebook_video_id": "1197804002784864",
-      "facebook_publish_at": "2026-12-25T00:30:00+00:00"
     },
     {
       "language_code": "es",
