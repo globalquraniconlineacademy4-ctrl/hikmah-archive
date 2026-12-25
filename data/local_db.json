@@ -2595,7 +2595,8 @@
     "fb:1146728524860971": "2026-12-25T11:32:41.185015+00:00",
     "fb:1164542663002521": "2026-12-25T13:02:41.302947+00:00",
     "fb:2581344038942583": "2026-12-25T14:16:06.948197+00:00",
-    "fb:30259068097051661": "2026-12-25T14:16:06.948197+00:00"
+    "fb:30259068097051661": "2026-12-25T14:16:06.948197+00:00",
+    "fb:2371437800272882": "2026-12-25T15:02:40.550295+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -2611,7 +2612,6 @@
       "Gente, é fascinante ver como Ulugh Beg transformou Samarcanda no centro mundial da astronomia no século XV, construindo um observatório gigante com um sextante colossal só para mapear o céu com tanta precisão. Você já imaginou como ele conseguia calcular a órbita dos planetas e a duração exata do ano com instrumentos analíticos daquela época? 🔭"
     ],
     "es": [
-      "¡Qué genial fue ver a Al-Biruni calcular el tamaño de nuestro planeta con tanta precisión usando solo trigonometría y una simple montaña! ¿Alguna vez te habías puesto a pensar en la genialidad que hay detrás de medir la Tierra sin salir a recorrerla entera? 🏔️",
       "Me vuela la cabeza pensar que Al-Biruni calculó la circunferencia de la Tierra casi perfecto desde la cima de una sola montaña, solo usando trigonometría e ingenio puro hace mil años. ¿Te imaginas qué tipo de cálculos harías tú si te tocara medir el horizonte desde ahí arriba? 🏔️",
       "Es fascinante ver cómo Al-Biruni usó la trigonometría para medir la Tierra desde esa cima, demostrando que la ciencia y la observación de la creación van de la mano. ¿Se te ocurre algún otro paisaje o maravilla natural que te gustaría que analicemos desde esta perspectiva histórica? 🏔️",
       "Me fascina cómo Al-Biruni usó la trigonometría para medir la Tierra desde la cima de esa montaña, reflejando el ingenio que surge al contemplar la creación. ¿Te habías imaginado alguna vez que hace tantos siglos ya se podía calcular algo así con tanta precisión? ⛰️",
@@ -2620,7 +2620,8 @@
       "Me vuela la cabeza pensar que Al-Kindi logró descifrar mensajes secretos usando solo la frecuencia de las letras hace más de mil años, mucho antes de que existieran las computadoras. ¿Alguna vez te has puesto a descifrar algún código o mensaje oculto por pura diversión? 🧩",
       "¿Habías escuchado antes sobre \"El Puente Romano-Islámico de Córdoba: La Joya Arquitectónica\"? ¡Te leemos abajo!",
       "Me vuela la cabeza pensar que Ibn Sahl ya estaba calculando las leyes de la luz y la refracción siglos antes de que se inventaran los telescopios modernos. ¿Sabías que su trabajo sentó las bases para la óptica tal como la conocemos hoy? 💡",
-      "Me vuela la cabeza pensar que la palabra \"álgebra\" y hasta la misma palabra \"algoritmo\" nacieron del genio de Al-Juarismi hace más de mil años en la Casa de la Sabiduría. ¿Te imaginabas que usamos su nombre y sus métodos matemáticos todos los días sin darnos cuenta? 📐"
+      "Me vuela la cabeza pensar que la palabra \"álgebra\" y hasta la misma palabra \"algoritmo\" nacieron del genio de Al-Juarismi hace más de mil años en la Casa de la Sabiduría. ¿Te imaginabas que usamos su nombre y sus métodos matemáticos todos los días sin darnos cuenta? 📐",
+      "Me vuela la cabeza imaginar a Ulugh Beg midiendo el cielo de Samarcanda con instrumentos gigantescos y precisión matemática hace siglos. ¿Te imaginabas que un gobernante pudiera llegar a ser un astrónomo de ese nivel? 🔭"
     ],
     "en": [
       "It’s incredible how al-Biruni used a simple mountain horizon and pure geometry to calculate the Earth's radius over a thousand years ago. Have you ever looked out from a high peak and wondered just how vast the world really is? 🌄",
@@ -2684,15 +2685,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "ulug-beg-samarkand-observatory",
-      "title": "Ulugh Beg: El Rey Astrónomo y el Gran Observatorio de Samarcanda",
-      "youtube_video_id": "YXVf2sRz6SE",
-      "youtube_publish_at": "2026-12-25T14:30:00+00:00",
-      "facebook_video_id": "2371437800272882",
-      "facebook_publish_at": "2026-12-25T14:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "banu-musa-mechanical-marvels",
