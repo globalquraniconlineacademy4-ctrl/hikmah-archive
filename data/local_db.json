@@ -2997,17 +2997,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1496965015899450": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1204014292489647": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1182376737484821": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1872265610451784": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1697034281892463": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1165057099443335": "2026-12-23T19:02:44.276172+00:00",
-    "fb:2213006526090854": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1747162227002985": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1674442460193821": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1819929399240972": "2026-12-23T19:02:44.276172+00:00",
-    "fb:1810555086904736": "2026-12-23T19:02:44.276172+00:00",
     "fb:1896105431813471": "2026-12-23T19:32:47.454809+00:00",
     "fb:1788680768872800": "2026-12-23T23:02:44.043160+00:00",
     "fb:1426332499386905": "2026-12-24T01:02:46.725693+00:00",
@@ -3066,7 +3055,10 @@
     "fb:1852605052527029": "2026-12-26T14:16:08.575440+00:00",
     "fb:1784682236649778": "2026-12-26T14:16:08.575440+00:00",
     "fb:2250800312531705": "2026-12-26T14:32:10.289884+00:00",
-    "fb:1016290804460789": "2026-12-26T16:33:10.073021+00:00"
+    "fb:1016290804460789": "2026-12-26T16:33:10.073021+00:00",
+    "fb:2618818241964501": "2026-12-26T19:03:08.783637+00:00",
+    "fb:1462693932278264": "2026-12-26T19:03:08.783637+00:00",
+    "fb:2635027656996550": "2026-12-26T19:03:08.783637+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -3094,7 +3086,6 @@
       "Me vuela la cabeza pensar en cómo un simple espacio de tierra y troncos de palmera bajo el sol de Medina terminó convirtiéndose en este santuario majestuoso con su icónica Cúpula Verde. ¿Sabías cuál fue el propósito original del rincón más sagrado de la mezquita en tiempos del Profeta? 🕌"
     ],
     "en": [
-      "It’s amazing how Al-Biruni used a mountain peak and some clever trigonometry to measure the Earth's radius all those centuries ago. Have you ever tried to figure out a complex problem using just the basic tools right in front of you? 🏔️",
       "It's fascinating how Al-Biruni used nothing more than a mountain view and smart geometry to figure out the size of our world. Have you ever looked out from a high peak and tried to picture the sheer scale of creation beneath you? 🌄",
       "It’s crazy that doctors in Europe were still teaching from Ibn Sina’s *Canon* centuries after he wrote it. Have you ever come across an old book or recipe that somehow still beats out everything modern technology has to offer today? 📚",
       "Walking across that Roman foundation and seeing the Islamic arches up close really makes you appreciate how they blended ancient grit with such brilliant engineering. Have you ever visited a historic landmark that completely blew your mind with how well it still stands today? 🌉",
@@ -3103,10 +3094,10 @@
       "It blows my mind how Ulugh Beg calculated the length of a sidereal year with a margin of error of just seconds using a giant marble sextant. Have you ever tried building or measuring something with your own hands and been completely amazed by how accurate you could get without digital tools? 🔭",
       "It’s amazing how these brothers programmed automated flutes and tea-serving automata back in the 800s using nothing more than clever valves and gears. Have you ever tried tinkering with a mechanical gadget or clockwork just to figure out how its inner pieces tick? ⚙️",
       "It’s incredible how Ibn al-Haytham literally invented the scientific method just by locking himself in a Cairo room to test how light actually travels. Did you ever run a simple science experiment as a kid that completely changed how you looked at the world around you? 💡",
-      "It's crazy to realize that the Green Dome we all recognize today actually started out as just a simple enclosure around the Prophet's final resting place. Have you ever stood in the Prophet's Mosque and tried to picture what the original mud-brick walls looked like back in the early days? 🕌"
+      "It's crazy to realize that the Green Dome we all recognize today actually started out as just a simple enclosure around the Prophet's final resting place. Have you ever stood in the Prophet's Mosque and tried to picture what the original mud-brick walls looked like back in the early days? 🕌",
+      "It’s incredible how centuries ago, Islamic scholars were mapping the stars and translating ancient philosophies just to preserve knowledge for future generations. What’s a piece of history you wish was taught in everyday classrooms? 🌙"
     ],
     "fr": [
-      "Franchement, utiliser une simple montagne pour calculer la circonférence terrestre avec autant de précision, ça force l'admiration. Quel autre savant de cette époque vous impressionne le plus par ses découvertes ? 🏔️",
       "C'est fascinant de voir comment Ibn Sina a structuré toute une science de la santé en insistant sur la quarantaine et l'observation clinique dès le XIe siècle. Est-ce qu'il y a un remède ou une intuition médicale de sa part qui vous a le plus surpris en visionnant la vidéo ? 🌿",
       "Franchement, traverser ce pont de Cordoue, c'est un peu marcher sur les traces d'un génie architectural qui liait l'utile au beau avec une maîtrise incroyable. Est-ce qu'il y a un détail dans cette fusion entre héritage romain et islamique qui vous a le plus marqué dans la vidéo ? 🌉",
       "C'est fascinant de voir comment Ibn Sahl a formalisé la loi de la réfraction bien avant Descartes, rien qu'en étudiant la géométrie des miroirs ardents. Est-ce que vous saviez que ses travaux sur les lentilles avaient ouvert la voie à toute l'optique moderne ? 🔭",
@@ -3115,10 +3106,10 @@
       "Franchement, concevoir des automates sophistiqués et des fontaines magiques dès le IXe siècle, c'est juste bluffant. Est-ce qu'il y a une invention de ces frères surprenants qui vous a particulièrement intrigué dans la vidéo ? ⚙️",
       "Franchement, enfermer la lumière dans une chambre noire au Caire pour démonter les anciennes théories de la vision, c'est du génie pur. Est-ce que vous saviez que ses expériences sur la réfraction allaient directement inspirer les plus grands physiciens des siècles plus tard ? 🕯️",
       "Franchement, voir ce modeste abri en troncs de palmier se transformer au fil des siècles en ce sanctuaire majestueux, c’est vraiment bouleversant. Est-ce qu'il y a une période de cette longue transformation qui vous a le plus touché en découvrant la vidéo ? 🕌",
-      "Franchement, replonger dans les manuscrits oubliés de nos bibliothèques pour en ressortir ces trésors d'histoire, ça rappelle à quel point notre héritage est riche. Est-ce qu'il y a un détail ou une figure en particulier dans cette vidéo qui vous a surpris en l'découvrant ? 📜"
+      "Franchement, replonger dans les manuscrits oubliés de nos bibliothèques pour en ressortir ces trésors d'histoire, ça rappelle à quel point notre héritage est riche. Est-ce qu'il y a un détail ou une figure en particulier dans cette vidéo qui vous a surpris en l'découvrant ? 📜",
+      "Franchement, réussir à se passer de plusieurs plaques pour n'en garder qu'une seule universelle grâce à la géniale intuition d'Al-Zarqali à Tolède, c'est vraiment fascinant. Est-ce que vous saviez que cette astrolabe universel permettait de calculer l'heure et la position des astres peu importe l'endroit où l'on se trouvait sur Terre ? 🧭"
     ],
     "de": [
-      "Ehrlich gesagt lässt einen \"Al-Biruni: Wie er die Erde von einem Berg aus vermass\" ganz neu über Geschichte nachdenken – was meinst du?",
       "Es ist schon Wahnsinn, dass Ibn Sinas medizinisches Standardwerk in Europa jahrhundertelang als das absolute Fundament galt. Wusstet ihr, dass viele seiner Ansätze zur Quarantäne und klinischen Erprobung im Grunde schon den Weg für die moderne Medizin geebnet haben? 🩺",
       "Es ist schon faszinierend, wie diese Brücke in Córdoba jahrhundertelang antike römische Ingenieurskunst mit islamischer Baukunst verbunden und so viele Generationen getragen hat. Hättet ihr gedacht, dass dieses historische Bauwerk auch heute noch den Weg für uns so greifbar macht? 🌉",
       "Man vergisst oft, dass Ibn Sahl die Mathematik schon so lange vor Snellius genutzt hat, um zu zeigen, wie Lichtstrahlen im Winkel abknicken. Hättet ihr gedacht, dass die Physik des Brechungsgesetzes so tief in der islamischen Gelehrsamkeit verwurzelt ist? 📐",
@@ -3127,7 +3118,8 @@
       "Es ist kaum zu glauben, dass diese automatischen Musikinstrumente und genialen Maschinen der Banu Musa Brüder im 9. Jahrhundert schon so ausgeklügelt waren – welche Erfindung aus dem Video hat euch am meisten überrascht? ⚙️",
       "Es ist echt beeindruckend, wie Ibn al-Haytham damals in Kairo mit seinen Lichtexperimenten die wissenschaftliche Methode komplett revolutioniert hat. Hättet ihr gedacht, dass die Grundlagen unserer heutigen Fotografie und Optik ihren Ursprung in diesen historischen Experimenten im alten Ägypten haben? 💡",
       "Es ist wirklich beeindruckend zu sehen, wie sich die Grabmoschee des Propheten über die Jahrhunderte von einer einfachen Hütte mit Palmdach zu diesem atemberaubenden architektonischen Meisterwerk mit der berühmten grünen Kuppel entwickelt hat. Hättet ihr gedacht, dass die ersten Erweiterungen damals noch so schlicht und aus einfachen Materialien gebaut waren? 🕌",
-      "Es ist unglaublich spannend zu sehen, wie viele Fundstücke aus der islamischen Geschichte eigentlich noch viel zu unbekannt sind. Welcher historische Fakt aus dem Video war neu für euch? 📜"
+      "Es ist unglaublich spannend zu sehen, wie viele Fundstücke aus der islamischen Geschichte eigentlich noch viel zu unbekannt sind. Welcher historische Fakt aus dem Video war neu für euch? 📜",
+      "Es ist genial, wie Al-Zarqali mit dem universellen Astrolabium von Toledo ein Instrument entwickelt hat, das nicht mehr an einen bestimmten Breitengrad gebunden war. Hättet ihr gedacht, dass man schon im Mittelalter ohne feste Ortsangabe den Himmel so präzise berechnen konnte? 🧭"
     ],
     "ja": [
       "ローマとイスラムの文化がひとつの橋で美しく調和している姿を見ていると、時を超えた建築のロマンを感じずにはいられませんよね。皆さんは、旅先で異なる歴史や文化が融合した風景に出会ったとき、特にどんなところに惹かれますか？🏛️",
@@ -3172,24 +3164,6 @@
       "youtube_publish_at": "2026-12-26T22:30:00+00:00",
       "facebook_video_id": "1029675376369019",
       "facebook_publish_at": "2026-12-26T22:30:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "al-zarqali-universal-astrolabe",
-      "title": "Al-Zarqali et l'astrolabe universel de Tolède",
-      "youtube_video_id": "0p12Hi85bGI",
-      "youtube_publish_at": "2026-12-26T19:00:00+00:00",
-      "facebook_video_id": "2618818241964501",
-      "facebook_publish_at": "2026-12-26T19:00:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "al-zarqali-universal-astrolabe",
-      "title": "Al-Zarqali und das universelle Astrolabium von Toledo",
-      "youtube_video_id": "BjYFt4F3tms",
-      "youtube_publish_at": "2026-12-26T18:30:00+00:00",
-      "facebook_video_id": "1462693932278264",
-      "facebook_publish_at": "2026-12-26T18:30:00+00:00"
     },
     {
       "language_code": "en",
