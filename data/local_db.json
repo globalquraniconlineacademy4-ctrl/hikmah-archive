@@ -2729,12 +2729,6 @@
     }
   ],
   "first_commented_records": {
-    "yt:p3mWM2j-9as": "2026-12-23T00:32:49.362727+00:00",
-    "fb:1637971137616185": "2026-12-23T00:32:49.362727+00:00",
-    "yt:Gkt7quilAA4": "2026-12-23T01:02:58.427570+00:00",
-    "fb:2443624009744650": "2026-12-23T01:02:58.427570+00:00",
-    "yt:2LOlIrtMPQg": "2026-12-23T01:02:58.427570+00:00",
-    "fb:1195912242821910": "2026-12-23T01:02:58.427570+00:00",
     "yt:k3ekkr5lm0k": "2026-12-23T02:02:49.182702+00:00",
     "fb:1502736241829342": "2026-12-23T02:02:49.182702+00:00",
     "fb:1496965015899450": "2026-12-23T19:02:44.276172+00:00",
@@ -2791,7 +2785,9 @@
     "fb:1920076732482694": "2026-12-25T19:02:45.610353+00:00",
     "fb:1714866616973254": "2026-12-25T19:32:38.243404+00:00",
     "fb:1974661633904388": "2026-12-25T23:02:58.815474+00:00",
-    "fb:1974064113564519": "2026-12-26T00:32:37.764281+00:00"
+    "fb:1974064113564519": "2026-12-26T00:32:37.764281+00:00",
+    "fb:1170730659216615": "2026-12-26T01:03:04.717684+00:00",
+    "fb:29561221956867181": "2026-12-26T01:03:04.717684+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -2807,7 +2803,6 @@
       "Gente, é impressionante ver como Ibn al-Haytham arriscou a própria sanidade no Cairo para provar como a luz realmente viaja e revolucionar a ciência da visão. Já parou para pensar em como os experimentos dele mudaram para sempre a forma como entendemos o mundo ao nosso redor? 💡"
     ],
     "es": [
-      "Es fascinante ver cómo Al-Biruni usó la trigonometría para medir la Tierra desde esa cima, demostrando que la ciencia y la observación de la creación van de la mano. ¿Se te ocurre algún otro paisaje o maravilla natural que te gustaría que analicemos desde esta perspectiva histórica? 🏔️",
       "Me fascina cómo Al-Biruni usó la trigonometría para medir la Tierra desde la cima de esa montaña, reflejando el ingenio que surge al contemplar la creación. ¿Te habías imaginado alguna vez que hace tantos siglos ya se podía calcular algo así con tanta precisión? ⛰️",
       "Ver a Al-Biruni calcular el radio de nuestro planeta usando solo trigonometría y la altura de una montaña nos recuerda la inmensidad del ingenio que Dios le otorgó al ser humano. ¿Cuál crees que ha sido el descubrimiento científico del mundo islámico que más ha cambiado nuestra forma de ver la vida hoy? 🌍",
       "Es increíble pensar que un solo libro médico escrito por Ibn Sina haya dictado la salud en Europa durante más de medio milenio. ¿Te imaginabas que el padre de la medicina moderna había dejado un legado tan imponente en Occidente? 📚",
@@ -2816,7 +2811,8 @@
       "Me vuela la cabeza pensar que Ibn Sahl ya estaba calculando las leyes de la luz y la refracción siglos antes de que se inventaran los telescopios modernos. ¿Sabías que su trabajo sentó las bases para la óptica tal como la conocemos hoy? 💡",
       "Me vuela la cabeza pensar que la palabra \"álgebra\" y hasta la misma palabra \"algoritmo\" nacieron del genio de Al-Juarismi hace más de mil años en la Casa de la Sabiduría. ¿Te imaginabas que usamos su nombre y sus métodos matemáticos todos los días sin darnos cuenta? 📐",
       "Me vuela la cabeza imaginar a Ulugh Beg midiendo el cielo de Samarcanda con instrumentos gigantescos y precisión matemática hace siglos. ¿Te imaginabas que un gobernante pudiera llegar a ser un astrónomo de ese nivel? 🔭",
-      "Me parece fascinante cómo estos hermanos diseñaban autómatas y fuentes mágicas hace más de mil años usando solo pura ingeniería mecánica e ingenio. ¿Cuál de sus inventos curiosos te hubiera gustado ver funcionando en persona? ⚙️"
+      "Me parece fascinante cómo estos hermanos diseñaban autómatas y fuentes mágicas hace más de mil años usando solo pura ingeniería mecánica e ingenio. ¿Cuál de sus inventos curiosos te hubiera gustado ver funcionando en persona? ⚙️",
+      "Me vuela la cabeza pensar cómo Ibn al-Haytham se encerró a estudiar el comportamiento de la luz en una habitación oscura de El Cairo, sentando las bases del método científico que usamos hoy. ¿Sabías que fue él quien demostró por primera vez que los ojos no emiten rayos, sino que captan la luz que reflejan los objetos? 💡"
     ],
     "en": [
       "It blows my mind how Al-Biruni calculated the radius of the entire Earth using just a mountain view and some clever geometry. Have you ever looked out from a high peak and tried to picture the sheer scale of the world beneath you? 🌄",
@@ -2855,7 +2851,6 @@
       "Es ist echt beeindruckend, wie Ibn al-Haytham damals in Kairo mit seinen Lichtexperimenten die wissenschaftliche Methode komplett revolutioniert hat. Hättet ihr gedacht, dass die Grundlagen unserer heutigen Fotografie und Optik ihren Ursprung in diesen historischen Experimenten im alten Ägypten haben? 💡"
     ],
     "ja": [
-      "中世の東洋から生まれた『医学典範』が、いかにして西洋の医療の礎となったのかを知ると、先人たちの知性の深さに驚かされますよね。皆さんは、日々の健康を守るために昔から大切にされている習慣などはありますか？✨",
       "中世の東洋で編まれた『医学典範』が西洋医学の土台になったという歴史には、先人たちの豊かな探究心が感じられて本当に興味深いですよね。皆さんは、現代まで受け継がれている昔からの知恵や健康法で、普段から意識して取り入れているものは何かありますか？🌿",
       "中世の東洋で生まれた『医学典範』が、いこうにして西洋医学全体の礎となったのかを知ると、知識を求める先人たちの真摯な姿勢に胸を打たれますね。皆さんは、日々の生活の中で大切にしている健康の知恵や習慣は何かありますか？🌿",
       "ローマとイスラムの文化がひとつの橋で美しく調和している姿を見ていると、時を超えた建築のロマンを感じずにはいられませんよね。皆さんは、旅先で異なる歴史や文化が融合した風景に出会ったとき、特にどんなところに惹かれますか？🏛️",
@@ -2864,7 +2859,8 @@
       "私たちが何気なく使っている「アルゴリズム」という言葉の由来が、千年以上前の偉大な数学者にあるなんてロマンを感じますよね。皆さんは、日常の中で使っている言葉のルーツに驚いた経験はありますか？📐",
       "何百年も昔にサマルカンドの王様が星の動きをこれほど正確に測っていたなんて、ロマンを感じずにはいられませんよね。皆さんは、夜空を見上げて思わず時間を忘れてしまったような美しい星空の思い出はありますか？✨",
       "何百年も昔にバヌ・ムースァ兄弟が設計図なしであんな複雑な自動人形を作っていたなんて、当時の人たちの発想力には本当に驚かされますよね。皆さんは、昔の人の知恵や技術で「現代でも通用するすごいな」と感じるものはありますか？⚙️",
-      "暗闇の中で光の正体を突き止めようとしたアル・ハイサムの執念には、本当に頭が下がりますよね。皆さんは、何か一つのことにトコトン没頭して真実を見つけ出そうとした経験はありますか？💡"
+      "暗闇の中で光の正体を突き止めようとしたアル・ハイサムの執念には、本当に頭が下がりますよね。皆さんは、何か一つのことにトコトン没頭して真実を見つけ出そうとした経験はありますか？💡",
+      "最初はただの質素な泥壁だった場所が、時代を超えて世界中の人を見守る聖域になっていく過程には、言葉にしがたい重みを感じますよね。皆さんは、長い歴史の中で大切に守り継がれてきた場所で、実際に訪れてみたいと感じる特別な場所はありますか？🕌"
     ],
     "ko": [
       "이븐 시나가 남긴 방대한 지혜가 수백 년 동안 전혀 다른 문화권의 의학까지 이끌었다는 게 새삼 참 대단하게 느껴지더라고요. 여러분은 평소에 시대를 뛰어넘어 큰 울림을 주는 선조들의 지혜를 어디서 주로 발견하시나요? 🌿",
@@ -2880,15 +2876,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "ibn-haytham-optics-cairo",
-      "title": "Ibn al-Haytham y los fundamentos de la óptica moderna",
-      "youtube_video_id": "Z7NjOZwU6Ig",
-      "youtube_publish_at": "2026-12-26T01:00:00+00:00",
-      "facebook_video_id": "1170730659216615",
-      "facebook_publish_at": "2026-12-26T01:00:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "the-green-dome-and-prophetic-sanctuary",
@@ -2933,15 +2920,6 @@
       "youtube_publish_at": "2026-12-26T08:00:00+00:00",
       "facebook_video_id": "1190953693867538",
       "facebook_publish_at": "2026-12-26T08:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "the-green-dome-and-prophetic-sanctuary",
-      "title": "預言者のモスクの歴史的変遷：謙虚な泥壁から世界的な聖域へ",
-      "youtube_video_id": "UxM4wJDmBC4",
-      "youtube_publish_at": "2026-12-26T01:00:00+00:00",
-      "facebook_video_id": "29561221956867181",
-      "facebook_publish_at": "2026-12-26T01:00:00+00:00"
     },
     {
       "language_code": "ko",
