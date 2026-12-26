@@ -142,6 +142,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "medium",
       "created_at": "2026-12-26T04:32:20.091675+00:00"
+    },
+    {
+      "topic_key": "the-green-dome-history",
+      "topic_title": "The Historic Evolution of the Green Dome of Medina",
+      "category": "Historic Architecture",
+      "video_mode": "short",
+      "created_at": "2026-12-26T20:32:18.858331+00:00"
     }
   ],
   "used_media_ids": [
@@ -720,6 +727,12 @@
       "media_id": "9274767",
       "query": "islamic architecture dome architecture",
       "used_at": "2026-12-25T20:32:17.267615+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "10316236",
+      "query": "white dome architecture minimalist architecture",
+      "used_at": "2026-12-26T20:32:31.311388+00:00"
     }
   ],
   "videos": [
@@ -2711,6 +2724,125 @@
       "facebook_publish_at": "2026-12-26T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-26T05:41:54.744821+00:00"
+    },
+    {
+      "run_id": "20261226_203211_d709b1",
+      "topic_key": "the-green-dome-history",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "A Fascinante Evolução da Cúpula Verde de Medina",
+      "duration_sec": 56.664,
+      "youtube_video_id": "Kwcmv7dwbtY",
+      "youtube_url": "https://www.youtube.com/shorts/Kwcmv7dwbtY",
+      "youtube_publish_at": "2026-12-27T11:30:00+00:00",
+      "facebook_video_id": "1225086603417063",
+      "facebook_url": "https://www.facebook.com/reel/1225086603417063",
+      "facebook_publish_at": "2026-12-27T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T20:38:17.002456+00:00"
+    },
+    {
+      "run_id": "20261226_203211_d709b1",
+      "topic_key": "the-green-dome-history",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "La verdadera historia detrás de la Cúpula Verde de Medina",
+      "duration_sec": 59.136,
+      "youtube_video_id": "WQafCuhfapA",
+      "youtube_url": "https://www.youtube.com/shorts/WQafCuhfapA",
+      "youtube_publish_at": "2026-12-27T14:30:00+00:00",
+      "facebook_video_id": "1216089604421917",
+      "facebook_url": "https://www.facebook.com/reel/1216089604421917",
+      "facebook_publish_at": "2026-12-27T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T20:38:17.144506+00:00"
+    },
+    {
+      "run_id": "20261226_203211_d709b1",
+      "topic_key": "the-green-dome-history",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "L'Histoire Secrète du Dôme Vert de Médine",
+      "duration_sec": 53.04,
+      "youtube_video_id": "44FwxhbQpjo",
+      "youtube_url": "https://www.youtube.com/shorts/44FwxhbQpjo",
+      "youtube_publish_at": "2026-12-27T08:30:00+00:00",
+      "facebook_video_id": "2425015504924271",
+      "facebook_url": "https://www.facebook.com/reel/2425015504924271",
+      "facebook_publish_at": "2026-12-27T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T20:44:12.359945+00:00"
+    },
+    {
+      "run_id": "20261226_203211_d709b1",
+      "topic_key": "the-green-dome-history",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Die historische Evolution der Grünen Kuppel von Medina",
+      "duration_sec": 57.912,
+      "youtube_video_id": "Hjnu6AW5e5Y",
+      "youtube_url": "https://www.youtube.com/shorts/Hjnu6AW5e5Y",
+      "youtube_publish_at": "2026-12-27T08:00:00+00:00",
+      "facebook_video_id": "1502735882040452",
+      "facebook_url": "https://www.facebook.com/reel/1502735882040452",
+      "facebook_publish_at": "2026-12-27T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T20:45:35.337119+00:00"
+    },
+    {
+      "run_id": "20261226_203211_d709b1",
+      "topic_key": "the-green-dome-history",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "How Medina’s Iconic Green Dome Evolved Over Centuries",
+      "duration_sec": 55.704,
+      "youtube_video_id": "Uw_jZUwuMjw",
+      "youtube_url": "https://www.youtube.com/shorts/Uw_jZUwuMjw",
+      "youtube_publish_at": "2026-12-27T14:00:00+00:00",
+      "facebook_video_id": "42290187953913230",
+      "facebook_url": "https://www.facebook.com/reel/42290187953913230",
+      "facebook_publish_at": "2026-12-27T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T20:46:28.267949+00:00"
+    },
+    {
+      "run_id": "20261226_203211_d709b1",
+      "topic_key": "the-green-dome-history",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "聖都メディーナの象徴：緑のドームがたどった驚異の歴史的変遷",
+      "duration_sec": 68.352,
+      "youtube_video_id": "rDrXyDhPPnE",
+      "youtube_url": "https://www.youtube.com/shorts/rDrXyDhPPnE",
+      "youtube_publish_at": "2026-12-27T01:00:00+00:00",
+      "facebook_video_id": "3095106590841774",
+      "facebook_url": "https://www.facebook.com/reel/3095106590841774",
+      "facebook_publish_at": "2026-12-27T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T20:50:35.954940+00:00"
+    },
+    {
+      "run_id": "20261226_203211_d709b1",
+      "topic_key": "the-green-dome-history",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "수백 년 동안 돔이 없었다? 메디나 녹색 돔의 놀라운 역사",
+      "duration_sec": 70.464,
+      "youtube_video_id": "kOhvX8zmisI",
+      "youtube_url": "https://www.youtube.com/shorts/kOhvX8zmisI",
+      "youtube_publish_at": "2026-12-27T01:30:00+00:00",
+      "facebook_video_id": "1896265311563965",
+      "facebook_url": "https://www.facebook.com/reel/1896265311563965",
+      "facebook_publish_at": "2026-12-27T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T20:51:13.723779+00:00"
     }
   ],
   "job_locks": {},
@@ -2994,6 +3126,14 @@
       "message": "Generated topic: Al-Zarqali and the Universal Astrolabe of Toledo",
       "metadata": {},
       "created_at": "2026-12-26T04:32:20.294324+00:00"
+    },
+    {
+      "run_id": "20261226_203211_d709b1",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: The Historic Evolution of the Green Dome of Medina",
+      "metadata": {},
+      "created_at": "2026-12-26T20:32:19.595855+00:00"
     }
   ],
   "first_commented_records": {
@@ -3173,6 +3313,69 @@
       "youtube_publish_at": "2026-12-27T00:30:00+00:00",
       "facebook_video_id": "2470507740351760",
       "facebook_publish_at": "2026-12-27T00:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "the-green-dome-history",
+      "title": "A Fascinante Evolução da Cúpula Verde de Medina",
+      "youtube_video_id": "Kwcmv7dwbtY",
+      "youtube_publish_at": "2026-12-27T11:30:00+00:00",
+      "facebook_video_id": "1225086603417063",
+      "facebook_publish_at": "2026-12-27T11:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "the-green-dome-history",
+      "title": "La verdadera historia detrás de la Cúpula Verde de Medina",
+      "youtube_video_id": "WQafCuhfapA",
+      "youtube_publish_at": "2026-12-27T14:30:00+00:00",
+      "facebook_video_id": "1216089604421917",
+      "facebook_publish_at": "2026-12-27T14:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "the-green-dome-history",
+      "title": "L'Histoire Secrète du Dôme Vert de Médine",
+      "youtube_video_id": "44FwxhbQpjo",
+      "youtube_publish_at": "2026-12-27T08:30:00+00:00",
+      "facebook_video_id": "2425015504924271",
+      "facebook_publish_at": "2026-12-27T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "the-green-dome-history",
+      "title": "Die historische Evolution der Grünen Kuppel von Medina",
+      "youtube_video_id": "Hjnu6AW5e5Y",
+      "youtube_publish_at": "2026-12-27T08:00:00+00:00",
+      "facebook_video_id": "1502735882040452",
+      "facebook_publish_at": "2026-12-27T08:00:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "the-green-dome-history",
+      "title": "How Medina’s Iconic Green Dome Evolved Over Centuries",
+      "youtube_video_id": "Uw_jZUwuMjw",
+      "youtube_publish_at": "2026-12-27T14:00:00+00:00",
+      "facebook_video_id": "42290187953913230",
+      "facebook_publish_at": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "the-green-dome-history",
+      "title": "聖都メディーナの象徴：緑のドームがたどった驚異の歴史的変遷",
+      "youtube_video_id": "rDrXyDhPPnE",
+      "youtube_publish_at": "2026-12-27T01:00:00+00:00",
+      "facebook_video_id": "3095106590841774",
+      "facebook_publish_at": "2026-12-27T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "the-green-dome-history",
+      "title": "수백 년 동안 돔이 없었다? 메디나 녹색 돔의 놀라운 역사",
+      "youtube_video_id": "kOhvX8zmisI",
+      "youtube_publish_at": "2026-12-27T01:30:00+00:00",
+      "facebook_video_id": "1896265311563965",
+      "facebook_publish_at": "2026-12-27T01:30:00+00:00"
     }
   ]
 }
