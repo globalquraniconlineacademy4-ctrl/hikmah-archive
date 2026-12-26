@@ -135,6 +135,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-26T01:32:07.436514+00:00"
+    },
+    {
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "topic_title": "Al-Zarqali and the Universal Astrolabe of Toledo",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "medium",
+      "created_at": "2026-12-26T04:32:20.091675+00:00"
     }
   ],
   "used_media_ids": [
@@ -2585,6 +2592,125 @@
       "facebook_publish_at": "2026-12-26T06:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-26T01:57:56.278883+00:00"
+    },
+    {
+      "run_id": "20261226_043200_2d4c33",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Zارقالی y el Astrolabio Universal de Toledo",
+      "duration_sec": 687.048,
+      "youtube_video_id": "mN1zdglD1QU",
+      "youtube_url": "https://www.youtube.com/watch?v=mN1zdglD1QU",
+      "youtube_publish_at": "2026-12-27T01:00:00+00:00",
+      "facebook_video_id": "1532385458813201",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/1532385458813201",
+      "facebook_publish_at": "2026-12-27T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T04:53:33.778031+00:00"
+    },
+    {
+      "run_id": "20261226_043200_2d4c33",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Zarqali e o Astrolábio Universal de Toledo",
+      "duration_sec": 699.912,
+      "youtube_video_id": "7sQOKlicVXw",
+      "youtube_url": "https://www.youtube.com/watch?v=7sQOKlicVXw",
+      "youtube_publish_at": "2026-12-26T22:30:00+00:00",
+      "facebook_video_id": "1029675376369019",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/1029675376369019",
+      "facebook_publish_at": "2026-12-26T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T04:55:31.981037+00:00"
+    },
+    {
+      "run_id": "20261226_043200_2d4c33",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Zarqali et l'astrolabe universel de Tolède",
+      "duration_sec": 645.84,
+      "youtube_video_id": "0p12Hi85bGI",
+      "youtube_url": "https://www.youtube.com/watch?v=0p12Hi85bGI",
+      "youtube_publish_at": "2026-12-26T19:00:00+00:00",
+      "facebook_video_id": "2618818241964501",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/2618818241964501",
+      "facebook_publish_at": "2026-12-26T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T05:08:45.106530+00:00"
+    },
+    {
+      "run_id": "20261226_043200_2d4c33",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Zarqali und das universelle Astrolabium von Toledo",
+      "duration_sec": 668.928,
+      "youtube_video_id": "BjYFt4F3tms",
+      "youtube_url": "https://www.youtube.com/watch?v=BjYFt4F3tms",
+      "youtube_publish_at": "2026-12-26T18:30:00+00:00",
+      "facebook_video_id": "1462693932278264",
+      "facebook_url": "https://www.facebook.com/1430916140114831/videos/1462693932278264",
+      "facebook_publish_at": "2026-12-26T18:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T05:18:49.345242+00:00"
+    },
+    {
+      "run_id": "20261226_043200_2d4c33",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Zarqali & The Universal Astrolabe: Masterpiece of Al-Andalus",
+      "duration_sec": 658.368,
+      "youtube_video_id": "YhtSyo4vIUI",
+      "youtube_url": "https://www.youtube.com/watch?v=YhtSyo4vIUI",
+      "youtube_publish_at": "2026-12-27T00:30:00+00:00",
+      "facebook_video_id": "2470507740351760",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/2470507740351760",
+      "facebook_publish_at": "2026-12-27T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T05:33:03.557285+00:00"
+    },
+    {
+      "run_id": "20261226_043200_2d4c33",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "トレドの天才天文学者アル・ザルカリ：イスラム黄金時代がもたらした世界初の万能アストロラーベ",
+      "duration_sec": 673.296,
+      "youtube_video_id": "4ghFwGwOxp4",
+      "youtube_url": "https://www.youtube.com/watch?v=4ghFwGwOxp4",
+      "youtube_publish_at": "2026-12-26T11:00:00+00:00",
+      "facebook_video_id": "2380681676098899",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/2380681676098899",
+      "facebook_publish_at": "2026-12-26T11:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T05:36:30.752858+00:00"
+    },
+    {
+      "run_id": "20261226_043200_2d4c33",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "지평선을 넘어서는 천체 혁명: 알 자르칼리와 만능 아스트롤라베",
+      "duration_sec": 677.4,
+      "youtube_video_id": "8NxqAQHDPrs",
+      "youtube_url": "https://www.youtube.com/watch?v=8NxqAQHDPrs",
+      "youtube_publish_at": "2026-12-26T11:30:00+00:00",
+      "facebook_video_id": "1199880599232831",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1199880599232831",
+      "facebook_publish_at": "2026-12-26T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-26T05:41:54.744821+00:00"
     }
   ],
   "job_locks": {},
@@ -2860,6 +2986,14 @@
       "message": "Generated topic: Abbas ibn Firnas and the Dawn of Aviation",
       "metadata": {},
       "created_at": "2026-12-26T01:32:07.870692+00:00"
+    },
+    {
+      "run_id": "20261226_043200_2d4c33",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Zarqali and the Universal Astrolabe of Toledo",
+      "metadata": {},
+      "created_at": "2026-12-26T04:32:20.294324+00:00"
     }
   ],
   "first_commented_records": {
@@ -3053,6 +3187,69 @@
       "youtube_publish_at": "2026-12-26T08:00:00+00:00",
       "facebook_video_id": "1190953693867538",
       "facebook_publish_at": "2026-12-26T08:00:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "title": "Al-Zارقالی y el Astrolabio Universal de Toledo",
+      "youtube_video_id": "mN1zdglD1QU",
+      "youtube_publish_at": "2026-12-27T01:00:00+00:00",
+      "facebook_video_id": "1532385458813201",
+      "facebook_publish_at": "2026-12-27T01:00:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "title": "Al-Zarqali e o Astrolábio Universal de Toledo",
+      "youtube_video_id": "7sQOKlicVXw",
+      "youtube_publish_at": "2026-12-26T22:30:00+00:00",
+      "facebook_video_id": "1029675376369019",
+      "facebook_publish_at": "2026-12-26T22:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "title": "Al-Zarqali et l'astrolabe universel de Tolède",
+      "youtube_video_id": "0p12Hi85bGI",
+      "youtube_publish_at": "2026-12-26T19:00:00+00:00",
+      "facebook_video_id": "2618818241964501",
+      "facebook_publish_at": "2026-12-26T19:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "title": "Al-Zarqali und das universelle Astrolabium von Toledo",
+      "youtube_video_id": "BjYFt4F3tms",
+      "youtube_publish_at": "2026-12-26T18:30:00+00:00",
+      "facebook_video_id": "1462693932278264",
+      "facebook_publish_at": "2026-12-26T18:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "title": "Al-Zarqali & The Universal Astrolabe: Masterpiece of Al-Andalus",
+      "youtube_video_id": "YhtSyo4vIUI",
+      "youtube_publish_at": "2026-12-27T00:30:00+00:00",
+      "facebook_video_id": "2470507740351760",
+      "facebook_publish_at": "2026-12-27T00:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "title": "トレドの天才天文学者アル・ザルカリ：イスラム黄金時代がもたらした世界初の万能アストロラーベ",
+      "youtube_video_id": "4ghFwGwOxp4",
+      "youtube_publish_at": "2026-12-26T11:00:00+00:00",
+      "facebook_video_id": "2380681676098899",
+      "facebook_publish_at": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-zarqali-universal-astrolabe",
+      "title": "지평선을 넘어서는 천체 혁명: 알 자르칼리와 만능 아스트롤라베",
+      "youtube_video_id": "8NxqAQHDPrs",
+      "youtube_publish_at": "2026-12-26T11:30:00+00:00",
+      "facebook_video_id": "1199880599232831",
+      "facebook_publish_at": "2026-12-26T11:30:00+00:00"
     }
   ]
 }
