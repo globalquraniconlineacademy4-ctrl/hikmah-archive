@@ -149,6 +149,13 @@
       "category": "Historic Architecture",
       "video_mode": "short",
       "created_at": "2026-12-26T20:32:18.858331+00:00"
+    },
+    {
+      "topic_key": "al-kashi-arithmetic-key",
+      "topic_title": "Jamshid al-Kashi and the Key of Arithmetic",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-27T01:32:29.805678+00:00"
     }
   ],
   "used_media_ids": [
@@ -733,6 +740,78 @@
       "media_id": "10316236",
       "query": "white dome architecture minimalist architecture",
       "used_at": "2026-12-26T20:32:31.311388+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4010759",
+      "query": "ancient manuscript arabic architecture",
+      "used_at": "2026-12-27T01:32:31.109916+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4372221",
+      "query": "islamic architecture tower architecture",
+      "used_at": "2026-12-27T01:32:31.869143+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1867381",
+      "query": "old book leather architecture",
+      "used_at": "2026-12-27T01:32:32.389162+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7357268",
+      "query": "geometric tile islam architecture",
+      "used_at": "2026-12-27T01:32:33.208666+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6807690",
+      "query": "brass astrolabe architecture",
+      "used_at": "2026-12-27T01:32:33.727942+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4780852",
+      "query": "reflecting pool architecture architecture",
+      "used_at": "2026-12-27T01:32:34.500916+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "458368",
+      "query": "dome ceiling architecture architecture",
+      "used_at": "2026-12-27T01:32:35.071474+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7629245",
+      "query": "starry night desert architecture",
+      "used_at": "2026-12-27T01:32:35.666336+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5426581",
+      "query": "stone archway corridor architecture",
+      "used_at": "2026-12-27T01:32:36.516564+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "3167221",
+      "query": "mosque courtyard dawn architecture",
+      "used_at": "2026-12-27T01:32:37.294895+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4989538",
+      "query": "ancient mathematics manuscript architecture",
+      "used_at": "2026-12-27T01:32:37.839993+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "10022821",
+      "query": "islamic architecture dome architecture",
+      "used_at": "2026-12-27T01:32:38.369692+00:00"
     }
   ],
   "videos": [
@@ -2843,6 +2922,125 @@
       "facebook_publish_at": "2026-12-27T01:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-26T20:51:13.723779+00:00"
+    },
+    {
+      "run_id": "20261227_013225_a0d209",
+      "topic_key": "al-kashi-arithmetic-key",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Yamshid al-Kashi y la Llave de la Aritmética",
+      "duration_sec": 62.76,
+      "youtube_video_id": "eX28mKfuRpo",
+      "youtube_url": "https://www.youtube.com/shorts/eX28mKfuRpo",
+      "youtube_publish_at": "2026-12-27T19:30:00+00:00",
+      "facebook_video_id": "3126763837662081",
+      "facebook_url": "https://www.facebook.com/reel/3126763837662081",
+      "facebook_publish_at": "2026-12-27T19:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T01:39:23.533972+00:00"
+    },
+    {
+      "run_id": "20261227_013225_a0d209",
+      "topic_key": "al-kashi-arithmetic-key",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Jamshid al-Kashi e a Chave da Aritmética",
+      "duration_sec": 62.976,
+      "youtube_video_id": "C-Q5md23IZE",
+      "youtube_url": "https://www.youtube.com/shorts/C-Q5md23IZE",
+      "youtube_publish_at": "2026-12-27T16:30:00+00:00",
+      "facebook_video_id": "1197926969359598",
+      "facebook_url": "https://www.facebook.com/reel/1197926969359598",
+      "facebook_publish_at": "2026-12-27T16:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T01:39:43.530314+00:00"
+    },
+    {
+      "run_id": "20261227_013225_a0d209",
+      "topic_key": "al-kashi-arithmetic-key",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "The Mathematical Genius of Jamshid al-Kashi",
+      "duration_sec": 61.368,
+      "youtube_video_id": "PSaFwj5Fsz0",
+      "youtube_url": "https://www.youtube.com/shorts/PSaFwj5Fsz0",
+      "youtube_publish_at": "2026-12-27T19:00:00+00:00",
+      "facebook_video_id": "1010856961744065",
+      "facebook_url": "https://www.facebook.com/reel/1010856961744065",
+      "facebook_publish_at": "2026-12-27T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T01:42:51.741729+00:00"
+    },
+    {
+      "run_id": "20261227_013225_a0d209",
+      "topic_key": "al-kashi-arithmetic-key",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Jamshid al-Kashi et la Clé de l'Arithmétique",
+      "duration_sec": 56.856,
+      "youtube_video_id": "RV48efGjApI",
+      "youtube_url": "https://www.youtube.com/shorts/RV48efGjApI",
+      "youtube_publish_at": "2026-12-27T13:30:00+00:00",
+      "facebook_video_id": "1187648880855163",
+      "facebook_url": "https://www.facebook.com/reel/1187648880855163",
+      "facebook_publish_at": "2026-12-27T13:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T01:46:34.373783+00:00"
+    },
+    {
+      "run_id": "20261227_013225_a0d209",
+      "topic_key": "al-kashi-arithmetic-key",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Jamshid al-Kashi und der Schlüssel der Arithmetik",
+      "duration_sec": 65.712,
+      "youtube_video_id": "RkLaUkhbWdc",
+      "youtube_url": "https://www.youtube.com/shorts/RkLaUkhbWdc",
+      "youtube_publish_at": "2026-12-27T13:00:00+00:00",
+      "facebook_video_id": "1242462074819232",
+      "facebook_url": "https://www.facebook.com/reel/1242462074819232",
+      "facebook_publish_at": "2026-12-27T13:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T01:48:00.213683+00:00"
+    },
+    {
+      "run_id": "20261227_013225_a0d209",
+      "topic_key": "al-kashi-arithmetic-key",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "ジャムシード・アル＝カーシと計算の鍵：円周率の謎を解いた天才数学者",
+      "duration_sec": 73.872,
+      "youtube_video_id": "zCXIehAO1gg",
+      "youtube_url": "https://www.youtube.com/shorts/zCXIehAO1gg",
+      "youtube_publish_at": "2026-12-27T06:00:00+00:00",
+      "facebook_video_id": "1837688710823695",
+      "facebook_url": "https://www.facebook.com/reel/1837688710823695",
+      "facebook_publish_at": "2026-12-27T06:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T01:50:46.808696+00:00"
+    },
+    {
+      "run_id": "20261227_013225_a0d209",
+      "topic_key": "al-kashi-arithmetic-key",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "현대 계산기 이전, 우주의 무한한 정밀함을 계산했던 천재 수학자 자무시 알카시",
+      "duration_sec": 77.256,
+      "youtube_video_id": "djFYopzY-qA",
+      "youtube_url": "https://www.youtube.com/shorts/djFYopzY-qA",
+      "youtube_publish_at": "2026-12-27T06:30:00+00:00",
+      "facebook_video_id": "1925635928426388",
+      "facebook_url": "https://www.facebook.com/reel/1925635928426388",
+      "facebook_publish_at": "2026-12-27T06:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T01:52:15.048491+00:00"
     }
   ],
   "job_locks": {},
@@ -3134,6 +3332,14 @@
       "message": "Generated topic: The Historic Evolution of the Green Dome of Medina",
       "metadata": {},
       "created_at": "2026-12-26T20:32:19.595855+00:00"
+    },
+    {
+      "run_id": "20261227_013225_a0d209",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Jamshid al-Kashi and the Key of Arithmetic",
+      "metadata": {},
+      "created_at": "2026-12-27T01:32:30.210262+00:00"
     }
   ],
   "first_commented_records": {
@@ -3343,6 +3549,69 @@
       "youtube_publish_at": "2026-12-27T01:30:00+00:00",
       "facebook_video_id": "1896265311563965",
       "facebook_publish_at": "2026-12-27T01:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-kashi-arithmetic-key",
+      "title": "Yamshid al-Kashi y la Llave de la Aritmética",
+      "youtube_video_id": "eX28mKfuRpo",
+      "youtube_publish_at": "2026-12-27T19:30:00+00:00",
+      "facebook_video_id": "3126763837662081",
+      "facebook_publish_at": "2026-12-27T19:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-kashi-arithmetic-key",
+      "title": "Jamshid al-Kashi e a Chave da Aritmética",
+      "youtube_video_id": "C-Q5md23IZE",
+      "youtube_publish_at": "2026-12-27T16:30:00+00:00",
+      "facebook_video_id": "1197926969359598",
+      "facebook_publish_at": "2026-12-27T16:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-kashi-arithmetic-key",
+      "title": "The Mathematical Genius of Jamshid al-Kashi",
+      "youtube_video_id": "PSaFwj5Fsz0",
+      "youtube_publish_at": "2026-12-27T19:00:00+00:00",
+      "facebook_video_id": "1010856961744065",
+      "facebook_publish_at": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-kashi-arithmetic-key",
+      "title": "Jamshid al-Kashi et la Clé de l'Arithmétique",
+      "youtube_video_id": "RV48efGjApI",
+      "youtube_publish_at": "2026-12-27T13:30:00+00:00",
+      "facebook_video_id": "1187648880855163",
+      "facebook_publish_at": "2026-12-27T13:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-kashi-arithmetic-key",
+      "title": "Jamshid al-Kashi und der Schlüssel der Arithmetik",
+      "youtube_video_id": "RkLaUkhbWdc",
+      "youtube_publish_at": "2026-12-27T13:00:00+00:00",
+      "facebook_video_id": "1242462074819232",
+      "facebook_publish_at": "2026-12-27T13:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-kashi-arithmetic-key",
+      "title": "ジャムシード・アル＝カーシと計算の鍵：円周率の謎を解いた天才数学者",
+      "youtube_video_id": "zCXIehAO1gg",
+      "youtube_publish_at": "2026-12-27T06:00:00+00:00",
+      "facebook_video_id": "1837688710823695",
+      "facebook_publish_at": "2026-12-27T06:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-kashi-arithmetic-key",
+      "title": "현대 계산기 이전, 우주의 무한한 정밀함을 계산했던 천재 수학자 자무시 알카시",
+      "youtube_video_id": "djFYopzY-qA",
+      "youtube_publish_at": "2026-12-27T06:30:00+00:00",
+      "facebook_video_id": "1925635928426388",
+      "facebook_publish_at": "2026-12-27T06:30:00+00:00"
     }
   ]
 }

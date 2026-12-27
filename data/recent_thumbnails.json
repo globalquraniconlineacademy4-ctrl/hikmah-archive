@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-23T20:32:23.716885+00:00",
-      "bg_hash": "46fdb0b7df705e80046be2f081a1f266",
-      "prompt": "A single grand stone arch bridge over a calm river at golden dawn, intricate masonry, Dark Navy Blue shadows and Antique Gold highlights, no people, no animals, no text",
-      "headlines": [
-        "Pedras de Al-Andalus",
-        "Piedras de Al-Ándalus",
-        "Bridging Two Empires",
-        "Pierres d'Al-Andalus",
-        "Steine von Al-Andalus",
-        "アンダルシアの石橋",
-        "안달루시아의 돌"
-      ]
-    },
-    {
       "ts": "2026-12-24T01:32:13.711141+00:00",
       "bg_hash": "3d1f660c8123eab6f004a0d9fc6f98bd",
       "prompt": "A single polished glass lens resting on an open ancient Arabic manuscript under a shaft of morning light, Dark Navy Blue and Antique Gold, no people, no animals, no text",
@@ -138,6 +124,20 @@
         "It Wasn't Always Green",
         "聖なるエメラルド",
         "신비로운 에메랄드빛"
+      ]
+    },
+    {
+      "ts": "2026-12-27T01:32:38.785529+00:00",
+      "bg_hash": "4ffd01cc228d7c114168f08cdf298889",
+      "prompt": "An open ancient Arabic mathematics manuscript with intricate geometric marginalia illuminated by warm candle amber, Dark Navy Blue background, no people, no animals",
+      "headlines": [
+        "El Genio Matemático",
+        "O Gênio da Aritmética",
+        "Master of Numbers",
+        "Le Génie Oublié",
+        "Schlüssel der Arithmetik",
+        "計算の鍵",
+        "산술의 열쇠"
       ]
     }
   ]
