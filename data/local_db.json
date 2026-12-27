@@ -3539,7 +3539,11 @@
     "fb:2470507740351760": "2026-12-27T00:32:45.218716+00:00",
     "fb:1532385458813201": "2026-12-27T01:02:46.164234+00:00",
     "fb:3095106590841774": "2026-12-27T01:02:46.164234+00:00",
-    "fb:1896265311563965": "2026-12-27T02:02:56.077099+00:00"
+    "fb:1896265311563965": "2026-12-27T02:02:56.077099+00:00",
+    "fb:2425015504924271": "2026-12-27T09:02:43.867299+00:00",
+    "fb:1502735882040452": "2026-12-27T09:02:43.867299+00:00",
+    "fb:1837688710823695": "2026-12-27T09:02:43.867299+00:00",
+    "fb:1925635928426388": "2026-12-27T09:02:43.867299+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -3579,7 +3583,6 @@
       "It’s fascinating how Al-Zarqali managed to design an astrolabe that worked for any latitude, long before modern GPS made navigation effortless. Have you ever tried using an old-school map or compass to find your way without relying on a phone? 🧭"
     ],
     "fr": [
-      "C'est fascinant de voir comment Ibn Sina a structuré toute une science de la santé en insistant sur la quarantaine et l'observation clinique dès le XIe siècle. Est-ce qu'il y a un remède ou une intuition médicale de sa part qui vous a le plus surpris en visionnant la vidéo ? 🌿",
       "Franchement, traverser ce pont de Cordoue, c'est un peu marcher sur les traces d'un génie architectural qui liait l'utile au beau avec une maîtrise incroyable. Est-ce qu'il y a un détail dans cette fusion entre héritage romain et islamique qui vous a le plus marqué dans la vidéo ? 🌉",
       "C'est fascinant de voir comment Ibn Sahl a formalisé la loi de la réfraction bien avant Descartes, rien qu'en étudiant la géométrie des miroirs ardents. Est-ce que vous saviez que ses travaux sur les lentilles avaient ouvert la voie à toute l'optique moderne ? 🔭",
       "Franchement, poser les bases de l'algèbre et donner son nom aux algorithmes à partir de simples calculs de succession, c'est vertigineux. Est-ce que vous imaginiez que nos outils numériques modernes trouvaient en partie leurs racines dans ces textes du IXe siècle ? 📐",
@@ -3588,10 +3591,10 @@
       "Franchement, enfermer la lumière dans une chambre noire au Caire pour démonter les anciennes théories de la vision, c'est du génie pur. Est-ce que vous saviez que ses expériences sur la réfraction allaient directement inspirer les plus grands physiciens des siècles plus tard ? 🕯️",
       "Franchement, voir ce modeste abri en troncs de palmier se transformer au fil des siècles en ce sanctuaire majestueux, c’est vraiment bouleversant. Est-ce qu'il y a une période de cette longue transformation qui vous a le plus touché en découvrant la vidéo ? 🕌",
       "Franchement, replonger dans les manuscrits oubliés de nos bibliothèques pour en ressortir ces trésors d'histoire, ça rappelle à quel point notre héritage est riche. Est-ce qu'il y a un détail ou une figure en particulier dans cette vidéo qui vous a surpris en l'découvrant ? 📜",
-      "Franchement, réussir à se passer de plusieurs plaques pour n'en garder qu'une seule universelle grâce à la géniale intuition d'Al-Zarqali à Tolède, c'est vraiment fascinant. Est-ce que vous saviez que cette astrolabe universel permettait de calculer l'heure et la position des astres peu importe l'endroit où l'on se trouvait sur Terre ? 🧭"
+      "Franchement, réussir à se passer de plusieurs plaques pour n'en garder qu'une seule universelle grâce à la géniale intuition d'Al-Zarqali à Tolède, c'est vraiment fascinant. Est-ce que vous saviez que cette astrolabe universel permettait de calculer l'heure et la position des astres peu importe l'endroit où l'on se trouvait sur Terre ? 🧭",
+      "Franchement, voir ce dôme qui surplombe aujourd'hui la tombe du Prophète (que la paix soit sur lui) porter autrefois cette couleur violette et blanche, ça surprend toujours. Est-ce que vous connaissiez l'histoire de ces différentes teintes avant qu'il ne devienne enfin vert ? 🌿"
     ],
     "de": [
-      "Es ist schon Wahnsinn, dass Ibn Sinas medizinisches Standardwerk in Europa jahrhundertelang als das absolute Fundament galt. Wusstet ihr, dass viele seiner Ansätze zur Quarantäne und klinischen Erprobung im Grunde schon den Weg für die moderne Medizin geebnet haben? 🩺",
       "Es ist schon faszinierend, wie diese Brücke in Córdoba jahrhundertelang antike römische Ingenieurskunst mit islamischer Baukunst verbunden und so viele Generationen getragen hat. Hättet ihr gedacht, dass dieses historische Bauwerk auch heute noch den Weg für uns so greifbar macht? 🌉",
       "Man vergisst oft, dass Ibn Sahl die Mathematik schon so lange vor Snellius genutzt hat, um zu zeigen, wie Lichtstrahlen im Winkel abknicken. Hättet ihr gedacht, dass die Physik des Brechungsgesetzes so tief in der islamischen Gelehrsamkeit verwurzelt ist? 📐",
       "Es ist faszinierend zu sehen, wie Al-Chwarizmi mit seinen Rechenmethoden im Haus der Weisheit den Grundstein für unsere heutigen Computer-Algorithmen gelegt hat. Habt ihr euch beim Schauen auch vorgestellt, wie er damals wohl auf die Idee kam, alltägliche Probleme in feste mathematische Schritte zu zerlegen? 📐",
@@ -3600,10 +3603,10 @@
       "Es ist echt beeindruckend, wie Ibn al-Haytham damals in Kairo mit seinen Lichtexperimenten die wissenschaftliche Methode komplett revolutioniert hat. Hättet ihr gedacht, dass die Grundlagen unserer heutigen Fotografie und Optik ihren Ursprung in diesen historischen Experimenten im alten Ägypten haben? 💡",
       "Es ist wirklich beeindruckend zu sehen, wie sich die Grabmoschee des Propheten über die Jahrhunderte von einer einfachen Hütte mit Palmdach zu diesem atemberaubenden architektonischen Meisterwerk mit der berühmten grünen Kuppel entwickelt hat. Hättet ihr gedacht, dass die ersten Erweiterungen damals noch so schlicht und aus einfachen Materialien gebaut waren? 🕌",
       "Es ist unglaublich spannend zu sehen, wie viele Fundstücke aus der islamischen Geschichte eigentlich noch viel zu unbekannt sind. Welcher historische Fakt aus dem Video war neu für euch? 📜",
-      "Es ist genial, wie Al-Zarqali mit dem universellen Astrolabium von Toledo ein Instrument entwickelt hat, das nicht mehr an einen bestimmten Breitengrad gebunden war. Hättet ihr gedacht, dass man schon im Mittelalter ohne feste Ortsangabe den Himmel so präzise berechnen konnte? 🧭"
+      "Es ist genial, wie Al-Zarqali mit dem universellen Astrolabium von Toledo ein Instrument entwickelt hat, das nicht mehr an einen bestimmten Breitengrad gebunden war. Hättet ihr gedacht, dass man schon im Mittelalter ohne feste Ortsangabe den Himmel so präzise berechnen konnte? 🧭",
+      "Es ist schon faszinierend zu wissen, dass die berühmte Grüne Kuppel über dem Grab des Propheten (ﷺ) ursprünglich gar nicht grün war, sondern jahrhundertelang weiß, blau und lila strahlte. Wusstet ihr eigentlich, wann sie zum ersten Mal in diesem charakteristischen Grün gestrichen wurde? 🌿"
     ],
     "ja": [
-      "デカルトより何百年も前に、イブン・サハルがすでに光の屈折の法則を見抜いていたなんて、数学と自然のロマンを感じますよね。皆さんは、教科書で習った歴史の「定説」が覆るような瞬間に出会ったとき、どんなふうに感じますか？✨",
       "私たちが普段何気なく使っている「アルゴリズム」という言葉の語源が、こんな昔の偉大な学者にあったなんて面白いですよね。皆さんは、日常の中で「これって誰が最初に考えたんだろう？」とふと気になった言葉や仕組みはありますか？📐",
       "私たちが何気なく使っている「アルゴリズム」という言葉の由来が、千年以上前の偉大な数学者にあるなんてロマンを感じますよね。皆さんは、日常の中で使っている言葉のルーツに驚いた経験はありますか？📐",
       "何百年も昔にサマルカンドの王様が星の動きをこれほど正確に測っていたなんて、ロマンを感じずにはいられませんよね。皆さんは、夜空を見上げて思わず時間を忘れてしまったような美しい星空の思い出はありますか？✨",
@@ -3612,10 +3615,10 @@
       "最初はただの質素な泥壁だった場所が、時代を超えて世界中の人を見守る聖域になっていく過程には、言葉にしがたい重みを感じますよね。皆さんは、長い歴史の中で大切に守り継がれてきた場所で、実際に訪れてみたいと感じる特別な場所はありますか？🕌",
       "イスラミック・ヒストリーのなかに眠る知恵の足跡をたどっていると、昔の人たちの探究心やものづくりにかける情熱には本当に驚かされますよね。皆さんは、歴史上の人物やエピソードの中で「一番ロマンを感じるな」と思うものはありますか？📜",
       "何枚もの複雑な盤を重ねる必要がない「万能」なアストロラーベをたった一人で発明してしまうなんて、アル・ザルカリの柔軟な発想には本当に脱帽させられますよね。皆さんは、これまでに「どうしてこんなすごいアイデアが思いついたんだろう」と感動した道具や仕組みに出会ったことはありますか？ astrolabe",
-      "最初は控えめな霊廟の一部だった場所が、時代を経てあの美しい「緑のドーム」へと姿を変えていく過程には、何とも言えない深い歴史のロマンを感じますよね。皆さんは、写真や映像を見て「いつか実際に訪れて、その空気を肌で感じてみたい」と心惹かれる特別な場所はありますか？🕌"
+      "最初は控えめな霊廟の一部だった場所が、時代を経てあの美しい「緑のドーム」へと姿を変えていく過程には、何とも言えない深い歴史のロマンを感じますよね。皆さんは、写真や映像を見て「いつか実際に訪れて、その空気を肌で感じてみたい」と心惹かれる特別な場所はありますか？🕌",
+      "手作業での計算が当たり前だった時代に、円周率を小数点以下桁まで正確に求めてしまったアル＝カーシの執念には、ただただ圧倒されますよね。皆さんは、気の遠くなるような細かい作業や研究に、コツコツと没頭してやり遂げた経験はありますか？🧮"
     ],
     "ko": [
-      "로마의 튼튼한 토대 위에 이슬람의 섬세한 아치가 더해져 수백 년을 버텨왔다는 게 새삼 참 경이롭더라고요. 여러분은 여행 중 우연히 마주친 서로 다른 문화의 조화가 가장 인상 깊었던 적이 있으신가요? 🌉",
       "유럽보다 훨씬 앞서 빛의 굴절 법칙을 찾아냈다는 사실이 새삼 참 신기하고 대단하게 느껴지더라고요. 여러분은 오늘 영상에서 이슬람 과학자들의 숨겨진 발견 중 어떤 부분이 가장 놀라우셨나요? 💡",
       "알고리즘이라는 단어의 유래가 이슬람 수학자 이름에서 시작됐다는 게 새삼 정말 흥미롭더라고요. 여러분은 평소에 우리가 매일 쓰는 기술 속에 숨겨진 뜻밖의 역사적 배경을 마주하면 어떤 기분이 드시나요? 📐",
       "왕이 직접 별을 관측하며 우주를 측정한 그 열정이 새삼 정말 대단하게 느껴지더라고요. 여러분은 밤하늘의 별을 보며 그 속의 원리를 처음으로 풀려 했던 옛사람들의 도전 중 어떤 부분이 가장 흥미로우셨나요? ✨",
@@ -3624,7 +3627,8 @@
       "작은 움막에서 시작된 곳이 어떻게 전 세계 수많은 이들의 마음의 안식처가 되었는지 그 긴 세월의 흔적을 따라가다 보니 가슴이 참 뭉클해지더라고요. 여러분은 오늘 영상 속 이야기 중 모스크의 변천 과정에서 가장 마음 깊이 남았던 장소가 있으신가요? 🕌",
       "역사 책 속 한 줄로만 스쳐 지나갔던 이슬람 황금기의 발자취를 이렇게 차분히 따라가 보니 새삼 감회가 새롭더라고요. 여러분은 오늘 영상에서 마주한 수많은 이야기 중 가장 오래 여운이 남았던 장면이 어디인가요? 📜",
       "하나의 판으로 모든 위도의 별을 담아냈던 알 자르칼리의 만능 아스트롤라베를 보니, 그 정교함에 새삼 감탄하게 되더라고요. 여러분은 오늘 영상 속 발명품들 중 시대를 앞선 그 놀라운 기술력에 가장 마음이 가셨던 부분이 있으신가요? 🧭",
-      "처음에는 돔이 아예 없었다는 사실을 알고 저도 적잖이 놀랐는데, 여러분은 수백 년의 세월 동안 이어진 메디나 녹색 돔의 숨은 역사 중 어떤 부분이 가장 흥미로우셨나요? 🌿"
+      "처음에는 돔이 아예 없었다는 사실을 알고 저도 적잖이 놀랐는데, 여러분은 수백 년의 세월 동안 이어진 메디나 녹색 돔의 숨은 역사 중 어떤 부분이 가장 흥미로우셨나요? 🌿",
+      "계산기도 없던 그 옛날에 어떻게 소수 다섯째 자리까지 그렇게 정확하게 계산해 냈을지, 자무시 알카시의 집념과 머릿속이 새삼 정말 궁금해지더라고요. 여러분은 오늘 영상 속 이야기 중 그의 놀라운 계산력에서 가장 인상 깊었던 부분이 어디인가요? 🔢"
     ]
   },
   "pending_first_comments": [
@@ -3645,24 +3649,6 @@
       "youtube_publish_at": "2026-12-27T14:30:00+00:00",
       "facebook_video_id": "1216089604421917",
       "facebook_publish_at": "2026-12-27T14:30:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "the-green-dome-history",
-      "title": "L'Histoire Secrète du Dôme Vert de Médine",
-      "youtube_video_id": "44FwxhbQpjo",
-      "youtube_publish_at": "2026-12-27T08:30:00+00:00",
-      "facebook_video_id": "2425015504924271",
-      "facebook_publish_at": "2026-12-27T08:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "the-green-dome-history",
-      "title": "Die historische Evolution der Grünen Kuppel von Medina",
-      "youtube_video_id": "Hjnu6AW5e5Y",
-      "youtube_publish_at": "2026-12-27T08:00:00+00:00",
-      "facebook_video_id": "1502735882040452",
-      "facebook_publish_at": "2026-12-27T08:00:00+00:00"
     },
     {
       "language_code": "en",
@@ -3717,24 +3703,6 @@
       "youtube_publish_at": "2026-12-27T13:00:00+00:00",
       "facebook_video_id": "1242462074819232",
       "facebook_publish_at": "2026-12-27T13:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "al-kashi-arithmetic-key",
-      "title": "ジャムシード・アル＝カーシと計算の鍵：円周率の謎を解いた天才数学者",
-      "youtube_video_id": "zCXIehAO1gg",
-      "youtube_publish_at": "2026-12-27T06:00:00+00:00",
-      "facebook_video_id": "1837688710823695",
-      "facebook_publish_at": "2026-12-27T06:00:00+00:00"
-    },
-    {
-      "language_code": "ko",
-      "topic_key": "al-kashi-arithmetic-key",
-      "title": "현대 계산기 이전, 우주의 무한한 정밀함을 계산했던 천재 수학자 자무시 알카시",
-      "youtube_video_id": "djFYopzY-qA",
-      "youtube_publish_at": "2026-12-27T06:30:00+00:00",
-      "facebook_video_id": "1925635928426388",
-      "facebook_publish_at": "2026-12-27T06:30:00+00:00"
     },
     {
       "language_code": "es",
