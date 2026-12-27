@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-24T01:32:13.711141+00:00",
-      "bg_hash": "3d1f660c8123eab6f004a0d9fc6f98bd",
-      "prompt": "A single polished glass lens resting on an open ancient Arabic manuscript under a shaft of morning light, Dark Navy Blue and Antique Gold, no people, no animals, no text",
-      "headlines": [
-        "A Luz Se Curva",
-        "La luz se dobla",
-        "The Physics Pioneer",
-        "La lumière courbée",
-        "Das gebrochene Licht",
-        "光が曲がる場所",
-        "빛의 굴절을 밝히다"
-      ]
-    },
-    {
       "ts": "2026-12-24T04:34:25.578526+00:00",
       "bg_hash": "dd8b7b481e2d83df42c2b6255b8e9c1b",
       "prompt": "An open ancient Arabic manuscript resting on a stone pedestal with glowing geometric equations in golden light, dark navy blue background, no people, no animals, no text",
@@ -138,6 +124,20 @@
         "Schlüssel der Arithmetik",
         "計算の鍵",
         "산술의 열쇠"
+      ]
+    },
+    {
+      "ts": "2026-12-27T04:33:30.486454+00:00",
+      "bg_hash": "6d45bb34cfe3c9e1e93b6f5cc65ea8d1",
+      "prompt": "An ancient leather-bound manuscript open to a geometric proof illuminated by warm golden candlelight, dark navy blue background, no people, no animals, no text.",
+      "headlines": [
+        "El Cálculo Antiguo",
+        "Cálculo da Antiguidade",
+        "Calculus Before Newton",
+        "Le Calcul Ancien",
+        "Mathematik der Antike",
+        "無限の幾何学",
+        "고대의 미적분"
       ]
     }
   ]

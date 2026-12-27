@@ -156,6 +156,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-27T01:32:29.805678+00:00"
+    },
+    {
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "topic_title": "Thabit ibn Qurra and the Foundations of Integral Calculus",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "medium",
+      "created_at": "2026-12-27T04:32:14.939293+00:00"
     }
   ],
   "used_media_ids": [
@@ -3041,6 +3048,125 @@
       "facebook_publish_at": "2026-12-27T06:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-27T01:52:15.048491+00:00"
+    },
+    {
+      "run_id": "20261227_043153_4e8673",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Thabit ibn Qurra y los Fundamentos del Cálculo Integral",
+      "duration_sec": 673.512,
+      "youtube_video_id": "hPbjeDPWPI4",
+      "youtube_url": "https://www.youtube.com/watch?v=hPbjeDPWPI4",
+      "youtube_publish_at": "2026-12-28T01:00:00+00:00",
+      "facebook_video_id": "1487015156880102",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/1487015156880102",
+      "facebook_publish_at": "2026-12-28T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T04:53:51.055981+00:00"
+    },
+    {
+      "run_id": "20261227_043153_4e8673",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Thabit ibn Qurra: O Gênio que Antecipou o Cálculo Integral",
+      "duration_sec": 681.384,
+      "youtube_video_id": "leqU_6usPXo",
+      "youtube_url": "https://www.youtube.com/watch?v=leqU_6usPXo",
+      "youtube_publish_at": "2026-12-27T22:30:00+00:00",
+      "facebook_video_id": "4105660489738930",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/4105660489738930",
+      "facebook_publish_at": "2026-12-27T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T04:55:24.932463+00:00"
+    },
+    {
+      "run_id": "20261227_043153_4e8673",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Centuries Before Newton: Thabit ibn Qurra & Integral Calculus",
+      "duration_sec": 707.592,
+      "youtube_video_id": "W6LOFEhvmtw",
+      "youtube_url": "https://www.youtube.com/watch?v=W6LOFEhvmtw",
+      "youtube_publish_at": "2026-12-28T00:30:00+00:00",
+      "facebook_video_id": "1912499543499467",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/1912499543499467",
+      "facebook_publish_at": "2026-12-28T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T05:17:31.493876+00:00"
+    },
+    {
+      "run_id": "20261227_043153_4e8673",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Thabit ibn Qurra et les fondements du calcul intégral",
+      "duration_sec": 635.592,
+      "youtube_video_id": "05RlS6nnz1U",
+      "youtube_url": "https://www.youtube.com/watch?v=05RlS6nnz1U",
+      "youtube_publish_at": "2026-12-27T19:00:00+00:00",
+      "facebook_video_id": "1626408132504402",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/1626408132504402",
+      "facebook_publish_at": "2026-12-27T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T05:20:44.995550+00:00"
+    },
+    {
+      "run_id": "20261227_043153_4e8673",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Thabit ibn Qurra: Wie die islamische Welt die Integralrechnung erfand",
+      "duration_sec": 659.064,
+      "youtube_video_id": "RW4O9x8RCqs",
+      "youtube_url": "https://www.youtube.com/watch?v=RW4O9x8RCqs",
+      "youtube_publish_at": "2026-12-27T18:30:00+00:00",
+      "facebook_video_id": "2579193469237731",
+      "facebook_url": "https://www.facebook.com/1430916140114831/videos/2579193469237731",
+      "facebook_publish_at": "2026-12-27T18:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T05:24:18.638949+00:00"
+    },
+    {
+      "run_id": "20261227_043153_4e8673",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "無限を切り開いた天才：サービット・イブン・クッラと積分学の夜明け",
+      "duration_sec": 677.736,
+      "youtube_video_id": "m6tA-dVnM1g",
+      "youtube_url": "https://www.youtube.com/watch?v=m6tA-dVnM1g",
+      "youtube_publish_at": "2026-12-27T11:00:00+00:00",
+      "facebook_video_id": "1888748425789981",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/1888748425789981",
+      "facebook_publish_at": "2026-12-27T11:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T05:39:26.238521+00:00"
+    },
+    {
+      "run_id": "20261227_043153_4e8673",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "유럽보다 수세기 앞서 무한의 넓이를 계산했던 바그다드의 천재 수학자, 타빗 이븐 쿠라",
+      "duration_sec": 659.688,
+      "youtube_video_id": "joIcLsqHEEM",
+      "youtube_url": "https://www.youtube.com/watch?v=joIcLsqHEEM",
+      "youtube_publish_at": "2026-12-27T11:30:00+00:00",
+      "facebook_video_id": "1768042224879041",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1768042224879041",
+      "facebook_publish_at": "2026-12-27T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T05:42:11.807486+00:00"
     }
   ],
   "job_locks": {},
@@ -3340,6 +3466,14 @@
       "message": "Generated topic: Jamshid al-Kashi and the Key of Arithmetic",
       "metadata": {},
       "created_at": "2026-12-27T01:32:30.210262+00:00"
+    },
+    {
+      "run_id": "20261227_043153_4e8673",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Thabit ibn Qurra and the Foundations of Integral Calculus",
+      "metadata": {},
+      "created_at": "2026-12-27T04:32:15.635804+00:00"
     }
   ],
   "first_commented_records": {
@@ -3601,6 +3735,69 @@
       "youtube_publish_at": "2026-12-27T06:30:00+00:00",
       "facebook_video_id": "1925635928426388",
       "facebook_publish_at": "2026-12-27T06:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "title": "Thabit ibn Qurra y los Fundamentos del Cálculo Integral",
+      "youtube_video_id": "hPbjeDPWPI4",
+      "youtube_publish_at": "2026-12-28T01:00:00+00:00",
+      "facebook_video_id": "1487015156880102",
+      "facebook_publish_at": "2026-12-28T01:00:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "title": "Thabit ibn Qurra: O Gênio que Antecipou o Cálculo Integral",
+      "youtube_video_id": "leqU_6usPXo",
+      "youtube_publish_at": "2026-12-27T22:30:00+00:00",
+      "facebook_video_id": "4105660489738930",
+      "facebook_publish_at": "2026-12-27T22:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "title": "Centuries Before Newton: Thabit ibn Qurra & Integral Calculus",
+      "youtube_video_id": "W6LOFEhvmtw",
+      "youtube_publish_at": "2026-12-28T00:30:00+00:00",
+      "facebook_video_id": "1912499543499467",
+      "facebook_publish_at": "2026-12-28T00:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "title": "Thabit ibn Qurra et les fondements du calcul intégral",
+      "youtube_video_id": "05RlS6nnz1U",
+      "youtube_publish_at": "2026-12-27T19:00:00+00:00",
+      "facebook_video_id": "1626408132504402",
+      "facebook_publish_at": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "title": "Thabit ibn Qurra: Wie die islamische Welt die Integralrechnung erfand",
+      "youtube_video_id": "RW4O9x8RCqs",
+      "youtube_publish_at": "2026-12-27T18:30:00+00:00",
+      "facebook_video_id": "2579193469237731",
+      "facebook_publish_at": "2026-12-27T18:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "title": "無限を切り開いた天才：サービット・イブン・クッラと積分学の夜明け",
+      "youtube_video_id": "m6tA-dVnM1g",
+      "youtube_publish_at": "2026-12-27T11:00:00+00:00",
+      "facebook_video_id": "1888748425789981",
+      "facebook_publish_at": "2026-12-27T11:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "thabit-ibn-qurra-calculus",
+      "title": "유럽보다 수세기 앞서 무한의 넓이를 계산했던 바그다드의 천재 수학자, 타빗 이븐 쿠라",
+      "youtube_video_id": "joIcLsqHEEM",
+      "youtube_publish_at": "2026-12-27T11:30:00+00:00",
+      "facebook_video_id": "1768042224879041",
+      "facebook_publish_at": "2026-12-27T11:30:00+00:00"
     }
   ]
 }
