@@ -163,6 +163,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "medium",
       "created_at": "2026-12-27T04:32:14.939293+00:00"
+    },
+    {
+      "topic_key": "al-idrisi-silver-map",
+      "topic_title": "Al-Idrisi and the Great Silver Map of the World",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-27T20:33:21.961853+00:00"
     }
   ],
   "used_media_ids": [
@@ -3167,6 +3174,125 @@
       "facebook_publish_at": "2026-12-27T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-27T05:42:11.807486+00:00"
+    },
+    {
+      "run_id": "20261227_203225_0838f1",
+      "topic_key": "al-idrisi-silver-map",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "El mapa de plata pura que revolucionó el mundo medieval",
+      "duration_sec": 65.472,
+      "youtube_video_id": "nqF3nUw0WR8",
+      "youtube_url": "https://www.youtube.com/shorts/nqF3nUw0WR8",
+      "youtube_publish_at": "2026-12-28T14:30:00+00:00",
+      "facebook_video_id": "1740555960983418",
+      "facebook_url": "https://www.facebook.com/reel/1740555960983418",
+      "facebook_publish_at": "2026-12-28T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T20:37:58.267565+00:00"
+    },
+    {
+      "run_id": "20261227_203225_0838f1",
+      "topic_key": "al-idrisi-silver-map",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "O mapa de prata pura que mapeou o mundo medieval",
+      "duration_sec": 61.824,
+      "youtube_video_id": "Ix3VWrLa94s",
+      "youtube_url": "https://www.youtube.com/shorts/Ix3VWrLa94s",
+      "youtube_publish_at": "2026-12-28T11:30:00+00:00",
+      "facebook_video_id": "1510524637692970",
+      "facebook_url": "https://www.facebook.com/reel/1510524637692970",
+      "facebook_publish_at": "2026-12-28T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T20:42:42.680018+00:00"
+    },
+    {
+      "run_id": "20261227_203225_0838f1",
+      "topic_key": "al-idrisi-silver-map",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "How a Muslim Geographer Mapped the Medieval World in Silver",
+      "duration_sec": 54.744,
+      "youtube_video_id": "ZdVVSEsVklM",
+      "youtube_url": "https://www.youtube.com/shorts/ZdVVSEsVklM",
+      "youtube_publish_at": "2026-12-28T14:00:00+00:00",
+      "facebook_video_id": "2107168609973721",
+      "facebook_url": "https://www.facebook.com/reel/2107168609973721",
+      "facebook_publish_at": "2026-12-28T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T20:43:08.405031+00:00"
+    },
+    {
+      "run_id": "20261227_203225_0838f1",
+      "topic_key": "al-idrisi-silver-map",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Idrisi et la Grande Carte du Monde en Argent Pur",
+      "duration_sec": 64.92,
+      "youtube_video_id": "9XWPuqGUDAs",
+      "youtube_url": "https://www.youtube.com/shorts/9XWPuqGUDAs",
+      "youtube_publish_at": "2026-12-28T08:30:00+00:00",
+      "facebook_video_id": "3169744040025167",
+      "facebook_url": "https://www.facebook.com/reel/3169744040025167",
+      "facebook_publish_at": "2026-12-28T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T20:45:33.355097+00:00"
+    },
+    {
+      "run_id": "20261227_203225_0838f1",
+      "topic_key": "al-idrisi-silver-map",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Idrisi und die Große Silberkarte der Welt",
+      "duration_sec": 68.232,
+      "youtube_video_id": "wDJS6gqt8rY",
+      "youtube_url": "https://www.youtube.com/shorts/wDJS6gqt8rY",
+      "youtube_publish_at": "2026-12-28T08:00:00+00:00",
+      "facebook_video_id": "2453443235460618",
+      "facebook_url": "https://www.facebook.com/reel/2453443235460618",
+      "facebook_publish_at": "2026-12-28T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T20:50:55.482763+00:00"
+    },
+    {
+      "run_id": "20261227_203225_0838f1",
+      "topic_key": "al-idrisi-silver-map",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "人工衛星もない時代、人類はどうやって地球全体を描き切ったのか？中世イスラムが生んだ伝説の巨大銀製世界地図",
+      "duration_sec": 72.72,
+      "youtube_video_id": "pjwcCaWyKAU",
+      "youtube_url": "https://www.youtube.com/shorts/pjwcCaWyKAU",
+      "youtube_publish_at": "2026-12-28T01:00:00+00:00",
+      "facebook_video_id": "1689497532265761",
+      "facebook_url": "https://www.facebook.com/reel/1689497532265761",
+      "facebook_publish_at": "2026-12-28T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T20:51:31.197990+00:00"
+    },
+    {
+      "run_id": "20261227_203225_0838f1",
+      "topic_key": "al-idrisi-silver-map",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "지도를 순은으로 조각하다: 알이드리시와 중세 세계지도",
+      "duration_sec": 77.976,
+      "youtube_video_id": "Ym2BUWBG5V8",
+      "youtube_url": "https://www.youtube.com/shorts/Ym2BUWBG5V8",
+      "youtube_publish_at": "2026-12-28T01:30:00+00:00",
+      "facebook_video_id": "1751246829926067",
+      "facebook_url": "https://www.facebook.com/reel/1751246829926067",
+      "facebook_publish_at": "2026-12-28T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-27T20:52:43.488309+00:00"
     }
   ],
   "job_locks": {},
@@ -3474,6 +3600,14 @@
       "message": "Generated topic: Thabit ibn Qurra and the Foundations of Integral Calculus",
       "metadata": {},
       "created_at": "2026-12-27T04:32:15.635804+00:00"
+    },
+    {
+      "run_id": "20261227_203225_0838f1",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Idrisi and the Great Silver Map of the World",
+      "metadata": {},
+      "created_at": "2026-12-27T20:33:23.040492+00:00"
     }
   ],
   "first_commented_records": {
@@ -3654,6 +3788,69 @@
       "youtube_publish_at": "2026-12-28T00:30:00+00:00",
       "facebook_video_id": "1912499543499467",
       "facebook_publish_at": "2026-12-28T00:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-idrisi-silver-map",
+      "title": "El mapa de plata pura que revolucionó el mundo medieval",
+      "youtube_video_id": "nqF3nUw0WR8",
+      "youtube_publish_at": "2026-12-28T14:30:00+00:00",
+      "facebook_video_id": "1740555960983418",
+      "facebook_publish_at": "2026-12-28T14:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-idrisi-silver-map",
+      "title": "O mapa de prata pura que mapeou o mundo medieval",
+      "youtube_video_id": "Ix3VWrLa94s",
+      "youtube_publish_at": "2026-12-28T11:30:00+00:00",
+      "facebook_video_id": "1510524637692970",
+      "facebook_publish_at": "2026-12-28T11:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-idrisi-silver-map",
+      "title": "How a Muslim Geographer Mapped the Medieval World in Silver",
+      "youtube_video_id": "ZdVVSEsVklM",
+      "youtube_publish_at": "2026-12-28T14:00:00+00:00",
+      "facebook_video_id": "2107168609973721",
+      "facebook_publish_at": "2026-12-28T14:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-idrisi-silver-map",
+      "title": "Al-Idrisi et la Grande Carte du Monde en Argent Pur",
+      "youtube_video_id": "9XWPuqGUDAs",
+      "youtube_publish_at": "2026-12-28T08:30:00+00:00",
+      "facebook_video_id": "3169744040025167",
+      "facebook_publish_at": "2026-12-28T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-idrisi-silver-map",
+      "title": "Al-Idrisi und die Große Silberkarte der Welt",
+      "youtube_video_id": "wDJS6gqt8rY",
+      "youtube_publish_at": "2026-12-28T08:00:00+00:00",
+      "facebook_video_id": "2453443235460618",
+      "facebook_publish_at": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-idrisi-silver-map",
+      "title": "人工衛星もない時代、人類はどうやって地球全体を描き切ったのか？中世イスラムが生んだ伝説の巨大銀製世界地図",
+      "youtube_video_id": "pjwcCaWyKAU",
+      "youtube_publish_at": "2026-12-28T01:00:00+00:00",
+      "facebook_video_id": "1689497532265761",
+      "facebook_publish_at": "2026-12-28T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-idrisi-silver-map",
+      "title": "지도를 순은으로 조각하다: 알이드리시와 중세 세계지도",
+      "youtube_video_id": "Ym2BUWBG5V8",
+      "youtube_publish_at": "2026-12-28T01:30:00+00:00",
+      "facebook_video_id": "1751246829926067",
+      "facebook_publish_at": "2026-12-28T01:30:00+00:00"
     }
   ]
 }
