@@ -3477,9 +3477,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1043308494831052": "2026-12-24T19:02:39.288428+00:00",
-    "fb:1454634894407295": "2026-12-24T19:02:39.288428+00:00",
-    "fb:29833666866265736": "2026-12-24T19:02:39.288428+00:00",
     "fb:3591875024306231": "2026-12-24T19:32:43.148966+00:00",
     "fb:1140907305436522": "2026-12-24T23:02:39.937455+00:00",
     "fb:1197804002784864": "2026-12-25T00:32:45.849371+00:00",
@@ -3542,7 +3539,8 @@
     "fb:1197926969359598": "2026-12-27T16:32:41.652271+00:00",
     "fb:1010856961744065": "2026-12-27T19:02:37.896428+00:00",
     "fb:1626408132504402": "2026-12-27T19:02:37.896428+00:00",
-    "fb:2579193469237731": "2026-12-27T19:02:37.896428+00:00"
+    "fb:2579193469237731": "2026-12-27T19:02:37.896428+00:00",
+    "fb:3126763837662081": "2026-12-27T19:32:38.403207+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -3558,7 +3556,6 @@
       "Gente, é fascinante ver como Al-Kashi conseguiu simplificar cálculos tão complexos e aproximar o valor de Pi com tanta precisão lá no século XV. Já parou para pensar em como a matemática dele abriu portas para a tecnologia que usamos hoje? 🔢"
     ],
     "es": [
-      "¿Habías escuchado antes sobre \"El Puente Romano-Islámico de Córdoba: La Joya Arquitectónica\"? ¡Te leemos abajo!",
       "Me vuela la cabeza pensar que Ibn Sahl ya estaba calculando las leyes de la luz y la refracción siglos antes de que se inventaran los telescopios modernos. ¿Sabías que su trabajo sentó las bases para la óptica tal como la conocemos hoy? 💡",
       "Me vuela la cabeza pensar que la palabra \"álgebra\" y hasta la misma palabra \"algoritmo\" nacieron del genio de Al-Juarismi hace más de mil años en la Casa de la Sabiduría. ¿Te imaginabas que usamos su nombre y sus métodos matemáticos todos los días sin darnos cuenta? 📐",
       "Me vuela la cabeza imaginar a Ulugh Beg midiendo el cielo de Samarcanda con instrumentos gigantescos y precisión matemática hace siglos. ¿Te imaginabas que un gobernante pudiera llegar a ser un astrónomo de ese nivel? 🔭",
@@ -3567,7 +3564,8 @@
       "Me vuela la cabeza pensar en cómo un simple espacio de tierra y troncos de palmera bajo el sol de Medina terminó convirtiéndose en este santuario majestuoso con su icónica Cúpula Verde. ¿Sabías cuál fue el propósito original del rincón más sagrado de la mezquita en tiempos del Profeta? 🕌",
       "Me fascina pensar en cómo los relatos y saberes de nuestra historia han viajado de generación en generación para llegar hasta nosotros hoy. ¿Cuál de los episodios de este archivo te ha sorprendido más hasta ahora? 📜",
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar en Toledo un astrolabe universal que servía para cualquier latitud del mundo, sin necesidad de recalcularlo todo desde cero. ¿Te imaginas el nivel de ingenio y precisión que se necesitaba hace siglos para lograr una maravilla así? 🧭",
-      "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿"
+      "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿",
+      "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢"
     ],
     "en": [
       "It's wild to think Ibn Sahl mapped out the exact math for bending light centuries before anyone else, yet we still grew up learning it as Snell's Law. Did any of your high school physics teachers ever mention the actual origins of these formulas, or was it a surprise to you too? 📐",
@@ -3631,15 +3629,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-kashi-arithmetic-key",
-      "title": "Yamshid al-Kashi y la Llave de la Aritmética",
-      "youtube_video_id": "eX28mKfuRpo",
-      "youtube_publish_at": "2026-12-27T19:30:00+00:00",
-      "facebook_video_id": "3126763837662081",
-      "facebook_publish_at": "2026-12-27T19:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "thabit-ibn-qurra-calculus",
