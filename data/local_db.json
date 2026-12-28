@@ -3611,7 +3611,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1197804002784864": "2026-12-25T00:32:45.849371+00:00",
     "fb:2255861608660049": "2026-12-25T01:03:04.145859+00:00",
     "fb:1154104914286109": "2026-12-25T01:03:04.145859+00:00",
     "fb:1612428820691196": "2026-12-25T02:03:01.137797+00:00",
@@ -3673,7 +3672,8 @@
     "fb:1626408132504402": "2026-12-27T19:02:37.896428+00:00",
     "fb:2579193469237731": "2026-12-27T19:02:37.896428+00:00",
     "fb:3126763837662081": "2026-12-27T19:32:38.403207+00:00",
-    "fb:4105660489738930": "2026-12-27T23:02:44.799149+00:00"
+    "fb:4105660489738930": "2026-12-27T23:02:44.799149+00:00",
+    "fb:1912499543499467": "2026-12-28T00:32:46.376139+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -3701,7 +3701,6 @@
       "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢"
     ],
     "en": [
-      "It's wild to think Ibn Sahl mapped out the exact math for bending light centuries before anyone else, yet we still grew up learning it as Snell's Law. Did any of your high school physics teachers ever mention the actual origins of these formulas, or was it a surprise to you too? 📐",
       "It's wild to think that the word \"algorithm\" we use every day is actually a latinized version of Al-Khwarizmi's name. Did you ever connect the dots on where that word came from while slogging through algebra homework? 📐",
       "It blows my mind how Ulugh Beg calculated the length of a sidereal year with a margin of error of just seconds using a giant marble sextant. Have you ever tried building or measuring something with your own hands and been completely amazed by how accurate you could get without digital tools? 🔭",
       "It’s amazing how these brothers programmed automated flutes and tea-serving automata back in the 800s using nothing more than clever valves and gears. Have you ever tried tinkering with a mechanical gadget or clockwork just to figure out how its inner pieces tick? ⚙️",
@@ -3710,7 +3709,8 @@
       "It’s incredible how centuries ago, Islamic scholars were mapping the stars and translating ancient philosophies just to preserve knowledge for future generations. What’s a piece of history you wish was taught in everyday classrooms? 🌙",
       "It’s fascinating how Al-Zarqali managed to design an astrolabe that worked for any latitude, long before modern GPS made navigation effortless. Have you ever tried using an old-school map or compass to find your way without relying on a phone? 🧭",
       "It's wild to think that the famous green color was actually added relatively late in its history, after centuries of being white and purple. Have you ever visited the Prophet's Mosque and noticed how peaceful the courtyard feels beneath it? 🌿",
-      "It's mind-blowing that Al-Kashi was calculating the value of pi to 16 decimal places way back in the 15th century using just pen and paper. Have you ever tried solving a complex math problem by hand without reaching for a calculator? 📐"
+      "It's mind-blowing that Al-Kashi was calculating the value of pi to 16 decimal places way back in the 15th century using just pen and paper. Have you ever tried solving a complex math problem by hand without reaching for a calculator? 📐",
+      "It’s wild realizing Thabit ibn Qurra was figuring out complex calculus to measure parabolic shapes way before modern textbooks were even a thing. Did you ever struggle through calculus in school, or were you always more of a geometry fan? 📐"
     ],
     "fr": [
       "Franchement, poser les bases de l'algèbre et donner son nom aux algorithmes à partir de simples calculs de succession, c'est vertigineux. Est-ce que vous imaginiez que nos outils numériques modernes trouvaient en partie leurs racines dans ces textes du IXe siècle ? 📐",
@@ -3770,15 +3770,6 @@
       "youtube_publish_at": "2026-12-28T01:00:00+00:00",
       "facebook_video_id": "1487015156880102",
       "facebook_publish_at": "2026-12-28T01:00:00+00:00"
-    },
-    {
-      "language_code": "en",
-      "topic_key": "thabit-ibn-qurra-calculus",
-      "title": "Centuries Before Newton: Thabit ibn Qurra & Integral Calculus",
-      "youtube_video_id": "W6LOFEhvmtw",
-      "youtube_publish_at": "2026-12-28T00:30:00+00:00",
-      "facebook_video_id": "1912499543499467",
-      "facebook_publish_at": "2026-12-28T00:30:00+00:00"
     },
     {
       "language_code": "es",
