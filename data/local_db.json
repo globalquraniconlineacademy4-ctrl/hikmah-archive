@@ -4211,7 +4211,8 @@
     "fb:1647926399983742": "2026-12-28T11:32:44.874989+00:00",
     "fb:2114839655901997": "2026-12-28T13:02:52.468425+00:00",
     "fb:2107168609973721": "2026-12-28T14:16:14.002567+00:00",
-    "fb:1602953021637460": "2026-12-28T14:16:14.002567+00:00"
+    "fb:1602953021637460": "2026-12-28T14:16:14.002567+00:00",
+    "fb:1740555960983418": "2026-12-28T15:02:39.524270+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4227,7 +4228,6 @@
       "Gente, é impressionante pensar que Al-Idrisi gravou o mundo inteiro em uma enorme placa de prata pura a pedido do rei da Sicília na Idade Média. Já parou para imaginar como seria navegar por mapas antigos usando uma precisão geográfica tão surpreendente para aquela época? 🗺️"
     ],
     "es": [
-      "Me vuela la cabeza pensar que la palabra \"álgebra\" y hasta la misma palabra \"algoritmo\" nacieron del genio de Al-Juarismi hace más de mil años en la Casa de la Sabiduría. ¿Te imaginabas que usamos su nombre y sus métodos matemáticos todos los días sin darnos cuenta? 📐",
       "Me vuela la cabeza imaginar a Ulugh Beg midiendo el cielo de Samarcanda con instrumentos gigantescos y precisión matemática hace siglos. ¿Te imaginabas que un gobernante pudiera llegar a ser un astrónomo de ese nivel? 🔭",
       "Me parece fascinante cómo estos hermanos diseñaban autómatas y fuentes mágicas hace más de mil años usando solo pura ingeniería mecánica e ingenio. ¿Cuál de sus inventos curiosos te hubiera gustado ver funcionando en persona? ⚙️",
       "Me vuela la cabeza pensar cómo Ibn al-Haytham se encerró a estudiar el comportamiento de la luz en una habitación oscura de El Cairo, sentando las bases del método científico que usamos hoy. ¿Sabías que fue él quien demostró por primera vez que los ojos no emiten rayos, sino que captan la luz que reflejan los objetos? 💡",
@@ -4236,7 +4236,8 @@
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar en Toledo un astrolabe universal que servía para cualquier latitud del mundo, sin necesidad de recalcularlo todo desde cero. ¿Te imaginas el nivel de ingenio y precisión que se necesitaba hace siglos para lograr una maravilla así? 🧭",
       "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿",
       "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢",
-      "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐"
+      "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐",
+      "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️"
     ],
     "en": [
       "It blows my mind how Ulugh Beg calculated the length of a sidereal year with a margin of error of just seconds using a giant marble sextant. Have you ever tried building or measuring something with your own hands and been completely amazed by how accurate you could get without digital tools? 🔭",
@@ -4300,15 +4301,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-idrisi-silver-map",
-      "title": "El mapa de plata pura que revolucionó el mundo medieval",
-      "youtube_video_id": "nqF3nUw0WR8",
-      "youtube_publish_at": "2026-12-28T14:30:00+00:00",
-      "facebook_video_id": "1740555960983418",
-      "facebook_publish_at": "2026-12-28T14:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-kashi-law-of-cosines",
