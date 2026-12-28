@@ -170,6 +170,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-27T20:33:21.961853+00:00"
+    },
+    {
+      "topic_key": "al-kashi-law-of-cosines",
+      "topic_title": "Ghiyath al-Kashi and the Generalization of the Pythagorean Theorem",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-28T01:32:11.682854+00:00"
     }
   ],
   "used_media_ids": [
@@ -3293,6 +3300,125 @@
       "facebook_publish_at": "2026-12-28T01:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-27T20:52:43.488309+00:00"
+    },
+    {
+      "run_id": "20261228_013203_118f03",
+      "topic_key": "al-kashi-law-of-cosines",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "La genialidad de Al-Kashi y el teorema que trascendió a Pitágoras",
+      "duration_sec": 59.184,
+      "youtube_video_id": "g9BIQCSHVwE",
+      "youtube_url": "https://www.youtube.com/shorts/g9BIQCSHVwE",
+      "youtube_publish_at": "2026-12-28T19:30:00+00:00",
+      "facebook_video_id": "4560360927510065",
+      "facebook_url": "https://www.facebook.com/reel/4560360927510065",
+      "facebook_publish_at": "2026-12-28T19:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T01:39:51.605212+00:00"
+    },
+    {
+      "run_id": "20261228_013203_118f03",
+      "topic_key": "al-kashi-law-of-cosines",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "How a 15th-Century Muslim Mathematician Generalized the Pythagorean Theorem",
+      "duration_sec": 56.856,
+      "youtube_video_id": "3_EaeovOHuI",
+      "youtube_url": "https://www.youtube.com/shorts/3_EaeovOHuI",
+      "youtube_publish_at": "2026-12-28T19:00:00+00:00",
+      "facebook_video_id": "1521899076585338",
+      "facebook_url": "https://www.facebook.com/reel/1521899076585338",
+      "facebook_publish_at": "2026-12-28T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T01:43:01.673766+00:00"
+    },
+    {
+      "run_id": "20261228_013203_118f03",
+      "topic_key": "al-kashi-law-of-cosines",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Ghiyath al-Kashi e a Revolução do Teorema de Pitágoras",
+      "duration_sec": 58.416,
+      "youtube_video_id": "IfN3SjmJoco",
+      "youtube_url": "https://www.youtube.com/shorts/IfN3SjmJoco",
+      "youtube_publish_at": "2026-12-28T16:30:00+00:00",
+      "facebook_video_id": "1893004541915412",
+      "facebook_url": "https://www.facebook.com/reel/1893004541915412",
+      "facebook_publish_at": "2026-12-28T16:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T01:43:52.246299+00:00"
+    },
+    {
+      "run_id": "20261228_013203_118f03",
+      "topic_key": "al-kashi-law-of-cosines",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Ghiyath al-Kashi et la révolution du théorème de Pythagore",
+      "duration_sec": 51.24,
+      "youtube_video_id": "jKwMPjLKOwk",
+      "youtube_url": "https://www.youtube.com/shorts/jKwMPjLKOwk",
+      "youtube_publish_at": "2026-12-28T13:30:00+00:00",
+      "facebook_video_id": "1602953021637460",
+      "facebook_url": "https://www.facebook.com/reel/1602953021637460",
+      "facebook_publish_at": "2026-12-28T13:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T01:48:33.865236+00:00"
+    },
+    {
+      "run_id": "20261228_013203_118f03",
+      "topic_key": "al-kashi-law-of-cosines",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Ghiyath al-Kashi: Wie er den Satz des Pythagoras revolutionierte",
+      "duration_sec": 63.168,
+      "youtube_video_id": "eQ3CY-ln-I8",
+      "youtube_url": "https://www.youtube.com/shorts/eQ3CY-ln-I8",
+      "youtube_publish_at": "2026-12-28T13:00:00+00:00",
+      "facebook_video_id": "2114839655901997",
+      "facebook_url": "https://www.facebook.com/reel/2114839655901997",
+      "facebook_publish_at": "2026-12-28T13:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T01:52:49.011156+00:00"
+    },
+    {
+      "run_id": "20261228_013203_118f03",
+      "topic_key": "al-kashi-law-of-cosines",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "ピタゴラスの呪縛を超えて：ギヤース・ウッディーン・カーシャー的数学の至宝",
+      "duration_sec": 68.952,
+      "youtube_video_id": "6Zqt4Iv05SM",
+      "youtube_url": "https://www.youtube.com/shorts/6Zqt4Iv05SM",
+      "youtube_publish_at": "2026-12-28T06:00:00+00:00",
+      "facebook_video_id": "1748657830115990",
+      "facebook_url": "https://www.facebook.com/reel/1748657830115990",
+      "facebook_publish_at": "2026-12-28T06:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T01:54:17.081568+00:00"
+    },
+    {
+      "run_id": "20261228_013203_118f03",
+      "topic_key": "al-kashi-law-of-cosines",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "피타고라스의 한계를 넘다: 알 카시와 일반화된 피타고라스 정리",
+      "duration_sec": 66.432,
+      "youtube_video_id": "J3A8g3TQa0M",
+      "youtube_url": "https://www.youtube.com/shorts/J3A8g3TQa0M",
+      "youtube_publish_at": "2026-12-28T06:30:00+00:00",
+      "facebook_video_id": "4839591376259863",
+      "facebook_url": "https://www.facebook.com/reel/4839591376259863",
+      "facebook_publish_at": "2026-12-28T06:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T01:55:53.260910+00:00"
     }
   ],
   "job_locks": {},
@@ -3608,6 +3734,14 @@
       "message": "Generated topic: Al-Idrisi and the Great Silver Map of the World",
       "metadata": {},
       "created_at": "2026-12-27T20:33:23.040492+00:00"
+    },
+    {
+      "run_id": "20261228_013203_118f03",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Ghiyath al-Kashi and the Generalization of the Pythagorean Theorem",
+      "metadata": {},
+      "created_at": "2026-12-28T01:32:12.527459+00:00"
     }
   ],
   "first_commented_records": {
@@ -3817,6 +3951,69 @@
       "youtube_publish_at": "2026-12-28T01:30:00+00:00",
       "facebook_video_id": "1751246829926067",
       "facebook_publish_at": "2026-12-28T01:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-kashi-law-of-cosines",
+      "title": "La genialidad de Al-Kashi y el teorema que trascendió a Pitágoras",
+      "youtube_video_id": "g9BIQCSHVwE",
+      "youtube_publish_at": "2026-12-28T19:30:00+00:00",
+      "facebook_video_id": "4560360927510065",
+      "facebook_publish_at": "2026-12-28T19:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-kashi-law-of-cosines",
+      "title": "How a 15th-Century Muslim Mathematician Generalized the Pythagorean Theorem",
+      "youtube_video_id": "3_EaeovOHuI",
+      "youtube_publish_at": "2026-12-28T19:00:00+00:00",
+      "facebook_video_id": "1521899076585338",
+      "facebook_publish_at": "2026-12-28T19:00:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-kashi-law-of-cosines",
+      "title": "Ghiyath al-Kashi e a Revolução do Teorema de Pitágoras",
+      "youtube_video_id": "IfN3SjmJoco",
+      "youtube_publish_at": "2026-12-28T16:30:00+00:00",
+      "facebook_video_id": "1893004541915412",
+      "facebook_publish_at": "2026-12-28T16:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-kashi-law-of-cosines",
+      "title": "Ghiyath al-Kashi et la révolution du théorème de Pythagore",
+      "youtube_video_id": "jKwMPjLKOwk",
+      "youtube_publish_at": "2026-12-28T13:30:00+00:00",
+      "facebook_video_id": "1602953021637460",
+      "facebook_publish_at": "2026-12-28T13:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-kashi-law-of-cosines",
+      "title": "Ghiyath al-Kashi: Wie er den Satz des Pythagoras revolutionierte",
+      "youtube_video_id": "eQ3CY-ln-I8",
+      "youtube_publish_at": "2026-12-28T13:00:00+00:00",
+      "facebook_video_id": "2114839655901997",
+      "facebook_publish_at": "2026-12-28T13:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-kashi-law-of-cosines",
+      "title": "ピタゴラスの呪縛を超えて：ギヤース・ウッディーン・カーシャー的数学の至宝",
+      "youtube_video_id": "6Zqt4Iv05SM",
+      "youtube_publish_at": "2026-12-28T06:00:00+00:00",
+      "facebook_video_id": "1748657830115990",
+      "facebook_publish_at": "2026-12-28T06:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-kashi-law-of-cosines",
+      "title": "피타고라스의 한계를 넘다: 알 카시와 일반화된 피타고라스 정리",
+      "youtube_video_id": "J3A8g3TQa0M",
+      "youtube_publish_at": "2026-12-28T06:30:00+00:00",
+      "facebook_video_id": "4839591376259863",
+      "facebook_publish_at": "2026-12-28T06:30:00+00:00"
     }
   ]
 }

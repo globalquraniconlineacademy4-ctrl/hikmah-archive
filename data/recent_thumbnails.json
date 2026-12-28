@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-24T20:32:36.673561+00:00",
-      "bg_hash": "b407467b73b3a6db9ace620222729cfb",
-      "prompt": "A massive ancient stone sextant arch inside a darkened brick observatory ruin, illuminated by soft starlight and amber torch glow, Dark Navy Blue and Antique Gold, no people, no animals, no text",
-      "headlines": [
-        "El Sextante de Piedra",
-        "O Sextante de Pedra",
-        "Mapping the Cosmos",
-        "Le Sextant Céleste",
-        "Der steinerne Sextant",
-        "星を測る巨石",
-        "별을 새긴 거대 석조"
-      ]
-    },
-    {
       "ts": "2026-12-25T01:32:23.412024+00:00",
       "bg_hash": "9ce5fbab9060ed7d626c6d223400ce5f",
       "prompt": "A close-up of intricate brass gears and a mechanical valve illuminated by warm lantern amber, Dark Navy Blue and Antique Gold lighting, no people, no animals, no text",
@@ -138,6 +124,20 @@
         "Karte aus Silber",
         "純銀の世界地図",
         "순은의 세계지도"
+      ]
+    },
+    {
+      "ts": "2026-12-28T01:32:43.947256+00:00",
+      "bg_hash": "9beabb1d31e010f2b681b37d7a27e012",
+      "prompt": "An ancient geometric parchment manuscript showing precise triangle diagrams illuminated by warm lantern amber, Dark Navy Blue and Antique Gold, no people, no animals, no text",
+      "headlines": [
+        "Más allá de Pitágoras",
+        "Beyond Pythagoras",
+        "Além dos Triângulos",
+        "Au-delà des triangles",
+        "Jenseits des Winkels",
+        "直角を超えた数学",
+        "직각을 넘어서"
       ]
     }
   ]
