@@ -184,6 +184,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "medium",
       "created_at": "2026-12-28T04:32:23.443557+00:00"
+    },
+    {
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "topic_title": "Mimar Sinan and the Acoustic Mastery of Süleymaniye",
+      "category": "Historic Architecture",
+      "video_mode": "short",
+      "created_at": "2026-12-28T20:33:43.893359+00:00"
     }
   ],
   "used_media_ids": [
@@ -3815,6 +3822,125 @@
       "facebook_publish_at": "2026-12-28T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-28T06:10:00.203700+00:00"
+    },
+    {
+      "run_id": "20261228_203227_6c96b9",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "El genio oculto detrás del sonido sagrado de Sinan",
+      "duration_sec": 55.752,
+      "youtube_video_id": "dHYYw-LK1wY",
+      "youtube_url": "https://www.youtube.com/shorts/dHYYw-LK1wY",
+      "youtube_publish_at": "2026-12-29T14:30:00+00:00",
+      "facebook_video_id": "1871312444532463",
+      "facebook_url": "https://www.facebook.com/reel/1871312444532463",
+      "facebook_publish_at": "2026-12-29T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T20:37:31.776267+00:00"
+    },
+    {
+      "run_id": "20261228_203227_6c96b9",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Mimar Sinan e a Acústica Secreta da Mesquita de Süleymaniye",
+      "duration_sec": 62.592,
+      "youtube_video_id": "btVSjJadJqY",
+      "youtube_url": "https://www.youtube.com/shorts/btVSjJadJqY",
+      "youtube_publish_at": "2026-12-29T11:30:00+00:00",
+      "facebook_video_id": "1220853257137251",
+      "facebook_url": "https://www.facebook.com/reel/1220853257137251",
+      "facebook_publish_at": "2026-12-29T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T20:41:55.225480+00:00"
+    },
+    {
+      "run_id": "20261228_203227_6c96b9",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "How Mimar Sinan Engineered Perfect Acoustics in Süleymaniye",
+      "duration_sec": 56.16,
+      "youtube_video_id": "k7LYLjC9O9A",
+      "youtube_url": "https://www.youtube.com/shorts/k7LYLjC9O9A",
+      "youtube_publish_at": "2026-12-29T14:00:00+00:00",
+      "facebook_video_id": "1174230512013040",
+      "facebook_url": "https://www.facebook.com/reel/1174230512013040",
+      "facebook_publish_at": "2026-12-29T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T20:44:09.858957+00:00"
+    },
+    {
+      "run_id": "20261228_203227_6c96b9",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Mimar Sinan et le mystère acoustique de Süleymaniye",
+      "duration_sec": 60.192,
+      "youtube_video_id": "3ZHm5NddH_A",
+      "youtube_url": "https://www.youtube.com/shorts/3ZHm5NddH_A",
+      "youtube_publish_at": "2026-12-29T08:30:00+00:00",
+      "facebook_video_id": "4197530440382540",
+      "facebook_url": "https://www.facebook.com/reel/4197530440382540",
+      "facebook_publish_at": "2026-12-29T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T20:44:14.998916+00:00"
+    },
+    {
+      "run_id": "20261228_203227_6c96b9",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Mimar Sinan und das akustische Geheimnis der Süleymaniye-Moschee",
+      "duration_sec": 59.04,
+      "youtube_video_id": "AxtAflvo0xM",
+      "youtube_url": "https://www.youtube.com/shorts/AxtAflvo0xM",
+      "youtube_publish_at": "2026-12-29T08:00:00+00:00",
+      "facebook_video_id": "2397124057808852",
+      "facebook_url": "https://www.facebook.com/reel/2397124057808852",
+      "facebook_publish_at": "2026-12-29T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T20:48:48.602680+00:00"
+    },
+    {
+      "run_id": "20261228_203227_6c96b9",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "巨大ドームに隠された美マール・スィナンの驚異的な音響設計の秘密",
+      "duration_sec": 72.0,
+      "youtube_video_id": "NruSq7mTDVc",
+      "youtube_url": "https://www.youtube.com/shorts/NruSq7mTDVc",
+      "youtube_publish_at": "2026-12-29T01:00:00+00:00",
+      "facebook_video_id": "1753775286111318",
+      "facebook_url": "https://www.facebook.com/reel/1753775286111318",
+      "facebook_publish_at": "2026-12-29T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T20:51:30.716147+00:00"
+    },
+    {
+      "run_id": "20261228_203227_6c96b9",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "현대 음향공학을 뛰어넘은 위대한 건축가, 미마르 시난과 슐레이마니예 모스크의 비밀",
+      "duration_sec": 72.72,
+      "youtube_video_id": "Y2dJ_t-twdA",
+      "youtube_url": "https://www.youtube.com/shorts/Y2dJ_t-twdA",
+      "youtube_publish_at": "2026-12-29T01:30:00+00:00",
+      "facebook_video_id": "1541314507900946",
+      "facebook_url": "https://www.facebook.com/reel/1541314507900946",
+      "facebook_publish_at": "2026-12-29T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-28T20:51:37.634474+00:00"
     }
   ],
   "job_locks": {},
@@ -4146,6 +4272,14 @@
       "message": "Generated topic: Al-Jazari and the Monumental Castle Water Clock",
       "metadata": {},
       "created_at": "2026-12-28T04:32:23.917836+00:00"
+    },
+    {
+      "run_id": "20261228_203227_6c96b9",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Mimar Sinan and the Acoustic Mastery of Süleymaniye",
+      "metadata": {},
+      "created_at": "2026-12-28T20:33:45.008099+00:00"
     }
   ],
   "first_commented_records": {
@@ -4326,6 +4460,69 @@
       "youtube_publish_at": "2026-12-29T00:30:00+00:00",
       "facebook_video_id": "2340227880093964",
       "facebook_publish_at": "2026-12-29T00:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "title": "El genio oculto detrás del sonido sagrado de Sinan",
+      "youtube_video_id": "dHYYw-LK1wY",
+      "youtube_publish_at": "2026-12-29T14:30:00+00:00",
+      "facebook_video_id": "1871312444532463",
+      "facebook_publish_at": "2026-12-29T14:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "title": "Mimar Sinan e a Acústica Secreta da Mesquita de Süleymaniye",
+      "youtube_video_id": "btVSjJadJqY",
+      "youtube_publish_at": "2026-12-29T11:30:00+00:00",
+      "facebook_video_id": "1220853257137251",
+      "facebook_publish_at": "2026-12-29T11:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "title": "How Mimar Sinan Engineered Perfect Acoustics in Süleymaniye",
+      "youtube_video_id": "k7LYLjC9O9A",
+      "youtube_publish_at": "2026-12-29T14:00:00+00:00",
+      "facebook_video_id": "1174230512013040",
+      "facebook_publish_at": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "title": "Mimar Sinan et le mystère acoustique de Süleymaniye",
+      "youtube_video_id": "3ZHm5NddH_A",
+      "youtube_publish_at": "2026-12-29T08:30:00+00:00",
+      "facebook_video_id": "4197530440382540",
+      "facebook_publish_at": "2026-12-29T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "title": "Mimar Sinan und das akustische Geheimnis der Süleymaniye-Moschee",
+      "youtube_video_id": "AxtAflvo0xM",
+      "youtube_publish_at": "2026-12-29T08:00:00+00:00",
+      "facebook_video_id": "2397124057808852",
+      "facebook_publish_at": "2026-12-29T08:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "title": "巨大ドームに隠された美マール・スィナンの驚異的な音響設計の秘密",
+      "youtube_video_id": "NruSq7mTDVc",
+      "youtube_publish_at": "2026-12-29T01:00:00+00:00",
+      "facebook_video_id": "1753775286111318",
+      "facebook_publish_at": "2026-12-29T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "mimar-sinan-acoustic-suleymaniye",
+      "title": "현대 음향공학을 뛰어넘은 위대한 건축가, 미마르 시난과 슐레이마니예 모스크의 비밀",
+      "youtube_video_id": "Y2dJ_t-twdA",
+      "youtube_publish_at": "2026-12-29T01:30:00+00:00",
+      "facebook_video_id": "1541314507900946",
+      "facebook_publish_at": "2026-12-29T01:30:00+00:00"
     }
   ]
 }

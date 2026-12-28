@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-25T04:35:02.887028+00:00",
-      "bg_hash": "7a1abc06c79096b2dde4bf8cc5b8c331",
-      "prompt": "A single brass astrolabe resting on an ancient illuminated Arabic manuscript under twilight indigo lighting, Dark Navy Blue and Antique Gold, no people, no animals, no text",
-      "headlines": [
-        "Secretos de la Luz",
-        "Os Segredos da Luz",
-        "Pioneer of Light",
-        "Les secrets de la lumière",
-        "Die Macht des Lichts",
-        "光の秘密",
-        "암흑 속 빛의 비밀"
-      ]
-    },
-    {
       "ts": "2026-12-25T20:32:17.509544+00:00",
       "bg_hash": "d0741b6a75438eb60d76c624dda839cf",
       "prompt": "A single grand green dome illuminated by warm lantern amber against a deep dark navy blue starlit night sky, historic Islamic architecture, no people, no animals, no text",
@@ -138,6 +124,20 @@
         "Die Meisteruhr",
         "巨大な城塞水時計",
         "거대한 성벽 시계"
+      ]
+    },
+    {
+      "ts": "2026-12-28T20:34:20.485380+00:00",
+      "bg_hash": "3c345680b56630a8d1fd685c33165556",
+      "prompt": "A majestic architectural low-angle view of an illuminated vaulted mosque dome, dark navy blue ceiling decorated with intricate antique gold geometric motifs, glowing warm lantern light, completely faceless, no people, no text",
+      "headlines": [
+        "Sonido sagrado oculto",
+        "Acústica Sagrada",
+        "Sinan's Acoustic Secret",
+        "Le Son Sacré",
+        "Klang der Jahrhunderte",
+        "神聖な音の秘密",
+        "성스러운 소리의 비밀"
       ]
     }
   ]
