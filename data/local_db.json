@@ -4149,7 +4149,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1714866616973254": "2026-12-25T19:32:38.243404+00:00",
     "fb:1974661633904388": "2026-12-25T23:02:58.815474+00:00",
     "fb:1974064113564519": "2026-12-26T00:32:37.764281+00:00",
     "fb:1170730659216615": "2026-12-26T01:03:04.717684+00:00",
@@ -4211,7 +4210,8 @@
     "fb:1893004541915412": "2026-12-28T16:32:50.300117+00:00",
     "fb:1521899076585338": "2026-12-28T19:02:47.498659+00:00",
     "fb:1896240654849204": "2026-12-28T19:02:47.498659+00:00",
-    "fb:1718434096601869": "2026-12-28T19:02:47.498659+00:00"
+    "fb:1718434096601869": "2026-12-28T19:02:47.498659+00:00",
+    "fb:4560360927510065": "2026-12-28T19:32:46.443080+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4227,7 +4227,6 @@
       "Gente, ver como Al-Kashi transformou o Teorema de Pitágoras para funcionar em qualquer triângulo é daquelas genialidades que a gente mal acredita que demorou tanto para aprender na escola. Você lembra quando aprendeu a lei dos cossenos pela primeira vez? 📐"
     ],
     "es": [
-      "Me vuela la cabeza imaginar a Ulugh Beg midiendo el cielo de Samarcanda con instrumentos gigantescos y precisión matemática hace siglos. ¿Te imaginabas que un gobernante pudiera llegar a ser un astrónomo de ese nivel? 🔭",
       "Me parece fascinante cómo estos hermanos diseñaban autómatas y fuentes mágicas hace más de mil años usando solo pura ingeniería mecánica e ingenio. ¿Cuál de sus inventos curiosos te hubiera gustado ver funcionando en persona? ⚙️",
       "Me vuela la cabeza pensar cómo Ibn al-Haytham se encerró a estudiar el comportamiento de la luz en una habitación oscura de El Cairo, sentando las bases del método científico que usamos hoy. ¿Sabías que fue él quien demostró por primera vez que los ojos no emiten rayos, sino que captan la luz que reflejan los objetos? 💡",
       "Me vuela la cabeza pensar en cómo un simple espacio de tierra y troncos de palmera bajo el sol de Medina terminó convirtiéndose en este santuario majestuoso con su icónica Cúpula Verde. ¿Sabías cuál fue el propósito original del rincón más sagrado de la mezquita en tiempos del Profeta? 🕌",
@@ -4236,7 +4235,8 @@
       "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿",
       "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢",
       "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐",
-      "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️"
+      "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️",
+      "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐"
     ],
     "en": [
       "It’s amazing how these brothers programmed automated flutes and tea-serving automata back in the 800s using nothing more than clever valves and gears. Have you ever tried tinkering with a mechanical gadget or clockwork just to figure out how its inner pieces tick? ⚙️",
@@ -4300,15 +4300,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-kashi-law-of-cosines",
-      "title": "La genialidad de Al-Kashi y el teorema que trascendió a Pitágoras",
-      "youtube_video_id": "g9BIQCSHVwE",
-      "youtube_publish_at": "2026-12-28T19:30:00+00:00",
-      "facebook_video_id": "4560360927510065",
-      "facebook_publish_at": "2026-12-28T19:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-jazari-castle-water-clock",
