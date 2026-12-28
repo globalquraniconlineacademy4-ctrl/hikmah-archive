@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-25T01:32:23.412024+00:00",
-      "bg_hash": "9ce5fbab9060ed7d626c6d223400ce5f",
-      "prompt": "A close-up of intricate brass gears and a mechanical valve illuminated by warm lantern amber, Dark Navy Blue and Antique Gold lighting, no people, no animals, no text",
-      "headlines": [
-        "Genios de la automatización",
-        "Gênios da Automação",
-        "Masters of Early Mechanics",
-        "Le Génie Mécanique",
-        "Antike Automaten",
-        "古代の自動機械",
-        "고대 자동화의 비밀"
-      ]
-    },
-    {
       "ts": "2026-12-25T04:35:02.887028+00:00",
       "bg_hash": "7a1abc06c79096b2dde4bf8cc5b8c331",
       "prompt": "A single brass astrolabe resting on an ancient illuminated Arabic manuscript under twilight indigo lighting, Dark Navy Blue and Antique Gold, no people, no animals, no text",
@@ -138,6 +124,20 @@
         "Jenseits des Winkels",
         "直角を超えた数学",
         "직각을 넘어서"
+      ]
+    },
+    {
+      "ts": "2026-12-28T04:32:55.236652+00:00",
+      "bg_hash": "379bd563f027ff8ade881f3df076c295",
+      "prompt": "A close-up view of intricate brass gears and moving mechanical birds on an ancient wooden frame, illuminated by warm amber lantern light against a dark navy blue background, no people, no animals, no text.",
+      "headlines": [
+        "El Gran Reloj",
+        "O Relógio Monumental",
+        "Masterpiece of Automata",
+        "La Tour de l'Heure",
+        "Die Meisteruhr",
+        "巨大な城塞水時計",
+        "거대한 성벽 시계"
       ]
     }
   ]
