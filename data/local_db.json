@@ -4149,7 +4149,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1164542663002521": "2026-12-25T13:02:41.302947+00:00",
     "fb:2581344038942583": "2026-12-25T14:16:06.948197+00:00",
     "fb:30259068097051661": "2026-12-25T14:16:06.948197+00:00",
     "fb:2371437800272882": "2026-12-25T15:02:40.550295+00:00",
@@ -4211,7 +4210,8 @@
     "fb:2453443235460618": "2026-12-28T09:02:47.567301+00:00",
     "fb:1860884431823442": "2026-12-28T11:02:56.929883+00:00",
     "fb:1510524637692970": "2026-12-28T11:32:44.874989+00:00",
-    "fb:1647926399983742": "2026-12-28T11:32:44.874989+00:00"
+    "fb:1647926399983742": "2026-12-28T11:32:44.874989+00:00",
+    "fb:2114839655901997": "2026-12-28T13:02:52.468425+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4263,7 +4263,6 @@
       "Franchement, imaginer cette immense carte du monde gravée sur un disque de trois mètres de pur argent par Al-Idrisi pour le roi Roger II, c'est tout simplement vertigineux. Est-ce que vous saviez que ce chef-d'œuvre de la cartographie médiévale a nécessité quinze années de recherches et de voyages avant d'être enfin assemblé ? 🗺️"
     ],
     "de": [
-      "Es ist schon faszinierend, wie Ulugh Beg damals in Samarkand mit bloßem Auge und riesigen Instrumenten den Kosmos vermessen hat, lange bevor es moderne Teleskope gab. Hättet ihr gedacht, dass seine Sternkataloge damals so präzise waren? 🌌",
       "Es ist kaum zu glauben, dass diese automatischen Musikinstrumente und genialen Maschinen der Banu Musa Brüder im 9. Jahrhundert schon so ausgeklügelt waren – welche Erfindung aus dem Video hat euch am meisten überrascht? ⚙️",
       "Es ist echt beeindruckend, wie Ibn al-Haytham damals in Kairo mit seinen Lichtexperimenten die wissenschaftliche Methode komplett revolutioniert hat. Hättet ihr gedacht, dass die Grundlagen unserer heutigen Fotografie und Optik ihren Ursprung in diesen historischen Experimenten im alten Ägypten haben? 💡",
       "Es ist wirklich beeindruckend zu sehen, wie sich die Grabmoschee des Propheten über die Jahrhunderte von einer einfachen Hütte mit Palmdach zu diesem atemberaubenden architektonischen Meisterwerk mit der berühmten grünen Kuppel entwickelt hat. Hättet ihr gedacht, dass die ersten Erweiterungen damals noch so schlicht und aus einfachen Materialien gebaut waren? 🕌",
@@ -4272,7 +4271,8 @@
       "Es ist schon faszinierend zu wissen, dass die berühmte Grüne Kuppel über dem Grab des Propheten (ﷺ) ursprünglich gar nicht grün war, sondern jahrhundertelang weiß, blau und lila strahlte. Wusstet ihr eigentlich, wann sie zum ersten Mal in diesem charakteristischen Grün gestrichen wurde? 🌿",
       "Es ist faszinierend, wie Al-Kashi im 15. Jahrhundert mit seinem Werk nicht nur die Mathematik revolutionierte, sondern auch schon den Dezimalbruch für den Alltag nutzbar machte. Hättet ihr gedacht, dass viele unserer heutigen Rechenmethoden ihre Wurzeln in diesen genialen Berechnungen aus Samarkand haben? 📐",
       "Es ist echt faszinierend, wie Thabit ibn Qurra damals schon die Methoden entwickelt hat, die den Weg für die moderne Integralrechnung geebnet haben. Hättet ihr gedacht, dass diese mathematischen Grundlagen schon vor über tausend Jahren im 9. Jahrhundert gelegt wurden? 📐",
-      "Es ist wirklich faszinierend, wie Al-Idrisi im 12. Jahrhundert die damals bekannte Welt mit dieser riesigen Silberplatte so detailgetreu kartografiert hat. Hättet ihr gedacht, dass seine geologischen Beschreibungen für die Normannenkönige damals so präzise waren? 🗺️"
+      "Es ist wirklich faszinierend, wie Al-Idrisi im 12. Jahrhundert die damals bekannte Welt mit dieser riesigen Silberplatte so detailgetreu kartografiert hat. Hättet ihr gedacht, dass seine geologischen Beschreibungen für die Normannenkönige damals so präzise waren? 🗺️",
+      "Es ist echt stark zu sehen, wie Al-Kashi den Satz des Pythagoras mit dem Kosinussatz einfach mal um die Ecken von ungleichschenkligen Dreiecken erweitert hat. Hättet ihr gedacht, dass man schon im 15. Jahrhundert solche genialen geometrischen Durchbrüche brauchte, um die Sterne zu vermessen? 📐"
     ],
     "ja": [
       "暗闇の中で光の正体を突き止めようとしたアル・ハイサムの執念には、本当に頭が下がりますよね。皆さんは、何か一つのことにトコトン没頭して真実を見つけ出そうとした経験はありますか？💡",
@@ -4353,15 +4353,6 @@
       "youtube_publish_at": "2026-12-28T13:30:00+00:00",
       "facebook_video_id": "1602953021637460",
       "facebook_publish_at": "2026-12-28T13:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "al-kashi-law-of-cosines",
-      "title": "Ghiyath al-Kashi: Wie er den Satz des Pythagoras revolutionierte",
-      "youtube_video_id": "eQ3CY-ln-I8",
-      "youtube_publish_at": "2026-12-28T13:00:00+00:00",
-      "facebook_video_id": "2114839655901997",
-      "facebook_publish_at": "2026-12-28T13:00:00+00:00"
     },
     {
       "language_code": "es",
