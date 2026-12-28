@@ -4149,8 +4149,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2581344038942583": "2026-12-25T14:16:06.948197+00:00",
-    "fb:30259068097051661": "2026-12-25T14:16:06.948197+00:00",
     "fb:2371437800272882": "2026-12-25T15:02:40.550295+00:00",
     "fb:2440728402998065": "2026-12-25T16:32:50.629608+00:00",
     "fb:1799608874459261": "2026-12-25T19:02:45.610353+00:00",
@@ -4211,7 +4209,9 @@
     "fb:1860884431823442": "2026-12-28T11:02:56.929883+00:00",
     "fb:1510524637692970": "2026-12-28T11:32:44.874989+00:00",
     "fb:1647926399983742": "2026-12-28T11:32:44.874989+00:00",
-    "fb:2114839655901997": "2026-12-28T13:02:52.468425+00:00"
+    "fb:2114839655901997": "2026-12-28T13:02:52.468425+00:00",
+    "fb:2107168609973721": "2026-12-28T14:16:14.002567+00:00",
+    "fb:1602953021637460": "2026-12-28T14:16:14.002567+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4239,7 +4239,6 @@
       "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐"
     ],
     "en": [
-      "It's wild to think that the word \"algorithm\" we use every day is actually a latinized version of Al-Khwarizmi's name. Did you ever connect the dots on where that word came from while slogging through algebra homework? 📐",
       "It blows my mind how Ulugh Beg calculated the length of a sidereal year with a margin of error of just seconds using a giant marble sextant. Have you ever tried building or measuring something with your own hands and been completely amazed by how accurate you could get without digital tools? 🔭",
       "It’s amazing how these brothers programmed automated flutes and tea-serving automata back in the 800s using nothing more than clever valves and gears. Have you ever tried tinkering with a mechanical gadget or clockwork just to figure out how its inner pieces tick? ⚙️",
       "It’s incredible how Ibn al-Haytham literally invented the scientific method just by locking himself in a Cairo room to test how light actually travels. Did you ever run a simple science experiment as a kid that completely changed how you looked at the world around you? 💡",
@@ -4248,10 +4247,10 @@
       "It’s fascinating how Al-Zarqali managed to design an astrolabe that worked for any latitude, long before modern GPS made navigation effortless. Have you ever tried using an old-school map or compass to find your way without relying on a phone? 🧭",
       "It's wild to think that the famous green color was actually added relatively late in its history, after centuries of being white and purple. Have you ever visited the Prophet's Mosque and noticed how peaceful the courtyard feels beneath it? 🌿",
       "It's mind-blowing that Al-Kashi was calculating the value of pi to 16 decimal places way back in the 15th century using just pen and paper. Have you ever tried solving a complex math problem by hand without reaching for a calculator? 📐",
-      "It’s wild realizing Thabit ibn Qurra was figuring out complex calculus to measure parabolic shapes way before modern textbooks were even a thing. Did you ever struggle through calculus in school, or were you always more of a geometry fan? 📐"
+      "It’s wild realizing Thabit ibn Qurra was figuring out complex calculus to measure parabolic shapes way before modern textbooks were even a thing. Did you ever struggle through calculus in school, or were you always more of a geometry fan? 📐",
+      "It blows my mind that Al-Idrisi literally poured 300 pounds of silver into casting a massive, hyper-accurate map of the known world way back in the 12th century. Would you trust an ancient metal map to navigate a road trip today, or are you sticking strictly to Google Maps? 🗺️"
     ],
     "fr": [
-      "Franchement, mesurer le mouvement des étoiles avec autant de précision depuis Samarcande au XVe siècle, ça donne le vertige. Est-ce que vous imaginiez qu'un souverain ait pu bâtir un observatoire d'une telle envergure au milieu de ses responsabilités politiques ? 🌌",
       "Franchement, concevoir des automates sophistiqués et des fontaines magiques dès le IXe siècle, c'est juste bluffant. Est-ce qu'il y a une invention de ces frères surprenants qui vous a particulièrement intrigué dans la vidéo ? ⚙️",
       "Franchement, enfermer la lumière dans une chambre noire au Caire pour démonter les anciennes théories de la vision, c'est du génie pur. Est-ce que vous saviez que ses expériences sur la réfraction allaient directement inspirer les plus grands physiciens des siècles plus tard ? 🕯️",
       "Franchement, voir ce modeste abri en troncs de palmier se transformer au fil des siècles en ce sanctuaire majestueux, c’est vraiment bouleversant. Est-ce qu'il y a une période de cette longue transformation qui vous a le plus touché en découvrant la vidéo ? 🕌",
@@ -4260,7 +4259,8 @@
       "Franchement, voir ce dôme qui surplombe aujourd'hui la tombe du Prophète (que la paix soit sur lui) porter autrefois cette couleur violette et blanche, ça surprend toujours. Est-ce que vous connaissiez l'histoire de ces différentes teintes avant qu'il ne devienne enfin vert ? 🌿",
       "Franchement, poser les bases des fractions décimales et simplifier l'extraction des racines bien avant l'Europe moderne, c'est du travail de titan. Est-ce qu'il y a une trouvât' de ce grand mathématicien perse qui vous a le plus surpris en regardant la vidéo ? 📐",
       "Franchement, voir Thabit ibn Qurra anticiper les méthodes du calcul intégral en calculant l'aire de paraboles bien avant l'heure, ça force le respect. Est-ce que vous soupçonniez que les mathématiciens de cette époque avaient déjà poussé la géométrie aussi loin ? 📐",
-      "Franchement, imaginer cette immense carte du monde gravée sur un disque de trois mètres de pur argent par Al-Idrisi pour le roi Roger II, c'est tout simplement vertigineux. Est-ce que vous saviez que ce chef-d'œuvre de la cartographie médiévale a nécessité quinze années de recherches et de voyages avant d'être enfin assemblé ? 🗺️"
+      "Franchement, imaginer cette immense carte du monde gravée sur un disque de trois mètres de pur argent par Al-Idrisi pour le roi Roger II, c'est tout simplement vertigineux. Est-ce que vous saviez que ce chef-d'œuvre de la cartographie médiévale a nécessité quinze années de recherches et de voyages avant d'être enfin assemblé ? 🗺️",
+      "Quel moment de \"Ghiyath al-Kashi et la révolution du théorème de Pythagore\" vous a le plus marqué ? Curieux de lire vos avis."
     ],
     "de": [
       "Es ist kaum zu glauben, dass diese automatischen Musikinstrumente und genialen Maschinen der Banu Musa Brüder im 9. Jahrhundert schon so ausgeklügelt waren – welche Erfindung aus dem Video hat euch am meisten überrascht? ⚙️",
@@ -4310,15 +4310,6 @@
       "facebook_publish_at": "2026-12-28T14:30:00+00:00"
     },
     {
-      "language_code": "en",
-      "topic_key": "al-idrisi-silver-map",
-      "title": "How a Muslim Geographer Mapped the Medieval World in Silver",
-      "youtube_video_id": "ZdVVSEsVklM",
-      "youtube_publish_at": "2026-12-28T14:00:00+00:00",
-      "facebook_video_id": "2107168609973721",
-      "facebook_publish_at": "2026-12-28T14:00:00+00:00"
-    },
-    {
       "language_code": "es",
       "topic_key": "al-kashi-law-of-cosines",
       "title": "La genialidad de Al-Kashi y el teorema que trascendió a Pitágoras",
@@ -4344,15 +4335,6 @@
       "youtube_publish_at": "2026-12-28T16:30:00+00:00",
       "facebook_video_id": "1893004541915412",
       "facebook_publish_at": "2026-12-28T16:30:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "al-kashi-law-of-cosines",
-      "title": "Ghiyath al-Kashi et la révolution du théorème de Pythagore",
-      "youtube_video_id": "jKwMPjLKOwk",
-      "youtube_publish_at": "2026-12-28T13:30:00+00:00",
-      "facebook_video_id": "1602953021637460",
-      "facebook_publish_at": "2026-12-28T13:30:00+00:00"
     },
     {
       "language_code": "es",
