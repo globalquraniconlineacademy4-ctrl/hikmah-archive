@@ -3673,7 +3673,9 @@
     "fb:2579193469237731": "2026-12-27T19:02:37.896428+00:00",
     "fb:3126763837662081": "2026-12-27T19:32:38.403207+00:00",
     "fb:4105660489738930": "2026-12-27T23:02:44.799149+00:00",
-    "fb:1912499543499467": "2026-12-28T00:32:46.376139+00:00"
+    "fb:1912499543499467": "2026-12-28T00:32:46.376139+00:00",
+    "fb:1487015156880102": "2026-12-28T01:02:48.394899+00:00",
+    "fb:1689497532265761": "2026-12-28T01:02:48.394899+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -3689,7 +3691,6 @@
       "Gente, é impressionante ver como Thabit ibn Qurra usou a geometria para antecipar conceitos fundamentais do cálculo séculos antes de Newton. Já parou para pensar em como a mente humana consegue enxergar tão longe no futuro? 📐"
     ],
     "es": [
-      "Me vuela la cabeza pensar que Ibn Sahl ya estaba calculando las leyes de la luz y la refracción siglos antes de que se inventaran los telescopios modernos. ¿Sabías que su trabajo sentó las bases para la óptica tal como la conocemos hoy? 💡",
       "Me vuela la cabeza pensar que la palabra \"álgebra\" y hasta la misma palabra \"algoritmo\" nacieron del genio de Al-Juarismi hace más de mil años en la Casa de la Sabiduría. ¿Te imaginabas que usamos su nombre y sus métodos matemáticos todos los días sin darnos cuenta? 📐",
       "Me vuela la cabeza imaginar a Ulugh Beg midiendo el cielo de Samarcanda con instrumentos gigantescos y precisión matemática hace siglos. ¿Te imaginabas que un gobernante pudiera llegar a ser un astrónomo de ese nivel? 🔭",
       "Me parece fascinante cómo estos hermanos diseñaban autómatas y fuentes mágicas hace más de mil años usando solo pura ingeniería mecánica e ingenio. ¿Cuál de sus inventos curiosos te hubiera gustado ver funcionando en persona? ⚙️",
@@ -3698,7 +3699,8 @@
       "Me fascina pensar en cómo los relatos y saberes de nuestra historia han viajado de generación en generación para llegar hasta nosotros hoy. ¿Cuál de los episodios de este archivo te ha sorprendido más hasta ahora? 📜",
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar en Toledo un astrolabe universal que servía para cualquier latitud del mundo, sin necesidad de recalcularlo todo desde cero. ¿Te imaginas el nivel de ingenio y precisión que se necesitaba hace siglos para lograr una maravilla así? 🧭",
       "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿",
-      "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢"
+      "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢",
+      "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐"
     ],
     "en": [
       "It's wild to think that the word \"algorithm\" we use every day is actually a latinized version of Al-Khwarizmi's name. Did you ever connect the dots on where that word came from while slogging through algebra homework? 📐",
@@ -3737,7 +3739,6 @@
       "Es ist echt faszinierend, wie Thabit ibn Qurra damals schon die Methoden entwickelt hat, die den Weg für die moderne Integralrechnung geebnet haben. Hättet ihr gedacht, dass diese mathematischen Grundlagen schon vor über tausend Jahren im 9. Jahrhundert gelegt wurden? 📐"
     ],
     "ja": [
-      "私たちが何気なく使っている「アルゴリズム」という言葉の由来が、千年以上前の偉大な数学者にあるなんてロマンを感じますよね。皆さんは、日常の中で使っている言葉のルーツに驚いた経験はありますか？📐",
       "何百年も昔にサマルカンドの王様が星の動きをこれほど正確に測っていたなんて、ロマンを感じずにはいられませんよね。皆さんは、夜空を見上げて思わず時間を忘れてしまったような美しい星空の思い出はありますか？✨",
       "何百年も昔にバヌ・ムースァ兄弟が設計図なしであんな複雑な自動人形を作っていたなんて、当時の人たちの発想力には本当に驚かされますよね。皆さんは、昔の人の知恵や技術で「現代でも通用するすごいな」と感じるものはありますか？⚙️",
       "暗闇の中で光の正体を突き止めようとしたアル・ハイサムの執念には、本当に頭が下がりますよね。皆さんは、何か一つのことにトコトン没頭して真実を見つけ出そうとした経験はありますか？💡",
@@ -3746,7 +3747,8 @@
       "何枚もの複雑な盤を重ねる必要がない「万能」なアストロラーベをたった一人で発明してしまうなんて、アル・ザルカリの柔軟な発想には本当に脱帽させられますよね。皆さんは、これまでに「どうしてこんなすごいアイデアが思いついたんだろう」と感動した道具や仕組みに出会ったことはありますか？ astrolabe",
       "最初は控えめな霊廟の一部だった場所が、時代を経てあの美しい「緑のドーム」へと姿を変えていく過程には、何とも言えない深い歴史のロマンを感じますよね。皆さんは、写真や映像を見て「いつか実際に訪れて、その空気を肌で感じてみたい」と心惹かれる特別な場所はありますか？🕌",
       "手作業での計算が当たり前だった時代に、円周率を小数点以下桁まで正確に求めてしまったアル＝カーシの執念には、ただただ圧倒されますよね。皆さんは、気の遠くなるような細かい作業や研究に、コツコツと没頭してやり遂げた経験はありますか？🧮",
-      "数式すらない時代に無限の広がりを計算で捉えようとしたサービット・イブン・クッラの発想力には、数学の枠を超えたロマンを感じますよね。皆さんは、現代のように便利な道具がない中で、昔の人が何かを成し遂げたエピソードで一番驚いたものは何ですか？📐"
+      "数式すらない時代に無限の広がりを計算で捉えようとしたサービット・イブン・クッラの発想力には、数学の枠を超えたロマンを感じますよね。皆さんは、現代のように便利な道具がない中で、昔の人が何かを成し遂げたエピソードで一番驚いたものは何ですか？📐",
+      "人工衛星すら無い時代に、どうやってあんなに正確な世界地図を銀で作れちゃったのか、アル＝イドリースィーの執念には本当にロマンを感じますよね。皆さんは、もし昔の世界を旅できるとしたら、まずはどの地域を描いてみたいですか？🗺️"
     ],
     "ko": [
       "알고리즘이라는 단어의 유래가 이슬람 수학자 이름에서 시작됐다는 게 새삼 정말 흥미롭더라고요. 여러분은 평소에 우리가 매일 쓰는 기술 속에 숨겨진 뜻밖의 역사적 배경을 마주하면 어떤 기분이 드시나요? 📐",
@@ -3762,15 +3764,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "thabit-ibn-qurra-calculus",
-      "title": "Thabit ibn Qurra y los Fundamentos del Cálculo Integral",
-      "youtube_video_id": "hPbjeDPWPI4",
-      "youtube_publish_at": "2026-12-28T01:00:00+00:00",
-      "facebook_video_id": "1487015156880102",
-      "facebook_publish_at": "2026-12-28T01:00:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-idrisi-silver-map",
@@ -3815,15 +3808,6 @@
       "youtube_publish_at": "2026-12-28T08:00:00+00:00",
       "facebook_video_id": "2453443235460618",
       "facebook_publish_at": "2026-12-28T08:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "al-idrisi-silver-map",
-      "title": "人工衛星もない時代、人類はどうやって地球全体を描き切ったのか？中世イスラムが生んだ伝説の巨大銀製世界地図",
-      "youtube_video_id": "pjwcCaWyKAU",
-      "youtube_publish_at": "2026-12-28T01:00:00+00:00",
-      "facebook_video_id": "1689497532265761",
-      "facebook_publish_at": "2026-12-28T01:00:00+00:00"
     },
     {
       "language_code": "ko",
