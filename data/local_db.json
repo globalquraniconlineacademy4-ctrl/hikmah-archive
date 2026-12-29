@@ -4551,8 +4551,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2689761984800782": "2026-12-26T07:55:22.661870+00:00",
-    "fb:1067808516355413": "2026-12-26T07:55:22.661870+00:00",
     "fb:1472136251345023": "2026-12-26T09:02:41.482571+00:00",
     "fb:1190953693867538": "2026-12-26T09:02:41.482571+00:00",
     "fb:2380681676098899": "2026-12-26T11:02:48.375084+00:00",
@@ -4613,7 +4611,11 @@
     "fb:2340227880093964": "2026-12-29T00:32:45.399891+00:00",
     "fb:1680838690456351": "2026-12-29T01:02:46.416816+00:00",
     "fb:1753775286111318": "2026-12-29T01:02:46.416816+00:00",
-    "fb:1541314507900946": "2026-12-29T02:02:44.343265+00:00"
+    "fb:1541314507900946": "2026-12-29T02:02:44.343265+00:00",
+    "fb:4197530440382540": "2026-12-29T08:41:25.995977+00:00",
+    "fb:2397124057808852": "2026-12-29T08:41:25.995977+00:00",
+    "fb:1580794554109117": "2026-12-29T08:41:25.995977+00:00",
+    "fb:1533795165517484": "2026-12-29T08:41:25.995977+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4653,7 +4655,6 @@
       "It’s incredible how Al-Jazari used nothing more than ingenious water flow and gravity to power a massive, automated clock tower back in the 13th century. Have you ever seen any of his other mechanical inventions in person? 💧"
     ],
     "fr": [
-      "Franchement, enfermer la lumière dans une chambre noire au Caire pour démonter les anciennes théories de la vision, c'est du génie pur. Est-ce que vous saviez que ses expériences sur la réfraction allaient directement inspirer les plus grands physiciens des siècles plus tard ? 🕯️",
       "Franchement, voir ce modeste abri en troncs de palmier se transformer au fil des siècles en ce sanctuaire majestueux, c’est vraiment bouleversant. Est-ce qu'il y a une période de cette longue transformation qui vous a le plus touché en découvrant la vidéo ? 🕌",
       "Franchement, replonger dans les manuscrits oubliés de nos bibliothèques pour en ressortir ces trésors d'histoire, ça rappelle à quel point notre héritage est riche. Est-ce qu'il y a un détail ou une figure en particulier dans cette vidéo qui vous a surpris en l'découvrant ? 📜",
       "Franchement, réussir à se passer de plusieurs plaques pour n'en garder qu'une seule universelle grâce à la géniale intuition d'Al-Zarqali à Tolède, c'est vraiment fascinant. Est-ce que vous saviez que cette astrolabe universel permettait de calculer l'heure et la position des astres peu importe l'endroit où l'on se trouvait sur Terre ? 🧭",
@@ -4662,10 +4663,10 @@
       "Franchement, voir Thabit ibn Qurra anticiper les méthodes du calcul intégral en calculant l'aire de paraboles bien avant l'heure, ça force le respect. Est-ce que vous soupçonniez que les mathématiciens de cette époque avaient déjà poussé la géométrie aussi loin ? 📐",
       "Franchement, imaginer cette immense carte du monde gravée sur un disque de trois mètres de pur argent par Al-Idrisi pour le roi Roger II, c'est tout simplement vertigineux. Est-ce que vous saviez que ce chef-d'œuvre de la cartographie médiévale a nécessité quinze années de recherches et de voyages avant d'être enfin assemblé ? 🗺️",
       "Quel moment de \"Ghiyath al-Kashi et la révolution du théorème de Pythagore\" vous a le plus marqué ? Curieux de lire vos avis.",
-      "Franchement, voir ce chef-d'œuvre d'ingénierie mécanique s'animer avec autant de précision au cœur de ce château, ça laisse vraiment rêveur. Est-ce que vous imaginiez que la technologie hydraulique du XIIe siècle pouvait être poussée à un tel niveau de complexité ? 💧"
+      "Franchement, voir ce chef-d'œuvre d'ingénierie mécanique s'animer avec autant de précision au cœur de ce château, ça laisse vraiment rêveur. Est-ce que vous imaginiez que la technologie hydraulique du XIIe siècle pouvait être poussée à un tel niveau de complexité ? 💧",
+      "Franchement, découvrir comment Mimar Sinan a réussi à faire porter le son de la voix de l'imam avec autant de clarté dans l'immensité de Süleymaniye, c'est du génie pur. Est-ce que vous imaginiez que l'acoustique de cette mosquée reposait sur une telle maîtrise de la physique ? 🏛️"
     ],
     "de": [
-      "Es ist echt beeindruckend, wie Ibn al-Haytham damals in Kairo mit seinen Lichtexperimenten die wissenschaftliche Methode komplett revolutioniert hat. Hättet ihr gedacht, dass die Grundlagen unserer heutigen Fotografie und Optik ihren Ursprung in diesen historischen Experimenten im alten Ägypten haben? 💡",
       "Es ist wirklich beeindruckend zu sehen, wie sich die Grabmoschee des Propheten über die Jahrhunderte von einer einfachen Hütte mit Palmdach zu diesem atemberaubenden architektonischen Meisterwerk mit der berühmten grünen Kuppel entwickelt hat. Hättet ihr gedacht, dass die ersten Erweiterungen damals noch so schlicht und aus einfachen Materialien gebaut waren? 🕌",
       "Es ist unglaublich spannend zu sehen, wie viele Fundstücke aus der islamischen Geschichte eigentlich noch viel zu unbekannt sind. Welcher historische Fakt aus dem Video war neu für euch? 📜",
       "Es ist genial, wie Al-Zarqali mit dem universellen Astrolabium von Toledo ein Instrument entwickelt hat, das nicht mehr an einen bestimmten Breitengrad gebunden war. Hättet ihr gedacht, dass man schon im Mittelalter ohne feste Ortsangabe den Himmel so präzise berechnen konnte? 🧭",
@@ -4674,10 +4675,10 @@
       "Es ist echt faszinierend, wie Thabit ibn Qurra damals schon die Methoden entwickelt hat, die den Weg für die moderne Integralrechnung geebnet haben. Hättet ihr gedacht, dass diese mathematischen Grundlagen schon vor über tausend Jahren im 9. Jahrhundert gelegt wurden? 📐",
       "Es ist wirklich faszinierend, wie Al-Idrisi im 12. Jahrhundert die damals bekannte Welt mit dieser riesigen Silberplatte so detailgetreu kartografiert hat. Hättet ihr gedacht, dass seine geologischen Beschreibungen für die Normannenkönige damals so präzise waren? 🗺️",
       "Es ist echt stark zu sehen, wie Al-Kashi den Satz des Pythagoras mit dem Kosinussatz einfach mal um die Ecken von ungleichschenkligen Dreiecken erweitert hat. Hättet ihr gedacht, dass man schon im 15. Jahrhundert solche genialen geometrischen Durchbrüche brauchte, um die Sterne zu vermessen? 📐",
-      "Es ist unglaublich, wie Al-Dschasari damals allein mit fließendem Wasser, Seilen und Automatikgetrieben diese riesige Schlossuhr zum Leben erweckt hat. Hättet ihr gedacht, dass man schon im Mittelalter so komplexe mechanische Abläufe ganz ohne Strom programmieren konnte? ⚙️"
+      "Es ist unglaublich, wie Al-Dschasari damals allein mit fließendem Wasser, Seilen und Automatikgetrieben diese riesige Schlossuhr zum Leben erweckt hat. Hättet ihr gedacht, dass man schon im Mittelalter so komplexe mechanische Abläufe ganz ohne Strom programmieren konnte? ⚙️",
+      "Es ist einfach unglaublich, wie Mimar Sinan damals die Akustik der Süleymaniye-Moschee so perfekt berechnet hat, dass man jede Predigt von jedem Platz aus klar hören konnte. Hättet ihr gedacht, dass er dafür sogar hohle Tongefäße in die Wände eingebaut hat? 🏛️"
     ],
     "ja": [
-      "最初はただの質素な泥壁だった場所が、時代を超えて世界中の人を見守る聖域になっていく過程には、言葉にしがたい重みを感じますよね。皆さんは、長い歴史の中で大切に守り継がれてきた場所で、実際に訪れてみたいと感じる特別な場所はありますか？🕌",
       "イスラミック・ヒストリーのなかに眠る知恵の足跡をたどっていると、昔の人たちの探究心やものづくりにかける情熱には本当に驚かされますよね。皆さんは、歴史上の人物やエピソードの中で「一番ロマンを感じるな」と思うものはありますか？📜",
       "何枚もの複雑な盤を重ねる必要がない「万能」なアストロラーベをたった一人で発明してしまうなんて、アル・ザルカリの柔軟な発想には本当に脱帽させられますよね。皆さんは、これまでに「どうしてこんなすごいアイデアが思いついたんだろう」と感動した道具や仕組みに出会ったことはありますか？ astrolabe",
       "最初は控えめな霊廟の一部だった場所が、時代を経てあの美しい「緑のドーム」へと姿を変えていく過程には、何とも言えない深い歴史のロマンを感じますよね。皆さんは、写真や映像を見て「いつか実際に訪れて、その空気を肌で感じてみたい」と心惹かれる特別な場所はありますか？🕌",
@@ -4686,10 +4687,10 @@
       "人工衛星すら無い時代に、どうやってあんなに正確な世界地図を銀で作れちゃったのか、アル＝イドリースィーの執念には本当にロマンを感じますよね。皆さんは、もし昔の世界を旅できるとしたら、まずはどの地域を描いてみたいですか？🗺️",
       "ピタゴラスの定理のその先へと視点を広げたカーシャーのひらめきには、時代を超えた美しさを感じますよね。皆さんは、一つの疑問をどこまでも突き詰めて新しい発見に至った瞬間に出会ったことはありますか？ 📐",
       "何世紀も昔に水力と歯車だけであんな複雑な仕掛けを動かしてしまうなんて、アル・ジャザリーのエンジニアリング精神には本当にワクワクさせられますよね。皆さんは、昔の人の発明や職人技の中で「どうやって作ったんだろう」と一番驚かされたものは何ですか？ ⚙️",
-      "数百年も昔に、最新の音響機器すらなかった時代にこれほど計算し尽くされた空間が作られていたなんて、スィナンの天才的な建築術には本当に圧倒されますよね。皆さんは、実際にその場へ足を踏み入れたら、まずはどんな音を響かせてその空間の広がりを感じてみたいですか？🕌"
+      "数百年も昔に、最新の音響機器すらなかった時代にこれほど計算し尽くされた空間が作られていたなんて、スィナンの天才的な建築術には本当に圧倒されますよね。皆さんは、実際にその場へ足を踏み入れたら、まずはどんな音を響かせてその空間の広がりを感じてみたいですか？🕌",
+      "砂漠の真ん中にあれほど緻密で美しい柱の森が広がっているなんて、当時の人々の技術と信仰心には本当に息をのむ思いがしますよね。皆さんは、写真や映像越しでも「一度は自分の足で訪れて空気を肌で感じてみたい」と思う場所はありますか？🏛️"
     ],
     "ko": [
-      "작은 움막에서 시작된 곳이 어떻게 전 세계 수많은 이들의 마음의 안식처가 되었는지 그 긴 세월의 흔적을 따라가다 보니 가슴이 참 뭉클해지더라고요. 여러분은 오늘 영상 속 이야기 중 모스크의 변천 과정에서 가장 마음 깊이 남았던 장소가 있으신가요? 🕌",
       "역사 책 속 한 줄로만 스쳐 지나갔던 이슬람 황금기의 발자취를 이렇게 차분히 따라가 보니 새삼 감회가 새롭더라고요. 여러분은 오늘 영상에서 마주한 수많은 이야기 중 가장 오래 여운이 남았던 장면이 어디인가요? 📜",
       "하나의 판으로 모든 위도의 별을 담아냈던 알 자르칼리의 만능 아스트롤라베를 보니, 그 정교함에 새삼 감탄하게 되더라고요. 여러분은 오늘 영상 속 발명품들 중 시대를 앞선 그 놀라운 기술력에 가장 마음이 가셨던 부분이 있으신가요? 🧭",
       "처음에는 돔이 아예 없었다는 사실을 알고 저도 적잖이 놀랐는데, 여러분은 수백 년의 세월 동안 이어진 메디나 녹색 돔의 숨은 역사 중 어떤 부분이 가장 흥미로우셨나요? 🌿",
@@ -4698,7 +4699,8 @@
       "중세에 순은 판 위에 세계를 새겨 넣었다는 사실 자체가 참 로맨틱하게 느껴지더라고요. 여러분은 오늘 영상 속 알이드리시의 지도에서 가장 흥미로웠던 지역이 어디이신가요? 🗺️",
       "피타고라스 정리 하나로 모든 삼각형의 길이를 척척 구해낼 수 있게 확장시킨 알 카시의 통찰이 새삼 대단하게 느껴지더라고요. 여러분은 오늘 영상 속 이야기 중 그의 천재성에 가장 감탄하셨던 부분이 어디인가요? 📐",
       "800년 전에 물과 기중기만으로 그 거대한 성벽 시계가 스스로 움직였다는 걸 생각할수록 정말 대단하다는 소리가 절로 나오더라고요. 여러분은 오늘 영상 속 알 자자리의 놀라운 발명품들 중에서 가장 신기했던 장치가 어떤 것이었나요? 🏰",
-      "현대 첨단 음향 장비도 없던 수백 년 전에 건축만으로 공간 전체를 울리게 만들었다는 게 편집하면서도 새삼 정말 신기하더라고요. 여러분은 오늘 영상 속 미마르 시난의 놀라운 설계 중 어떤 비밀이 가장 흥미로우셨나요? 🏛️"
+      "현대 첨단 음향 장비도 없던 수백 년 전에 건축만으로 공간 전체를 울리게 만들었다는 게 편집하면서도 새삼 정말 신기하더라고요. 여러분은 오늘 영상 속 미마르 시난의 놀라운 설계 중 어떤 비밀이 가장 흥미로우셨나요? 🏛️",
+      "로마 시대의 거대한 돌기둥들을 고스란히 품은 채 세워진 천년의 회당을 볼수록, 그 안에 담긴 시간의 결이 참 깊고 묵직하게 다가오더라고요. 여러분은 오늘 영상 속 카이루안 대모스크의 건축 이야기 중 어떤 모습이 가장 여운을 남기셨나요? 🏛️"
     ]
   },
   "pending_first_comments": [
@@ -4728,24 +4730,6 @@
       "youtube_publish_at": "2026-12-29T14:00:00+00:00",
       "facebook_video_id": "1174230512013040",
       "facebook_publish_at": "2026-12-29T14:00:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "mimar-sinan-acoustic-suleymaniye",
-      "title": "Mimar Sinan et le mystère acoustique de Süleymaniye",
-      "youtube_video_id": "3ZHm5NddH_A",
-      "youtube_publish_at": "2026-12-29T08:30:00+00:00",
-      "facebook_video_id": "4197530440382540",
-      "facebook_publish_at": "2026-12-29T08:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "mimar-sinan-acoustic-suleymaniye",
-      "title": "Mimar Sinan und das akustische Geheimnis der Süleymaniye-Moschee",
-      "youtube_video_id": "AxtAflvo0xM",
-      "youtube_publish_at": "2026-12-29T08:00:00+00:00",
-      "facebook_video_id": "2397124057808852",
-      "facebook_publish_at": "2026-12-29T08:00:00+00:00"
     },
     {
       "language_code": "es",
@@ -4791,24 +4775,6 @@
       "youtube_publish_at": "2026-12-29T13:00:00+00:00",
       "facebook_video_id": "1530179389057627",
       "facebook_publish_at": "2026-12-29T13:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "great-mosque-of-kairouan",
-      "title": "砂漠に眠る古代の森：ケイルアン大モスクの驚異的な建築美",
-      "youtube_video_id": "GUPj2p4EO68",
-      "youtube_publish_at": "2026-12-29T06:00:00+00:00",
-      "facebook_video_id": "1580794554109117",
-      "facebook_publish_at": "2026-12-29T06:00:00+00:00"
-    },
-    {
-      "language_code": "ko",
-      "topic_key": "great-mosque-of-kairouan",
-      "title": "카르타고의 기둥으로 세워진 이슬람 건축의 걸작, 카이루안 대모스크",
-      "youtube_video_id": "Pv6mpvpTnAc",
-      "youtube_publish_at": "2026-12-29T06:30:00+00:00",
-      "facebook_video_id": "1533795165517484",
-      "facebook_publish_at": "2026-12-29T06:30:00+00:00"
     },
     {
       "language_code": "es",
