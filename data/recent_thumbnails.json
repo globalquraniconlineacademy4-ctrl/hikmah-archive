@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-26T04:33:36.971017+00:00",
-      "bg_hash": "4f62cc7bb7d5e92b06869833ef441263",
-      "prompt": "A single intricate brass astrolabe resting on aged parchment, illuminated by warm lantern amber, Dark Navy Blue background, no people, no animals, no text",
-      "headlines": [
-        "El mapa estelar",
-        "O Mapa Estelar Universal",
-        "La carte céleste universelle",
-        "Die universelle Sternenkarte",
-        "The Universal Astrolabe",
-        "万能の星図",
-        "만능 천체 지도"
-      ]
-    },
-    {
       "ts": "2026-12-26T20:32:41.659798+00:00",
       "bg_hash": "f901b68cdd5406ce341636719173d868",
       "prompt": "A single grand emerald green dome against a deep twilight indigo sky, illuminated with warm antique gold lantern light, intricate Islamic architectural details, no people, no animals, no text.",
@@ -138,6 +124,20 @@
         "Das universelle Astrolabium",
         "万能アストロラーベの謎",
         "만능 아스트롤라베"
+      ]
+    },
+    {
+      "ts": "2026-12-29T20:32:17.879235+00:00",
+      "bg_hash": "abc033ec3dde584039dd915ac5aff4aa",
+      "prompt": "An intricate engraved brass astronomical computing plate resting on ancient leather manuscripts, dramatic warm lantern amber and Dark Navy Blue lighting, no people, no animals, no text",
+      "headlines": [
+        "Computadora planetaria antigua",
+        "Computador Planetário Ancestral",
+        "Le calculateur cosmique",
+        "Mechanical Planet Computer",
+        "Antiker Planetenrechner",
+        "고대 행성 컴퓨터",
+        "古代の天体計算機"
       ]
     }
   ]

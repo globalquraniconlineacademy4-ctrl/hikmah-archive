@@ -205,6 +205,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "medium",
       "created_at": "2026-12-29T05:12:34.957466+00:00"
+    },
+    {
+      "topic_key": "al-kashi-planetary-computer",
+      "topic_title": "Al-Kashi and the Planetary Computing Board",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-29T20:32:09.862689+00:00"
     }
   ],
   "used_media_ids": [
@@ -1131,6 +1138,78 @@
       "media_id": "4191991",
       "query": "islamic architecture dome architecture",
       "used_at": "2026-12-28T04:32:55.073519+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "436567",
+      "query": "antique brass astrolabe instrument architecture",
+      "used_at": "2026-12-29T20:32:10.773742+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7054784",
+      "query": "ancient arabic manuscript pages architecture",
+      "used_at": "2026-12-29T20:32:11.536646+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2882294",
+      "query": "historic metal astrolabe plate architecture",
+      "used_at": "2026-12-29T20:32:12.200797+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4793144",
+      "query": "islamic arch night sky architecture",
+      "used_at": "2026-12-29T20:32:12.797674+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8211559",
+      "query": "bronze mechanical artifact detail architecture",
+      "used_at": "2026-12-29T20:32:13.442195+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "286396",
+      "query": "islamic geometric wall pattern architecture",
+      "used_at": "2026-12-29T20:32:14.135749+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4288240",
+      "query": "courtyard reflecting pool night architecture",
+      "used_at": "2026-12-29T20:32:14.734666+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1034825",
+      "query": "ancient islamic minaret tower architecture",
+      "used_at": "2026-12-29T20:32:15.317294+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "9780493",
+      "query": "antique astrolabe mosaic tile architecture",
+      "used_at": "2026-12-29T20:32:15.942554+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "10424088",
+      "query": "historic architectural arches architecture",
+      "used_at": "2026-12-29T20:32:16.537048+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "11624",
+      "query": "vintage brass scientific instrument architecture",
+      "used_at": "2026-12-29T20:32:17.138263+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6835469",
+      "query": "islamic architecture dome architecture",
+      "used_at": "2026-12-29T20:32:17.706037+00:00"
     }
   ],
   "videos": [
@@ -4193,6 +4272,125 @@
       "facebook_publish_at": "2026-12-29T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-29T06:34:09.424760+00:00"
+    },
+    {
+      "run_id": "20261229_203205_ba0ac7",
+      "topic_key": "al-kashi-planetary-computer",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Kashí y la computadora planetaria del siglo XV",
+      "duration_sec": 54.624,
+      "youtube_video_id": "56o4tojJ2HE",
+      "youtube_url": "https://www.youtube.com/shorts/56o4tojJ2HE",
+      "youtube_publish_at": "2026-12-30T14:30:00+00:00",
+      "facebook_video_id": "2177370089530360",
+      "facebook_url": "https://www.facebook.com/reel/2177370089530360",
+      "facebook_publish_at": "2026-12-30T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T20:36:15.869376+00:00"
+    },
+    {
+      "run_id": "20261229_203205_ba0ac7",
+      "topic_key": "al-kashi-planetary-computer",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Kashi: O Gênio que Criou o Primeiro Computador Planetário",
+      "duration_sec": 57.744,
+      "youtube_video_id": "q46_X1qKJIA",
+      "youtube_url": "https://www.youtube.com/shorts/q46_X1qKJIA",
+      "youtube_publish_at": "2026-12-30T11:30:00+00:00",
+      "facebook_video_id": "40693816943594757",
+      "facebook_url": "https://www.facebook.com/reel/40693816943594757",
+      "facebook_publish_at": "2026-12-30T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T20:44:05.574697+00:00"
+    },
+    {
+      "run_id": "20261229_203205_ba0ac7",
+      "topic_key": "al-kashi-planetary-computer",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Kashi et l'incroyable ordinateur planétaire du XVe siècle",
+      "duration_sec": 53.928,
+      "youtube_video_id": "9xdjWTOquSY",
+      "youtube_url": "https://www.youtube.com/shorts/9xdjWTOquSY",
+      "youtube_publish_at": "2026-12-30T08:30:00+00:00",
+      "facebook_video_id": "2719934488831401",
+      "facebook_url": "https://www.facebook.com/reel/2719934488831401",
+      "facebook_publish_at": "2026-12-30T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T20:45:59.877189+00:00"
+    },
+    {
+      "run_id": "20261229_203205_ba0ac7",
+      "topic_key": "al-kashi-planetary-computer",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Kashi’s 15th-Century Planetary Computing Board",
+      "duration_sec": 55.8,
+      "youtube_video_id": "HuuYVqsgnSs",
+      "youtube_url": "https://www.youtube.com/shorts/HuuYVqsgnSs",
+      "youtube_publish_at": "2026-12-30T14:00:00+00:00",
+      "facebook_video_id": "2208335837223895",
+      "facebook_url": "https://www.facebook.com/reel/2208335837223895",
+      "facebook_publish_at": "2026-12-30T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T20:46:39.893587+00:00"
+    },
+    {
+      "run_id": "20261229_203205_ba0ac7",
+      "topic_key": "al-kashi-planetary-computer",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Kashi und der mechanische Planetenrechner",
+      "duration_sec": 59.688,
+      "youtube_video_id": "zbOdeY2AFPU",
+      "youtube_url": "https://www.youtube.com/shorts/zbOdeY2AFPU",
+      "youtube_publish_at": "2026-12-30T08:00:00+00:00",
+      "facebook_video_id": "4780034408952263",
+      "facebook_url": "https://www.facebook.com/reel/4780034408952263",
+      "facebook_publish_at": "2026-12-30T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T20:53:36.391245+00:00"
+    },
+    {
+      "run_id": "20261229_203205_ba0ac7",
+      "topic_key": "al-kashi-planetary-computer",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "컴퓨터 없이 어떻게 행성의 궤도를 계산했을까요? 알 카시와 천체 계산판",
+      "duration_sec": 70.944,
+      "youtube_video_id": "HdhTPiEnAA0",
+      "youtube_url": "https://www.youtube.com/shorts/HdhTPiEnAA0",
+      "youtube_publish_at": "2026-12-30T01:30:00+00:00",
+      "facebook_video_id": "1164235503058972",
+      "facebook_url": "https://www.facebook.com/reel/1164235503058972",
+      "facebook_publish_at": "2026-12-30T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T20:57:42.544200+00:00"
+    },
+    {
+      "run_id": "20261229_203205_ba0ac7",
+      "topic_key": "al-kashi-planetary-computer",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "アル・カーシーと古代の天体計算機：コンピュータ以前に宇宙の軌道を解き明かした中世イスラムの天才",
+      "duration_sec": 77.616,
+      "youtube_video_id": "kWRVFVfLU6g",
+      "youtube_url": "https://www.youtube.com/shorts/kWRVFVfLU6g",
+      "youtube_publish_at": "2026-12-30T01:00:00+00:00",
+      "facebook_video_id": "1630457218852012",
+      "facebook_url": "https://www.facebook.com/reel/1630457218852012",
+      "facebook_publish_at": "2026-12-30T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T20:57:59.731204+00:00"
     }
   ],
   "job_locks": {},
@@ -4548,6 +4746,14 @@
       "message": "Generated topic: Al-Zarqali and the Universal Safiha Astrolabe",
       "metadata": {},
       "created_at": "2026-12-29T05:12:35.717451+00:00"
+    },
+    {
+      "run_id": "20261229_203205_ba0ac7",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Kashi and the Planetary Computing Board",
+      "metadata": {},
+      "created_at": "2026-12-29T20:32:10.030417+00:00"
     }
   ],
   "first_commented_records": {
@@ -4728,6 +4934,69 @@
       "youtube_publish_at": "2026-12-30T00:30:00+00:00",
       "facebook_video_id": "1103405009463363",
       "facebook_publish_at": "2026-12-30T00:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-kashi-planetary-computer",
+      "title": "Al-Kashí y la computadora planetaria del siglo XV",
+      "youtube_video_id": "56o4tojJ2HE",
+      "youtube_publish_at": "2026-12-30T14:30:00+00:00",
+      "facebook_video_id": "2177370089530360",
+      "facebook_publish_at": "2026-12-30T14:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-kashi-planetary-computer",
+      "title": "Al-Kashi: O Gênio que Criou o Primeiro Computador Planetário",
+      "youtube_video_id": "q46_X1qKJIA",
+      "youtube_publish_at": "2026-12-30T11:30:00+00:00",
+      "facebook_video_id": "40693816943594757",
+      "facebook_publish_at": "2026-12-30T11:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-kashi-planetary-computer",
+      "title": "Al-Kashi et l'incroyable ordinateur planétaire du XVe siècle",
+      "youtube_video_id": "9xdjWTOquSY",
+      "youtube_publish_at": "2026-12-30T08:30:00+00:00",
+      "facebook_video_id": "2719934488831401",
+      "facebook_publish_at": "2026-12-30T08:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-kashi-planetary-computer",
+      "title": "Al-Kashi’s 15th-Century Planetary Computing Board",
+      "youtube_video_id": "HuuYVqsgnSs",
+      "youtube_publish_at": "2026-12-30T14:00:00+00:00",
+      "facebook_video_id": "2208335837223895",
+      "facebook_publish_at": "2026-12-30T14:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-kashi-planetary-computer",
+      "title": "Al-Kashi und der mechanische Planetenrechner",
+      "youtube_video_id": "zbOdeY2AFPU",
+      "youtube_publish_at": "2026-12-30T08:00:00+00:00",
+      "facebook_video_id": "4780034408952263",
+      "facebook_publish_at": "2026-12-30T08:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-kashi-planetary-computer",
+      "title": "컴퓨터 없이 어떻게 행성의 궤도를 계산했을까요? 알 카시와 천체 계산판",
+      "youtube_video_id": "HdhTPiEnAA0",
+      "youtube_publish_at": "2026-12-30T01:30:00+00:00",
+      "facebook_video_id": "1164235503058972",
+      "facebook_publish_at": "2026-12-30T01:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-kashi-planetary-computer",
+      "title": "アル・カーシーと古代の天体計算機：コンピュータ以前に宇宙の軌道を解き明かした中世イスラムの天才",
+      "youtube_video_id": "kWRVFVfLU6g",
+      "youtube_publish_at": "2026-12-30T01:00:00+00:00",
+      "facebook_video_id": "1630457218852012",
+      "facebook_publish_at": "2026-12-30T01:00:00+00:00"
     }
   ]
 }
