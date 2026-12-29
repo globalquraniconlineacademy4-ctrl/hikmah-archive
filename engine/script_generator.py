@@ -56,6 +56,13 @@ class ScriptGenerator:
                 time.sleep(min(20, 3 * attempt))
         raise RuntimeError(f"Gemini JSON generation failed after {retries} attempts: {last_err}")
 
+    HOOK_STYLES = (
+        ("CURIOSITY_GAP", "Open Scene 1 (first 2 seconds) with a paradoxical 'How did they do it?' question or impossible pre-modern feat (e.g., 'Without satellites, how did one 11th-century scholar measure the Earth from a mountain?')."),
+        ("BOLD_FACT", "Open Scene 1 (first 2 seconds) with a sharp, verified time-contrast fact (e.g., '1,000 years before modern aviation...' or '800 years before programmable machines...')."),
+        ("STORY_CLIFFHANGER", "Open Scene 1 (first 2 seconds) mid-scene at a high-stakes historical turning point or sealed manuscript discovery that withholds the resolution until the final scenes."),
+        ("SERIES_PART", "Frame this video as a focused 'Part 1' or standalone installment in a cohesive Golden Age series (e.g., 'Forgotten Wonders — Part 1: ...') and invite viewers to follow for the next chapter."),
+    )
+
     def generate_master_topic_and_script(
         self,
         mode: str,
@@ -66,11 +73,17 @@ class ScriptGenerator:
         spec = FORMAT_SPECS[mode]
         forbidden_block = "\n".join(f"- {t}" for t in used_topics[:150]) or "- (none yet)"
         categories_str = ", ".join(HALAL_NICHE_CATEGORIES)
+        hook_name, hook_directive = self.HOOK_STYLES[len(used_topics) % len(self.HOOK_STYLES)]
 
         topic_instruction = (
             f"Use this exact requested topic: '{custom_topic}'."
             if custom_topic.strip()
-            else f"Choose ONE fresh, deeply compelling topic from these categories: {categories_str}."
+            else (
+                f"Choose ONE fresh, high-retention topic from: {categories_str}. "
+                "Prioritize proven winning angles: forgotten Islamic inventions/engineering, "
+                "pre-modern scientific breakthroughs (astronomy, optics, medicine, cartography), "
+                "or secret architectural marvels (domes, acoustics, ancient bridges/mosques)."
+            )
         )
 
         prompt = f"""
@@ -85,9 +98,10 @@ MANDATORY RULES (STRICTLY HALAL, FACELESS & ACCURATE):
    - NEVER include humans, faces, silhouettes of people, animals, birds, horses, statues, or musical instruments in `visual_prompt`.
    - Use Dark Navy Blue (#0A1128) and Antique Gold (#D4AF37) cinematic lighting cues.
 5. AMBIENT AUDIO: For each scene, pick `ambient_sfx` ONLY from: "wind", "rain", "ocean", "space", "whoosh". (NO music, NO instruments).
-6. HIGH-RETENTION HOOK & CLOSING RULES:
+6. HIGH-RETENTION HOOK ({hook_name}) & CLOSING RULES:
    - STRICTLY BANNED INTROS: NEVER start Scene 1 with generic filler like "Welcome back", "Today we will talk about", "In this video", "Hello everyone", or "Let's explore".
-   - SCENE 1 HOOK (First 1.5-3 seconds): Open IMMEDIATELY with a dignified, historically verified contrast, little-known fact, or deep curiosity-gap question. No exaggerated clickbait or false claims.
+   - SCENE 1 HOOK ({hook_name}): {hook_directive}
+   - PACING: Keep Scene 1 crisp (8-12 words) for an immediate 2-second visual+audio punch, and maintain brisk visual progression across scenes.
    - CLOSING / LOOP ({'for Shorts' if spec.is_short else 'for Documentary'}): {'End the final scene with a resonant reflection or smooth narrative loop back to Scene 1 so viewers watch to the end and reflect in comments.' if spec.is_short else 'End with a timeless, thought-provoking takeaway.'}
 7. THUMBNAIL RULES (CLEAN & 2-4 WORDS):
    - `thumbnail_headline`: Strictly 2 to 4 punchy words that COMPLEMENT (never copy) `topic_title`.
