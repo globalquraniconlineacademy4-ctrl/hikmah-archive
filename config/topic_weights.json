@@ -1,6 +1,6 @@
 {
   "project": "hikmah-archive",
-  "generated_at": "2026-12-29T11:03:30.578693+00:00",
+  "generated_at": "2026-12-29T11:32:10.075776+00:00",
   "policy": {
     "cumulative_weight": 0.7,
     "momentum_weight": 0.3,
@@ -102,13 +102,13 @@
     }
   },
   "channels": {
-    "total_videos": 119,
+    "total_videos": 121,
     "languages": [
       {
         "lang": "pt",
-        "videos": 18,
+        "videos": 19,
         "total_views": 2563,
-        "avg_blended_score": 0.2134
+        "avg_blended_score": 0.2023
       },
       {
         "lang": "fr",
@@ -125,8 +125,8 @@
       {
         "lang": "de",
         "videos": 17,
-        "total_views": 439,
-        "avg_blended_score": 0.1013
+        "total_views": 440,
+        "avg_blended_score": 0.1014
       },
       {
         "lang": "es",
@@ -136,9 +136,9 @@
       },
       {
         "lang": "ko",
-        "videos": 17,
-        "total_views": 292,
-        "avg_blended_score": 0.0857
+        "videos": 18,
+        "total_views": 296,
+        "avg_blended_score": 0.0812
       },
       {
         "lang": "ja",
@@ -156,15 +156,15 @@
       },
       {
         "category": "Muslim Scientists & Inventions",
-        "videos": 93,
-        "total_views": 4219,
-        "avg_blended_score": 0.1092
+        "videos": 94,
+        "total_views": 4224,
+        "avg_blended_score": 0.1081
       },
       {
         "category": "Historic Architecture",
-        "videos": 18,
+        "videos": 19,
         "total_views": 1362,
-        "avg_blended_score": 0.0924
+        "avg_blended_score": 0.0876
       },
       {
         "category": "Forgotten Scholars & Polymaths",
@@ -186,9 +186,9 @@
       }
     ],
     "category_weights": {
-      "Islamic Golden Age": 0.3846,
-      "Muslim Scientists & Inventions": 0.1979,
-      "Historic Architecture": 0.1675,
+      "Islamic Golden Age": 0.3902,
+      "Muslim Scientists & Inventions": 0.1988,
+      "Historic Architecture": 0.1611,
       "Forgotten Scholars & Polymaths": 0.0833,
       "Islamic Architecture & Civilization": 0.0833,
       "Sacred Knowledge & Manuscripts": 0.0833
