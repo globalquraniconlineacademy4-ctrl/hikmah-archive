@@ -198,6 +198,13 @@
       "category": "Historic Architecture",
       "video_mode": "short",
       "created_at": "2026-12-29T01:32:04.262849+00:00"
+    },
+    {
+      "topic_key": "al-zarqali-and-the-safiha",
+      "topic_title": "Al-Zarqali and the Universal Safiha Astrolabe",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "medium",
+      "created_at": "2026-12-29T05:12:34.957466+00:00"
     }
   ],
   "used_media_ids": [
@@ -4067,6 +4074,125 @@
       "facebook_publish_at": "2026-12-29T06:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-29T01:53:14.228679+00:00"
+    },
+    {
+      "run_id": "20261229_051042_7a685b",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "El Astrolabio Universal de Al-Zarqali: La Genialidad de Al-Andalus",
+      "duration_sec": 662.376,
+      "youtube_video_id": "IiKlEDn3GcY",
+      "youtube_url": "https://www.youtube.com/watch?v=IiKlEDn3GcY",
+      "youtube_publish_at": "2026-12-30T01:00:00+00:00",
+      "facebook_video_id": "41510728851873609",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/41510728851873609",
+      "facebook_publish_at": "2026-12-30T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T05:39:31.705772+00:00"
+    },
+    {
+      "run_id": "20261229_051042_7a685b",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Zarqali e o Astrolábio Universal que Revolucionou os Céus",
+      "duration_sec": 667.872,
+      "youtube_video_id": "l3ncDsQDp0o",
+      "youtube_url": "https://www.youtube.com/watch?v=l3ncDsQDp0o",
+      "youtube_publish_at": "2026-12-29T22:30:00+00:00",
+      "facebook_video_id": "1013336758156422",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/1013336758156422",
+      "facebook_publish_at": "2026-12-29T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T05:42:19.562539+00:00"
+    },
+    {
+      "run_id": "20261229_051042_7a685b",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Zarqali's Masterpiece: The Invention of the Universal Safiha Astrolabe",
+      "duration_sec": 701.688,
+      "youtube_video_id": "E5ymTAP9Tu4",
+      "youtube_url": "https://www.youtube.com/watch?v=E5ymTAP9Tu4",
+      "youtube_publish_at": "2026-12-30T00:30:00+00:00",
+      "facebook_video_id": "1103405009463363",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/1103405009463363",
+      "facebook_publish_at": "2026-12-30T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T05:59:13.587157+00:00"
+    },
+    {
+      "run_id": "20261229_051042_7a685b",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Zarqali et la Safiha : L'Astrolabe Universel d'Al-Andalus",
+      "duration_sec": 628.824,
+      "youtube_video_id": "DXI8n8N1Z6M",
+      "youtube_url": "https://www.youtube.com/watch?v=DXI8n8N1Z6M",
+      "youtube_publish_at": "2026-12-29T19:00:00+00:00",
+      "facebook_video_id": "2144889349548682",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/2144889349548682",
+      "facebook_publish_at": "2026-12-29T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T06:10:22.410589+00:00"
+    },
+    {
+      "run_id": "20261229_051042_7a685b",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Al-Zarqali: Das universelle Astrolabium aus Al-Andalus",
+      "duration_sec": 655.08,
+      "youtube_video_id": "GSLqh90fehg",
+      "youtube_url": "https://www.youtube.com/watch?v=GSLqh90fehg",
+      "youtube_publish_at": "2026-12-29T18:30:00+00:00",
+      "facebook_video_id": "1197998345945482",
+      "facebook_url": "https://www.facebook.com/1430916140114831/videos/1197998345945482",
+      "facebook_publish_at": "2026-12-29T18:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T06:16:20.107509+00:00"
+    },
+    {
+      "run_id": "20261229_051042_7a685b",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "あらゆる緯度をひとつに：アル・ザルカリと万能アストロラーベ「サフィーハ」",
+      "duration_sec": 657.048,
+      "youtube_video_id": "iAj1LeIup5o",
+      "youtube_url": "https://www.youtube.com/watch?v=iAj1LeIup5o",
+      "youtube_publish_at": "2026-12-29T11:00:00+00:00",
+      "facebook_video_id": "1175438912009471",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/1175438912009471",
+      "facebook_publish_at": "2026-12-29T11:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T06:27:55.759891+00:00"
+    },
+    {
+      "run_id": "20261229_051042_7a685b",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "지구상 어디서나 별을 읽다: 알-자르칼리와 범용 아스트롤라베 '사피하'",
+      "duration_sec": 679.056,
+      "youtube_video_id": "qm1aFM1JUdE",
+      "youtube_url": "https://www.youtube.com/watch?v=qm1aFM1JUdE",
+      "youtube_publish_at": "2026-12-29T11:30:00+00:00",
+      "facebook_video_id": "1181849657925397",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1181849657925397",
+      "facebook_publish_at": "2026-12-29T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-29T06:34:09.424760+00:00"
     }
   ],
   "job_locks": {},
@@ -4414,6 +4540,14 @@
       "message": "Generated topic: The Architectural Marvel of the Great Mosque of Kairouan",
       "metadata": {},
       "created_at": "2026-12-29T01:32:04.682561+00:00"
+    },
+    {
+      "run_id": "20261229_051042_7a685b",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Zarqali and the Universal Safiha Astrolabe",
+      "metadata": {},
+      "created_at": "2026-12-29T05:12:35.717451+00:00"
     }
   ],
   "first_commented_records": {
@@ -4675,6 +4809,69 @@
       "youtube_publish_at": "2026-12-29T06:30:00+00:00",
       "facebook_video_id": "1533795165517484",
       "facebook_publish_at": "2026-12-29T06:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "title": "El Astrolabio Universal de Al-Zarqali: La Genialidad de Al-Andalus",
+      "youtube_video_id": "IiKlEDn3GcY",
+      "youtube_publish_at": "2026-12-30T01:00:00+00:00",
+      "facebook_video_id": "41510728851873609",
+      "facebook_publish_at": "2026-12-30T01:00:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "title": "Al-Zarqali e o Astrolábio Universal que Revolucionou os Céus",
+      "youtube_video_id": "l3ncDsQDp0o",
+      "youtube_publish_at": "2026-12-29T22:30:00+00:00",
+      "facebook_video_id": "1013336758156422",
+      "facebook_publish_at": "2026-12-29T22:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "title": "Al-Zarqali's Masterpiece: The Invention of the Universal Safiha Astrolabe",
+      "youtube_video_id": "E5ymTAP9Tu4",
+      "youtube_publish_at": "2026-12-30T00:30:00+00:00",
+      "facebook_video_id": "1103405009463363",
+      "facebook_publish_at": "2026-12-30T00:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "title": "Al-Zarqali et la Safiha : L'Astrolabe Universel d'Al-Andalus",
+      "youtube_video_id": "DXI8n8N1Z6M",
+      "youtube_publish_at": "2026-12-29T19:00:00+00:00",
+      "facebook_video_id": "2144889349548682",
+      "facebook_publish_at": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "title": "Al-Zarqali: Das universelle Astrolabium aus Al-Andalus",
+      "youtube_video_id": "GSLqh90fehg",
+      "youtube_publish_at": "2026-12-29T18:30:00+00:00",
+      "facebook_video_id": "1197998345945482",
+      "facebook_publish_at": "2026-12-29T18:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "title": "あらゆる緯度をひとつに：アル・ザルカリと万能アストロラーベ「サフィーハ」",
+      "youtube_video_id": "iAj1LeIup5o",
+      "youtube_publish_at": "2026-12-29T11:00:00+00:00",
+      "facebook_video_id": "1175438912009471",
+      "facebook_publish_at": "2026-12-29T11:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-zarqali-and-the-safiha",
+      "title": "지구상 어디서나 별을 읽다: 알-자르칼리와 범용 아스트롤라베 '사피하'",
+      "youtube_video_id": "qm1aFM1JUdE",
+      "youtube_publish_at": "2026-12-29T11:30:00+00:00",
+      "facebook_video_id": "1181849657925397",
+      "facebook_publish_at": "2026-12-29T11:30:00+00:00"
     }
   ]
 }
