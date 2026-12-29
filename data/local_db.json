@@ -4345,7 +4345,9 @@
     "fb:1718434096601869": "2026-12-28T19:02:47.498659+00:00",
     "fb:4560360927510065": "2026-12-28T19:32:46.443080+00:00",
     "fb:1830576341501670": "2026-12-28T23:02:45.678504+00:00",
-    "fb:2340227880093964": "2026-12-29T00:32:45.399891+00:00"
+    "fb:2340227880093964": "2026-12-29T00:32:45.399891+00:00",
+    "fb:1680838690456351": "2026-12-29T01:02:46.416816+00:00",
+    "fb:1753775286111318": "2026-12-29T01:02:46.416816+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4361,7 +4363,6 @@
       "Gente, é impressionante como Al-Jazari conseguiu misturar engenharia hidráulica e arte pura para criar aquele relógio de água gigante em formato de castelo. Você já imaginou como seria ver essa incrível máquina funcionando ao vivo na Idade Média? ⏳"
     ],
     "es": [
-      "Me parece fascinante cómo estos hermanos diseñaban autómatas y fuentes mágicas hace más de mil años usando solo pura ingeniería mecánica e ingenio. ¿Cuál de sus inventos curiosos te hubiera gustado ver funcionando en persona? ⚙️",
       "Me vuela la cabeza pensar cómo Ibn al-Haytham se encerró a estudiar el comportamiento de la luz en una habitación oscura de El Cairo, sentando las bases del método científico que usamos hoy. ¿Sabías que fue él quien demostró por primera vez que los ojos no emiten rayos, sino que captan la luz que reflejan los objetos? 💡",
       "Me vuela la cabeza pensar en cómo un simple espacio de tierra y troncos de palmera bajo el sol de Medina terminó convirtiéndose en este santuario majestuoso con su icónica Cúpula Verde. ¿Sabías cuál fue el propósito original del rincón más sagrado de la mezquita en tiempos del Profeta? 🕌",
       "Me fascina pensar en cómo los relatos y saberes de nuestra historia han viajado de generación en generación para llegar hasta nosotros hoy. ¿Cuál de los episodios de este archivo te ha sorprendido más hasta ahora? 📜",
@@ -4370,7 +4371,8 @@
       "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢",
       "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐",
       "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️",
-      "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐"
+      "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐",
+      "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️"
     ],
     "en": [
       "It’s incredible how Ibn al-Haytham literally invented the scientific method just by locking himself in a Cairo room to test how light actually travels. Did you ever run a simple science experiment as a kid that completely changed how you looked at the world around you? 💡",
@@ -4409,7 +4411,6 @@
       "Es ist unglaublich, wie Al-Dschasari damals allein mit fließendem Wasser, Seilen und Automatikgetrieben diese riesige Schlossuhr zum Leben erweckt hat. Hättet ihr gedacht, dass man schon im Mittelalter so komplexe mechanische Abläufe ganz ohne Strom programmieren konnte? ⚙️"
     ],
     "ja": [
-      "暗闇の中で光の正体を突き止めようとしたアル・ハイサムの執念には、本当に頭が下がりますよね。皆さんは、何か一つのことにトコトン没頭して真実を見つけ出そうとした経験はありますか？💡",
       "最初はただの質素な泥壁だった場所が、時代を超えて世界中の人を見守る聖域になっていく過程には、言葉にしがたい重みを感じますよね。皆さんは、長い歴史の中で大切に守り継がれてきた場所で、実際に訪れてみたいと感じる特別な場所はありますか？🕌",
       "イスラミック・ヒストリーのなかに眠る知恵の足跡をたどっていると、昔の人たちの探究心やものづくりにかける情熱には本当に驚かされますよね。皆さんは、歴史上の人物やエピソードの中で「一番ロマンを感じるな」と思うものはありますか？📜",
       "何枚もの複雑な盤を重ねる必要がない「万能」なアストロラーベをたった一人で発明してしまうなんて、アル・ザルカリの柔軟な発想には本当に脱帽させられますよね。皆さんは、これまでに「どうしてこんなすごいアイデアが思いついたんだろう」と感動した道具や仕組みに出会ったことはありますか？ astrolabe",
@@ -4418,7 +4419,8 @@
       "数式すらない時代に無限の広がりを計算で捉えようとしたサービット・イブン・クッラの発想力には、数学の枠を超えたロマンを感じますよね。皆さんは、現代のように便利な道具がない中で、昔の人が何かを成し遂げたエピソードで一番驚いたものは何ですか？📐",
       "人工衛星すら無い時代に、どうやってあんなに正確な世界地図を銀で作れちゃったのか、アル＝イドリースィーの執念には本当にロマンを感じますよね。皆さんは、もし昔の世界を旅できるとしたら、まずはどの地域を描いてみたいですか？🗺️",
       "ピタゴラスの定理のその先へと視点を広げたカーシャーのひらめきには、時代を超えた美しさを感じますよね。皆さんは、一つの疑問をどこまでも突き詰めて新しい発見に至った瞬間に出会ったことはありますか？ 📐",
-      "何世紀も昔に水力と歯車だけであんな複雑な仕掛けを動かしてしまうなんて、アル・ジャザリーのエンジニアリング精神には本当にワクワクさせられますよね。皆さんは、昔の人の発明や職人技の中で「どうやって作ったんだろう」と一番驚かされたものは何ですか？ ⚙️"
+      "何世紀も昔に水力と歯車だけであんな複雑な仕掛けを動かしてしまうなんて、アル・ジャザリーのエンジニアリング精神には本当にワクワクさせられますよね。皆さんは、昔の人の発明や職人技の中で「どうやって作ったんだろう」と一番驚かされたものは何ですか？ ⚙️",
+      "数百年も昔に、最新の音響機器すらなかった時代にこれほど計算し尽くされた空間が作られていたなんて、スィナンの天才的な建築術には本当に圧倒されますよね。皆さんは、実際にその場へ足を踏み入れたら、まずはどんな音を響かせてその空間の広がりを感じてみたいですか？🕌"
     ],
     "ko": [
       "캄캄한 방안에 홀로 앉아 빛의 진짜 정체를 쫓았을 이븐 알하이삼의 끈기가 새삼 참 대단하게 느껴지더라고요. 여러분은 오늘 영상 속 이야기 중 카이로의 어둠 속에서 빛의 비밀을 밝혀낸 그 순간이 어떻게 다가오셨나요? 🌙",
@@ -4434,15 +4436,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-jazari-castle-water-clock",
-      "title": "El prodigioso reloj de agua que maravilló al mundo islámico",
-      "youtube_video_id": "27z_5j6E-Us",
-      "youtube_publish_at": "2026-12-29T01:00:00+00:00",
-      "facebook_video_id": "1680838690456351",
-      "facebook_publish_at": "2026-12-29T01:00:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "mimar-sinan-acoustic-suleymaniye",
@@ -4487,15 +4480,6 @@
       "youtube_publish_at": "2026-12-29T08:00:00+00:00",
       "facebook_video_id": "2397124057808852",
       "facebook_publish_at": "2026-12-29T08:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "mimar-sinan-acoustic-suleymaniye",
-      "title": "巨大ドームに隠された美マール・スィナンの驚異的な音響設計の秘密",
-      "youtube_video_id": "NruSq7mTDVc",
-      "youtube_publish_at": "2026-12-29T01:00:00+00:00",
-      "facebook_video_id": "1753775286111318",
-      "facebook_publish_at": "2026-12-29T01:00:00+00:00"
     },
     {
       "language_code": "ko",
