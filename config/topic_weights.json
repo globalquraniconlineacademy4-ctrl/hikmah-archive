@@ -1,6 +1,6 @@
 {
   "project": "hikmah-archive",
-  "generated_at": "2026-12-29T10:09:59.923703+00:00",
+  "generated_at": "2026-12-29T10:39:32.196714+00:00",
   "policy": {
     "cumulative_weight": 0.7,
     "momentum_weight": 0.3,
@@ -108,19 +108,19 @@
         "lang": "pt",
         "videos": 18,
         "total_views": 2563,
-        "avg_blended_score": 0.2133
+        "avg_blended_score": 0.2134
       },
       {
         "lang": "fr",
         "videos": 17,
-        "total_views": 634,
-        "avg_blended_score": 0.1152
+        "total_views": 644,
+        "avg_blended_score": 0.1158
       },
       {
         "lang": "en",
         "videos": 17,
-        "total_views": 829,
-        "avg_blended_score": 0.1106
+        "total_views": 830,
+        "avg_blended_score": 0.1107
       },
       {
         "lang": "de",
@@ -132,7 +132,7 @@
         "lang": "es",
         "videos": 16,
         "total_views": 364,
-        "avg_blended_score": 0.0884
+        "avg_blended_score": 0.0885
       },
       {
         "lang": "ko",
@@ -157,14 +157,14 @@
       {
         "category": "Muslim Scientists & Inventions",
         "videos": 92,
-        "total_views": 4215,
-        "avg_blended_score": 0.1103
+        "total_views": 4218,
+        "avg_blended_score": 0.1104
       },
       {
         "category": "Historic Architecture",
         "videos": 18,
-        "total_views": 1357,
-        "avg_blended_score": 0.0921
+        "total_views": 1365,
+        "avg_blended_score": 0.0926
       },
       {
         "category": "Forgotten Scholars & Polymaths",
@@ -186,9 +186,9 @@
       }
     ],
     "category_weights": {
-      "Islamic Golden Age": 0.3839,
-      "Muslim Scientists & Inventions": 0.1995,
-      "Historic Architecture": 0.1666,
+      "Islamic Golden Age": 0.3833,
+      "Muslim Scientists & Inventions": 0.1994,
+      "Historic Architecture": 0.1673,
       "Forgotten Scholars & Polymaths": 0.0833,
       "Islamic Architecture & Civilization": 0.0833,
       "Sacred Knowledge & Manuscripts": 0.0833

@@ -1,5 +1,5 @@
 # Hikmah Archive — Dual-Source Topic & Performance Audit
-- Updated: `2026-12-29 10:09 UTC`
+- Updated: `2026-12-29 10:39 UTC`
 - Filter: videos `>= 48h` old | Blend: `70%` cumulative + `30%` recent momentum | Weights: `75%` top / `25%` exploration
 
 ## Facebook Pages (7 Languages) — 115 Audited Videos
@@ -26,20 +26,20 @@
 ## YouTube Channels (7 Languages) — 118 Audited Videos
 | Rank | Lang | Videos | Total Views | Blended Score |
 | ---: | :--- | ---: | ---: | ---: |
-| 1 | `pt` | 18 | 2563 | 0.2133 |
-| 2 | `fr` | 17 | 634 | 0.1152 |
-| 3 | `en` | 17 | 829 | 0.1106 |
+| 1 | `pt` | 18 | 2563 | 0.2134 |
+| 2 | `fr` | 17 | 644 | 0.1158 |
+| 3 | `en` | 17 | 830 | 0.1107 |
 | 4 | `de` | 17 | 439 | 0.1013 |
-| 5 | `es` | 16 | 364 | 0.0884 |
+| 5 | `es` | 16 | 364 | 0.0885 |
 | 6 | `ko` | 17 | 292 | 0.0857 |
 | 7 | `ja` | 16 | 493 | 0.077 |
 
 ### Channel Category Weights (75% Top / 25% Explore)
 | Category | Videos | Views | Weight |
 | :--- | ---: | ---: | ---: |
-| Islamic Golden Age | 8 | 42 | 38.39% |
-| Muslim Scientists & Inventions | 92 | 4215 | 19.95% |
-| Historic Architecture | 18 | 1357 | 16.66% |
+| Islamic Golden Age | 8 | 42 | 38.33% |
+| Muslim Scientists & Inventions | 92 | 4218 | 19.94% |
+| Historic Architecture | 18 | 1365 | 16.73% |
 | Forgotten Scholars & Polymaths | 0 | 0 | 8.33% |
 | Islamic Architecture & Civilization | 0 | 0 | 8.33% |
 | Sacred Knowledge & Manuscripts | 0 | 0 | 8.33% |
