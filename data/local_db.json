@@ -4551,7 +4551,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2250800312531705": "2026-12-26T14:32:10.289884+00:00",
     "fb:1016290804460789": "2026-12-26T16:33:10.073021+00:00",
     "fb:2618818241964501": "2026-12-26T19:03:08.783637+00:00",
     "fb:1462693932278264": "2026-12-26T19:03:08.783637+00:00",
@@ -4613,7 +4612,8 @@
     "fb:1181849657925397": "2026-12-29T11:32:55.956285+00:00",
     "fb:1530179389057627": "2026-12-29T13:02:50.633940+00:00",
     "fb:1174230512013040": "2026-12-29T14:16:08.992985+00:00",
-    "fb:1872503163950588": "2026-12-29T14:16:08.992985+00:00"
+    "fb:1872503163950588": "2026-12-29T14:16:08.992985+00:00",
+    "fb:1871312444532463": "2026-12-29T15:02:50.170226+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4629,7 +4629,6 @@
       "Gente, é genial ver como Mimar Sinan usou jarras de cerâmica vazias e galerias ocultas para fazer com que a voz do imã chegasse perfeitamente a cada canto da Mesquita de Süleymaniye sem microfone. Você já tinha reparado em algum detalhe de engenharia acústica nas mesquitas antigas? 🏛️"
     ],
     "es": [
-      "Me vuela la cabeza pensar cómo Ibn al-Haytham se encerró a estudiar el comportamiento de la luz en una habitación oscura de El Cairo, sentando las bases del método científico que usamos hoy. ¿Sabías que fue él quien demostró por primera vez que los ojos no emiten rayos, sino que captan la luz que reflejan los objetos? 💡",
       "Me vuela la cabeza pensar en cómo un simple espacio de tierra y troncos de palmera bajo el sol de Medina terminó convirtiéndose en este santuario majestuoso con su icónica Cúpula Verde. ¿Sabías cuál fue el propósito original del rincón más sagrado de la mezquita en tiempos del Profeta? 🕌",
       "Me fascina pensar en cómo los relatos y saberes de nuestra historia han viajado de generación en generación para llegar hasta nosotros hoy. ¿Cuál de los episodios de este archivo te ha sorprendido más hasta ahora? 📜",
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar en Toledo un astrolabe universal que servía para cualquier latitud del mundo, sin necesidad de recalcularlo todo desde cero. ¿Te imaginas el nivel de ingenio y precisión que se necesitaba hace siglos para lograr una maravilla así? 🧭",
@@ -4638,7 +4637,8 @@
       "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐",
       "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️",
       "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐",
-      "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️"
+      "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️",
+      "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌"
     ],
     "en": [
       "It's crazy to realize that the Green Dome we all recognize today actually started out as just a simple enclosure around the Prophet's final resting place. Have you ever stood in the Prophet's Mosque and tried to picture what the original mud-brick walls looked like back in the early days? 🕌",
@@ -4702,15 +4702,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "mimar-sinan-acoustic-suleymaniye",
-      "title": "El genio oculto detrás del sonido sagrado de Sinan",
-      "youtube_video_id": "dHYYw-LK1wY",
-      "youtube_publish_at": "2026-12-29T14:30:00+00:00",
-      "facebook_video_id": "1871312444532463",
-      "facebook_publish_at": "2026-12-29T14:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "great-mosque-of-kairouan",
