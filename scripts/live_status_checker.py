@@ -74,6 +74,28 @@ def _check_youtube_channel(ch: dict) -> Dict:
         return {"ok": False, "error": str(exc)[:60]}
 
 
+def get_facebook_video_insights(video_id: str, token: str) -> Dict:
+    """Fetch video_insights metrics for a Facebook video ID (requires read_insights)."""
+    try:
+        resp = requests.get(
+            f"https://graph.facebook.com/v21.0/{video_id}/video_insights",
+            params={"access_token": token},
+            timeout=15,
+        )
+        if resp.status_code != 200:
+            return {"ok": False, "status_code": resp.status_code, "error": f"HTTP {resp.status_code}"}
+        items = resp.json().get("data", [])
+        metrics = {}
+        for item in items:
+            name = item.get("name")
+            vals = item.get("values") or []
+            if name and vals:
+                metrics[name] = vals[-1].get("value")
+        return {"ok": True, "status_code": 200, "metrics_count": len(items), "metrics": metrics}
+    except Exception as exc:
+        return {"ok": False, "status_code": 0, "error": str(exc)[:60]}
+
+
 def _check_facebook_page(ch: dict) -> Dict:
     page_id = os.getenv(ch["fb_page_id_env"], "").strip()
     token = os.getenv(ch["fb_token_env"], "").strip()
@@ -89,9 +111,54 @@ def _check_facebook_page(ch: dict) -> Dict:
         if resp.status_code != 200:
             return {"ok": False, "error": f"HTTP {resp.status_code}"}
         data = resp.json()
-        return {"ok": True, "followers": int(data.get("followers_count", data.get("fan_count", 0)))}
+        result: Dict = {"ok": True, "followers": int(data.get("followers_count", data.get("fan_count", 0)))}
+
+        v_resp = requests.get(
+            f"https://graph.facebook.com/v21.0/{page_id}/videos",
+            params={"fields": "id", "limit": 1, "access_token": token},
+            timeout=15,
+        )
+        if v_resp.status_code == 200:
+            vids = v_resp.json().get("data") or []
+            if vids:
+                vi = get_facebook_video_insights(vids[0]["id"], token)
+                result["insights_ok"] = vi.get("ok", False)
+                result["insights_status"] = vi.get("status_code", 0)
+        return result
     except Exception as exc:
         return {"ok": False, "error": str(exc)[:60]}
+
+
+def check_all_video_insights() -> List[Dict]:
+    """Verify video_insights HTTP 200 across all 7 configured Facebook pages."""
+    channels = get_channels("all")
+    results: List[Dict] = []
+    for idx, lang, flag, label in CHANNEL_DISPLAY:
+        ch = channels[lang]
+        page_id = os.getenv(ch["fb_page_id_env"], "").strip()
+        token = os.getenv(ch["fb_token_env"], "").strip()
+        if not (page_id and token):
+            results.append({"lang": lang, "label": label, "ok": False, "status_code": 0, "error": "Not configured"})
+            continue
+        v_resp = requests.get(
+            f"https://graph.facebook.com/v21.0/{page_id}/videos",
+            params={"fields": "id", "limit": 1, "access_token": token},
+            timeout=15,
+        )
+        vids = v_resp.json().get("data", []) if v_resp.status_code == 200 else []
+        if not vids:
+            results.append({"lang": lang, "label": label, "ok": False, "status_code": v_resp.status_code, "error": "No videos"})
+            continue
+        vi = get_facebook_video_insights(vids[0]["id"], token)
+        results.append({
+            "lang": lang,
+            "label": label,
+            "video_id": vids[0]["id"],
+            "ok": vi.get("ok", False),
+            "status_code": vi.get("status_code", 0),
+            "metrics_count": vi.get("metrics_count", 0),
+        })
+    return results
 
 
 def build_status_report() -> str:
@@ -116,4 +183,10 @@ def build_status_report() -> str:
 
 
 if __name__ == "__main__":
-    print(build_status_report())
+    import sys
+
+    if "--insights" in sys.argv:
+        for row in check_all_video_insights():
+            print(row)
+    else:
+        print(build_status_report())

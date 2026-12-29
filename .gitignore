@@ -1,7 +1,9 @@
 # Environment & Secrets
 .env
+.env.bak
 .env.local
 .env.*.local
+backups/
 token.json
 client_secret.json
 *.pem
