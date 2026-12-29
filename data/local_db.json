@@ -4551,8 +4551,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1852605052527029": "2026-12-26T14:16:08.575440+00:00",
-    "fb:1784682236649778": "2026-12-26T14:16:08.575440+00:00",
     "fb:2250800312531705": "2026-12-26T14:32:10.289884+00:00",
     "fb:1016290804460789": "2026-12-26T16:33:10.073021+00:00",
     "fb:2618818241964501": "2026-12-26T19:03:08.783637+00:00",
@@ -4613,7 +4611,9 @@
     "fb:1175438912009471": "2026-12-29T11:02:46.049481+00:00",
     "fb:1220853257137251": "2026-12-29T11:32:55.956285+00:00",
     "fb:1181849657925397": "2026-12-29T11:32:55.956285+00:00",
-    "fb:1530179389057627": "2026-12-29T13:02:50.633940+00:00"
+    "fb:1530179389057627": "2026-12-29T13:02:50.633940+00:00",
+    "fb:1174230512013040": "2026-12-29T14:16:08.992985+00:00",
+    "fb:1872503163950588": "2026-12-29T14:16:08.992985+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4641,7 +4641,6 @@
       "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️"
     ],
     "en": [
-      "It’s incredible how Ibn al-Haytham literally invented the scientific method just by locking himself in a Cairo room to test how light actually travels. Did you ever run a simple science experiment as a kid that completely changed how you looked at the world around you? 💡",
       "It's crazy to realize that the Green Dome we all recognize today actually started out as just a simple enclosure around the Prophet's final resting place. Have you ever stood in the Prophet's Mosque and tried to picture what the original mud-brick walls looked like back in the early days? 🕌",
       "It’s incredible how centuries ago, Islamic scholars were mapping the stars and translating ancient philosophies just to preserve knowledge for future generations. What’s a piece of history you wish was taught in everyday classrooms? 🌙",
       "It’s fascinating how Al-Zarqali managed to design an astrolabe that worked for any latitude, long before modern GPS made navigation effortless. Have you ever tried using an old-school map or compass to find your way without relying on a phone? 🧭",
@@ -4650,10 +4649,10 @@
       "It’s wild realizing Thabit ibn Qurra was figuring out complex calculus to measure parabolic shapes way before modern textbooks were even a thing. Did you ever struggle through calculus in school, or were you always more of a geometry fan? 📐",
       "It blows my mind that Al-Idrisi literally poured 300 pounds of silver into casting a massive, hyper-accurate map of the known world way back in the 12th century. Would you trust an ancient metal map to navigate a road trip today, or are you sticking strictly to Google Maps? 🗺️",
       "It’s amazing how Al-Kashi took a basic geometric rule we all learned in school and expanded it to work for literally any triangle, all without a calculator in sight. Do you actually enjoy working through geometry puzzles, or did math class give you a headache? 📐",
-      "It’s incredible how Al-Jazari used nothing more than ingenious water flow and gravity to power a massive, automated clock tower back in the 13th century. Have you ever seen any of his other mechanical inventions in person? 💧"
+      "It’s incredible how Al-Jazari used nothing more than ingenious water flow and gravity to power a massive, automated clock tower back in the 13th century. Have you ever seen any of his other mechanical inventions in person? 💧",
+      "It’s incredible how Sinan tested the acoustics in Süleymaniye by whispering from the back of the hall and actually hearing it bounce off every single dome. Have you ever noticed just how peaceful the atmosphere feels inside compared to the busy streets outside? 🕌"
     ],
     "fr": [
-      "Franchement, voir ce modeste abri en troncs de palmier se transformer au fil des siècles en ce sanctuaire majestueux, c’est vraiment bouleversant. Est-ce qu'il y a une période de cette longue transformation qui vous a le plus touché en découvrant la vidéo ? 🕌",
       "Franchement, replonger dans les manuscrits oubliés de nos bibliothèques pour en ressortir ces trésors d'histoire, ça rappelle à quel point notre héritage est riche. Est-ce qu'il y a un détail ou une figure en particulier dans cette vidéo qui vous a surpris en l'découvrant ? 📜",
       "Franchement, réussir à se passer de plusieurs plaques pour n'en garder qu'une seule universelle grâce à la géniale intuition d'Al-Zarqali à Tolède, c'est vraiment fascinant. Est-ce que vous saviez que cette astrolabe universel permettait de calculer l'heure et la position des astres peu importe l'endroit où l'on se trouvait sur Terre ? 🧭",
       "Franchement, voir ce dôme qui surplombe aujourd'hui la tombe du Prophète (que la paix soit sur lui) porter autrefois cette couleur violette et blanche, ça surprend toujours. Est-ce que vous connaissiez l'histoire de ces différentes teintes avant qu'il ne devienne enfin vert ? 🌿",
@@ -4662,7 +4661,8 @@
       "Franchement, imaginer cette immense carte du monde gravée sur un disque de trois mètres de pur argent par Al-Idrisi pour le roi Roger II, c'est tout simplement vertigineux. Est-ce que vous saviez que ce chef-d'œuvre de la cartographie médiévale a nécessité quinze années de recherches et de voyages avant d'être enfin assemblé ? 🗺️",
       "Quel moment de \"Ghiyath al-Kashi et la révolution du théorème de Pythagore\" vous a le plus marqué ? Curieux de lire vos avis.",
       "Franchement, voir ce chef-d'œuvre d'ingénierie mécanique s'animer avec autant de précision au cœur de ce château, ça laisse vraiment rêveur. Est-ce que vous imaginiez que la technologie hydraulique du XIIe siècle pouvait être poussée à un tel niveau de complexité ? 💧",
-      "Franchement, découvrir comment Mimar Sinan a réussi à faire porter le son de la voix de l'imam avec autant de clarté dans l'immensité de Süleymaniye, c'est du génie pur. Est-ce que vous imaginiez que l'acoustique de cette mosquée reposait sur une telle maîtrise de la physique ? 🏛️"
+      "Franchement, découvrir comment Mimar Sinan a réussi à faire porter le son de la voix de l'imam avec autant de clarté dans l'immensité de Süleymaniye, c'est du génie pur. Est-ce que vous imaginiez que l'acoustique de cette mosquée reposait sur une telle maîtrise de la physique ? 🏛️",
+      "Franchement, voir ce chef-d’œuvre de briques et de bois tenir debout depuis plus de treize siècles en plein cœur de la Tunisie, c’est fascinant. Quel détail de cette architecture séculaire vous a le plus impressionné en découvrant la vidéo ? 🕌"
     ],
     "de": [
       "Es ist unglaublich spannend zu sehen, wie viele Fundstücke aus der islamischen Geschichte eigentlich noch viel zu unbekannt sind. Welcher historische Fakt aus dem Video war neu für euch? 📜",
@@ -4712,15 +4712,6 @@
       "facebook_publish_at": "2026-12-29T14:30:00+00:00"
     },
     {
-      "language_code": "en",
-      "topic_key": "mimar-sinan-acoustic-suleymaniye",
-      "title": "How Mimar Sinan Engineered Perfect Acoustics in Süleymaniye",
-      "youtube_video_id": "k7LYLjC9O9A",
-      "youtube_publish_at": "2026-12-29T14:00:00+00:00",
-      "facebook_video_id": "1174230512013040",
-      "facebook_publish_at": "2026-12-29T14:00:00+00:00"
-    },
-    {
       "language_code": "es",
       "topic_key": "great-mosque-of-kairouan",
       "title": "El prodigio arquitectónico de la Gran Mezquita de Kairuán",
@@ -4746,15 +4737,6 @@
       "youtube_publish_at": "2026-12-29T19:00:00+00:00",
       "facebook_video_id": "2238074500399859",
       "facebook_publish_at": "2026-12-29T19:00:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "great-mosque-of-kairouan",
-      "title": "Le Chef-d'œuvre Architectural de la Grande Mosquée de Kairouan",
-      "youtube_video_id": "1s77_q9f1AU",
-      "youtube_publish_at": "2026-12-29T13:30:00+00:00",
-      "facebook_video_id": "1872503163950588",
-      "facebook_publish_at": "2026-12-29T13:30:00+00:00"
     },
     {
       "language_code": "es",
