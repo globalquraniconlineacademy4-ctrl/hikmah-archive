@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-25T20:32:17.509544+00:00",
-      "bg_hash": "d0741b6a75438eb60d76c624dda839cf",
-      "prompt": "A single grand green dome illuminated by warm lantern amber against a deep dark navy blue starlit night sky, historic Islamic architecture, no people, no animals, no text",
-      "headlines": [
-        "La Cúpula Verde",
-        "A Cúpula Sagrada",
-        "From Mud To Marble",
-        "Le Dôme Sacré",
-        "Die Grüne Kuppel",
-        "聖なる緑のドーム",
-        "초록빛 돔의 기원"
-      ]
-    },
-    {
       "ts": "2026-12-26T01:32:30.335338+00:00",
       "bg_hash": "718f7fd9fe8af9de5d4ac95fa0b14347",
       "prompt": "A solitary medieval Andalusian stone watchtower against a twilight indigo sky, illuminated by warm antique gold lantern light, no people, no animals, no text",
@@ -138,6 +124,20 @@
         "Klang der Jahrhunderte",
         "神聖な音の秘密",
         "성스러운 소리의 비밀"
+      ]
+    },
+    {
+      "ts": "2026-12-29T01:32:31.246011+00:00",
+      "bg_hash": "8d9fd6a8df64926dc949a14b3add3ce3",
+      "prompt": "A forest of ancient marble columns inside a grand hypostyle hall with dramatic Dark Navy Blue shadows and Antique Gold lantern light, no people, no animals, no text",
+      "headlines": [
+        "Pilares de Cartago",
+        "O SEGREDO: Pilares de Cartago",
+        "North Africa's Crown",
+        "Colonnes de Carthage",
+        "Antike Säulen auferstanden",
+        "蘇った古代の円柱",
+        "부활한 카르타고 기둥"
       ]
     }
   ]
