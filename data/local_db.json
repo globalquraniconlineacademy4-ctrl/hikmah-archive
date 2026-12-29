@@ -4551,10 +4551,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2618818241964501": "2026-12-26T19:03:08.783637+00:00",
-    "fb:1462693932278264": "2026-12-26T19:03:08.783637+00:00",
-    "fb:2635027656996550": "2026-12-26T19:03:08.783637+00:00",
-    "fb:1200736472910824": "2026-12-26T19:32:41.673718+00:00",
     "fb:1029675376369019": "2026-12-26T22:54:18.521457+00:00",
     "fb:2470507740351760": "2026-12-27T00:32:45.218716+00:00",
     "fb:1532385458813201": "2026-12-27T01:02:46.164234+00:00",
@@ -4616,7 +4612,8 @@
     "fb:2587987501683937": "2026-12-29T16:33:03.044821+00:00",
     "fb:2238074500399859": "2026-12-29T19:02:49.219981+00:00",
     "fb:2144889349548682": "2026-12-29T19:02:49.219981+00:00",
-    "fb:1197998345945482": "2026-12-29T19:02:49.219981+00:00"
+    "fb:1197998345945482": "2026-12-29T19:02:49.219981+00:00",
+    "fb:2284378685456843": "2026-12-29T19:32:41.827940+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4632,7 +4629,6 @@
       "Gente, é fascinante caminhar pelo pátio da Grande Mesquita de Kairouan e ver aquelas centenas de colunas romanas reaproveitadas que contam tanta história. Você já conhecia a importância desse monumento para a expansão da arquitetura islâmica no Norte da África? 🕌"
     ],
     "es": [
-      "Me vuela la cabeza pensar en cómo un simple espacio de tierra y troncos de palmera bajo el sol de Medina terminó convirtiéndose en este santuario majestuoso con su icónica Cúpula Verde. ¿Sabías cuál fue el propósito original del rincón más sagrado de la mezquita en tiempos del Profeta? 🕌",
       "Me fascina pensar en cómo los relatos y saberes de nuestra historia han viajado de generación en generación para llegar hasta nosotros hoy. ¿Cuál de los episodios de este archivo te ha sorprendido más hasta ahora? 📜",
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar en Toledo un astrolabe universal que servía para cualquier latitud del mundo, sin necesidad de recalcularlo todo desde cero. ¿Te imaginas el nivel de ingenio y precisión que se necesitaba hace siglos para lograr una maravilla así? 🧭",
       "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿",
@@ -4641,7 +4637,8 @@
       "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️",
       "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐",
       "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️",
-      "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌"
+      "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌",
+      "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️"
     ],
     "en": [
       "It’s incredible how centuries ago, Islamic scholars were mapping the stars and translating ancient philosophies just to preserve knowledge for future generations. What’s a piece of history you wish was taught in everyday classrooms? 🌙",
@@ -4705,15 +4702,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "great-mosque-of-kairouan",
-      "title": "El prodigio arquitectónico de la Gran Mezquita de Kairuán",
-      "youtube_video_id": "IeN1_eiPlU4",
-      "youtube_publish_at": "2026-12-29T19:30:00+00:00",
-      "facebook_video_id": "2284378685456843",
-      "facebook_publish_at": "2026-12-29T19:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-zarqali-and-the-safiha",
