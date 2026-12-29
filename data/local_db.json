@@ -4551,9 +4551,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2380681676098899": "2026-12-26T11:02:48.375084+00:00",
-    "fb:2397020394387949": "2026-12-26T11:32:44.780524+00:00",
-    "fb:1199880599232831": "2026-12-26T11:32:44.780524+00:00",
     "fb:994629826839682": "2026-12-26T13:02:42.422169+00:00",
     "fb:1852605052527029": "2026-12-26T14:16:08.575440+00:00",
     "fb:1784682236649778": "2026-12-26T14:16:08.575440+00:00",
@@ -4614,11 +4611,12 @@
     "fb:2397124057808852": "2026-12-29T08:41:25.995977+00:00",
     "fb:1580794554109117": "2026-12-29T08:41:25.995977+00:00",
     "fb:1533795165517484": "2026-12-29T08:41:25.995977+00:00",
-    "fb:1175438912009471": "2026-12-29T11:02:46.049481+00:00"
+    "fb:1175438912009471": "2026-12-29T11:02:46.049481+00:00",
+    "fb:1220853257137251": "2026-12-29T11:32:55.956285+00:00",
+    "fb:1181849657925397": "2026-12-29T11:32:55.956285+00:00"
   },
   "recent_first_comments": {
     "pt": [
-      "Gente, é impressionante ver como Ibn al-Haytham arriscou a própria sanidade no Cairo para provar como a luz realmente viaja e revolucionar a ciência da visão. Já parou para pensar em como os experimentos dele mudaram para sempre a forma como entendemos o mundo ao nosso redor? 💡",
       "Gente, é emocionante ver como aquela humilde casa do Profeta, feita de troncos de palmeira e barro, se transformou ao longo dos séculos nesse santuário monumental com a famosa Cúpula Verde. Já parou para pensar na sensação de paz que deve ser caminhar hoje pelo Al-Rawda al-Sharifa sabendo de toda essa história? 🕌",
       "Gente, é fascinante perceber como resgatar a nossa rica herança islâmica nos conecta tão profundamente com as raízes da ciência e da sabedoria que moldaram o mundo. Já parou para pensar em qual figura dessa nossa vasta história você gostaria de ver por aqui no próximo vídeo? 📜",
       "Gente, é incrível ver como Al-Zarqali conseguiu aperfeiçoar o astrolábio em Toledo para funcionar em qualquer latitude, revolucionando a navegação daquela época. Já parou para pensar em como a genialidade dele moldou a forma como exploramos o mundo até hoje? 🧭",
@@ -4627,7 +4625,8 @@
       "Gente, é impressionante ver como Thabit ibn Qurra usou a geometria para antecipar conceitos fundamentais do cálculo séculos antes de Newton. Já parou para pensar em como a mente humana consegue enxergar tão longe no futuro? 📐",
       "Gente, é impressionante pensar que Al-Idrisi gravou o mundo inteiro em uma enorme placa de prata pura a pedido do rei da Sicília na Idade Média. Já parou para imaginar como seria navegar por mapas antigos usando uma precisão geográfica tão surpreendente para aquela época? 🗺️",
       "Gente, ver como Al-Kashi transformou o Teorema de Pitágoras para funcionar em qualquer triângulo é daquelas genialidades que a gente mal acredita que demorou tanto para aprender na escola. Você lembra quando aprendeu a lei dos cossenos pela primeira vez? 📐",
-      "Gente, é impressionante como Al-Jazari conseguiu misturar engenharia hidráulica e arte pura para criar aquele relógio de água gigante em formato de castelo. Você já imaginou como seria ver essa incrível máquina funcionando ao vivo na Idade Média? ⏳"
+      "Gente, é impressionante como Al-Jazari conseguiu misturar engenharia hidráulica e arte pura para criar aquele relógio de água gigante em formato de castelo. Você já imaginou como seria ver essa incrível máquina funcionando ao vivo na Idade Média? ⏳",
+      "Gente, é genial ver como Mimar Sinan usou jarras de cerâmica vazias e galerias ocultas para fazer com que a voz do imã chegasse perfeitamente a cada canto da Mesquita de Süleymaniye sem microfone. Você já tinha reparado em algum detalhe de engenharia acústica nas mesquitas antigas? 🏛️"
     ],
     "es": [
       "Me vuela la cabeza pensar cómo Ibn al-Haytham se encerró a estudiar el comportamiento de la luz en una habitación oscura de El Cairo, sentando las bases del método científico que usamos hoy. ¿Sabías que fue él quien demostró por primera vez que los ojos no emiten rayos, sino que captan la luz que reflejan los objetos? 💡",
@@ -4690,7 +4689,6 @@
       "どの緯度でも使えるなんて、何世紀も昔にそんな万能な道具を考え出すアル・ザルカリの発想力には本当に驚かされますよね。皆さんは、昔の人の発明の中で「どうしてそんなアイデアが思いついたんだろう」と一番感心してしまうものは何ですか？🧭"
     ],
     "ko": [
-      "역사 책 속 한 줄로만 스쳐 지나갔던 이슬람 황금기의 발자취를 이렇게 차분히 따라가 보니 새삼 감회가 새롭더라고요. 여러분은 오늘 영상에서 마주한 수많은 이야기 중 가장 오래 여운이 남았던 장면이 어디인가요? 📜",
       "하나의 판으로 모든 위도의 별을 담아냈던 알 자르칼리의 만능 아스트롤라베를 보니, 그 정교함에 새삼 감탄하게 되더라고요. 여러분은 오늘 영상 속 발명품들 중 시대를 앞선 그 놀라운 기술력에 가장 마음이 가셨던 부분이 있으신가요? 🧭",
       "처음에는 돔이 아예 없었다는 사실을 알고 저도 적잖이 놀랐는데, 여러분은 수백 년의 세월 동안 이어진 메디나 녹색 돔의 숨은 역사 중 어떤 부분이 가장 흥미로우셨나요? 🌿",
       "계산기도 없던 그 옛날에 어떻게 소수 다섯째 자리까지 그렇게 정확하게 계산해 냈을지, 자무시 알카시의 집념과 머릿속이 새삼 정말 궁금해지더라고요. 여러분은 오늘 영상 속 이야기 중 그의 놀라운 계산력에서 가장 인상 깊었던 부분이 어디인가요? 🔢",
@@ -4699,7 +4697,8 @@
       "피타고라스 정리 하나로 모든 삼각형의 길이를 척척 구해낼 수 있게 확장시킨 알 카시의 통찰이 새삼 대단하게 느껴지더라고요. 여러분은 오늘 영상 속 이야기 중 그의 천재성에 가장 감탄하셨던 부분이 어디인가요? 📐",
       "800년 전에 물과 기중기만으로 그 거대한 성벽 시계가 스스로 움직였다는 걸 생각할수록 정말 대단하다는 소리가 절로 나오더라고요. 여러분은 오늘 영상 속 알 자자리의 놀라운 발명품들 중에서 가장 신기했던 장치가 어떤 것이었나요? 🏰",
       "현대 첨단 음향 장비도 없던 수백 년 전에 건축만으로 공간 전체를 울리게 만들었다는 게 편집하면서도 새삼 정말 신기하더라고요. 여러분은 오늘 영상 속 미마르 시난의 놀라운 설계 중 어떤 비밀이 가장 흥미로우셨나요? 🏛️",
-      "로마 시대의 거대한 돌기둥들을 고스란히 품은 채 세워진 천년의 회당을 볼수록, 그 안에 담긴 시간의 결이 참 깊고 묵직하게 다가오더라고요. 여러분은 오늘 영상 속 카이루안 대모스크의 건축 이야기 중 어떤 모습이 가장 여운을 남기셨나요? 🏛️"
+      "로마 시대의 거대한 돌기둥들을 고스란히 품은 채 세워진 천년의 회당을 볼수록, 그 안에 담긴 시간의 결이 참 깊고 묵직하게 다가오더라고요. 여러분은 오늘 영상 속 카이루안 대모스크의 건축 이야기 중 어떤 모습이 가장 여운을 남기셨나요? 🏛️",
+      "지구본 하나 없이 하늘의 별만으로 전 세계 어디서든 길과 시간을 찾아냈다는 게 편집하면서도 새삼 참 대단하게 느껴지더라고요. 여러분은 오늘 영상 속 사피하 아스트롤라베의 기발한 원리 중 어떤 부분이 가장 흥미로우셨나요? 🧭"
     ]
   },
   "pending_first_comments": [
@@ -4711,15 +4710,6 @@
       "youtube_publish_at": "2026-12-29T14:30:00+00:00",
       "facebook_video_id": "1871312444532463",
       "facebook_publish_at": "2026-12-29T14:30:00+00:00"
-    },
-    {
-      "language_code": "pt",
-      "topic_key": "mimar-sinan-acoustic-suleymaniye",
-      "title": "Mimar Sinan e a Acústica Secreta da Mesquita de Süleymaniye",
-      "youtube_video_id": "btVSjJadJqY",
-      "youtube_publish_at": "2026-12-29T11:30:00+00:00",
-      "facebook_video_id": "1220853257137251",
-      "facebook_publish_at": "2026-12-29T11:30:00+00:00"
     },
     {
       "language_code": "en",
@@ -4819,15 +4809,6 @@
       "youtube_publish_at": "2026-12-29T18:30:00+00:00",
       "facebook_video_id": "1197998345945482",
       "facebook_publish_at": "2026-12-29T18:30:00+00:00"
-    },
-    {
-      "language_code": "ko",
-      "topic_key": "al-zarqali-and-the-safiha",
-      "title": "지구상 어디서나 별을 읽다: 알-자르칼리와 범용 아스트롤라베 '사피하'",
-      "youtube_video_id": "qm1aFM1JUdE",
-      "youtube_publish_at": "2026-12-29T11:30:00+00:00",
-      "facebook_video_id": "1181849657925397",
-      "facebook_publish_at": "2026-12-29T11:30:00+00:00"
     }
   ]
 }
