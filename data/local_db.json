@@ -4283,7 +4283,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1974064113564519": "2026-12-26T00:32:37.764281+00:00",
     "fb:1170730659216615": "2026-12-26T01:03:04.717684+00:00",
     "fb:29561221956867181": "2026-12-26T01:03:04.717684+00:00",
     "fb:3911186865687973": "2026-12-26T01:54:20.484309+00:00",
@@ -4345,7 +4344,8 @@
     "fb:1896240654849204": "2026-12-28T19:02:47.498659+00:00",
     "fb:1718434096601869": "2026-12-28T19:02:47.498659+00:00",
     "fb:4560360927510065": "2026-12-28T19:32:46.443080+00:00",
-    "fb:1830576341501670": "2026-12-28T23:02:45.678504+00:00"
+    "fb:1830576341501670": "2026-12-28T23:02:45.678504+00:00",
+    "fb:2340227880093964": "2026-12-29T00:32:45.399891+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4373,7 +4373,6 @@
       "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐"
     ],
     "en": [
-      "It’s amazing how these brothers programmed automated flutes and tea-serving automata back in the 800s using nothing more than clever valves and gears. Have you ever tried tinkering with a mechanical gadget or clockwork just to figure out how its inner pieces tick? ⚙️",
       "It’s incredible how Ibn al-Haytham literally invented the scientific method just by locking himself in a Cairo room to test how light actually travels. Did you ever run a simple science experiment as a kid that completely changed how you looked at the world around you? 💡",
       "It's crazy to realize that the Green Dome we all recognize today actually started out as just a simple enclosure around the Prophet's final resting place. Have you ever stood in the Prophet's Mosque and tried to picture what the original mud-brick walls looked like back in the early days? 🕌",
       "It’s incredible how centuries ago, Islamic scholars were mapping the stars and translating ancient philosophies just to preserve knowledge for future generations. What’s a piece of history you wish was taught in everyday classrooms? 🌙",
@@ -4382,7 +4381,8 @@
       "It's mind-blowing that Al-Kashi was calculating the value of pi to 16 decimal places way back in the 15th century using just pen and paper. Have you ever tried solving a complex math problem by hand without reaching for a calculator? 📐",
       "It’s wild realizing Thabit ibn Qurra was figuring out complex calculus to measure parabolic shapes way before modern textbooks were even a thing. Did you ever struggle through calculus in school, or were you always more of a geometry fan? 📐",
       "It blows my mind that Al-Idrisi literally poured 300 pounds of silver into casting a massive, hyper-accurate map of the known world way back in the 12th century. Would you trust an ancient metal map to navigate a road trip today, or are you sticking strictly to Google Maps? 🗺️",
-      "It’s amazing how Al-Kashi took a basic geometric rule we all learned in school and expanded it to work for literally any triangle, all without a calculator in sight. Do you actually enjoy working through geometry puzzles, or did math class give you a headache? 📐"
+      "It’s amazing how Al-Kashi took a basic geometric rule we all learned in school and expanded it to work for literally any triangle, all without a calculator in sight. Do you actually enjoy working through geometry puzzles, or did math class give you a headache? 📐",
+      "It’s incredible how Al-Jazari used nothing more than ingenious water flow and gravity to power a massive, automated clock tower back in the 13th century. Have you ever seen any of his other mechanical inventions in person? 💧"
     ],
     "fr": [
       "Franchement, enfermer la lumière dans une chambre noire au Caire pour démonter les anciennes théories de la vision, c'est du génie pur. Est-ce que vous saviez que ses expériences sur la réfraction allaient directement inspirer les plus grands physiciens des siècles plus tard ? 🕯️",
@@ -4442,15 +4442,6 @@
       "youtube_publish_at": "2026-12-29T01:00:00+00:00",
       "facebook_video_id": "1680838690456351",
       "facebook_publish_at": "2026-12-29T01:00:00+00:00"
-    },
-    {
-      "language_code": "en",
-      "topic_key": "al-jazari-castle-water-clock",
-      "title": "Al-Jazari's Monumental Castle Water Clock: Engineering Masterpiece of the 13th Century",
-      "youtube_video_id": "99-AJTZVp2E",
-      "youtube_publish_at": "2026-12-29T00:30:00+00:00",
-      "facebook_video_id": "2340227880093964",
-      "facebook_publish_at": "2026-12-29T00:30:00+00:00"
     },
     {
       "language_code": "es",
