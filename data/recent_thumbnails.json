@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-26T20:32:41.659798+00:00",
-      "bg_hash": "f901b68cdd5406ce341636719173d868",
-      "prompt": "A single grand emerald green dome against a deep twilight indigo sky, illuminated with warm antique gold lantern light, intricate Islamic architectural details, no people, no animals, no text.",
-      "headlines": [
-        "La Esmeralda Sagrada",
-        "A Esmeralda Sagrada",
-        "L'Émeraude Sacrée",
-        "Das Heilige Smaragdgrün",
-        "It Wasn't Always Green",
-        "聖なるエメラルド",
-        "신비로운 에메랄드빛"
-      ]
-    },
-    {
       "ts": "2026-12-27T01:32:38.785529+00:00",
       "bg_hash": "4ffd01cc228d7c114168f08cdf298889",
       "prompt": "An open ancient Arabic mathematics manuscript with intricate geometric marginalia illuminated by warm candle amber, Dark Navy Blue background, no people, no animals",
@@ -138,6 +124,20 @@
         "Antiker Planetenrechner",
         "고대 행성 컴퓨터",
         "古代の天体計算機"
+      ]
+    },
+    {
+      "ts": "2026-12-30T01:33:11.782125+00:00",
+      "bg_hash": "cad258e64cf3173d4168af67a0104106",
+      "prompt": "A single grand octagonal marble column standing inside a ancient subterranean stone chamber, illuminated by warm antique gold lantern light reflecting on dark navy blue water, highly detailed geometric Islamic arches, photorealistic cinematic lighting, no people, no text",
+      "headlines": [
+        "INGENIERÍA DEL NILO",
+        "Dominando o Nilo",
+        "Engineering the Nile",
+        "LE GÉNIE DU NIL",
+        "DAS MEISTERWERK AM NIL",
+        "ナイルを操る測量術",
+        "나일강의 거대한 설계"
       ]
     }
   ]

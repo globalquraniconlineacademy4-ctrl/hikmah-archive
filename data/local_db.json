@@ -212,6 +212,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-29T20:32:09.862689+00:00"
+    },
+    {
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "topic_title": "Al-Farghani and the Rhoda Nilometer",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-30T01:32:50.582194+00:00"
     }
   ],
   "used_media_ids": [
@@ -4391,6 +4398,125 @@
       "facebook_publish_at": "2026-12-30T01:00:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-29T20:57:59.731204+00:00"
+    },
+    {
+      "run_id": "20261230_013209_3d25e1",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Farghani y el secreto del Nilo: La genialidad islámica",
+      "duration_sec": 64.632,
+      "youtube_video_id": "8vnR-i3143E",
+      "youtube_url": "https://www.youtube.com/shorts/8vnR-i3143E",
+      "youtube_publish_at": "2026-12-30T19:30:00+00:00",
+      "facebook_video_id": "4437463403230413",
+      "facebook_url": "https://www.facebook.com/reel/4437463403230413",
+      "facebook_publish_at": "2026-12-30T19:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T01:41:43.159630+00:00"
+    },
+    {
+      "run_id": "20261230_013209_3d25e1",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Farghani e o Nilómetro: A Engenharia que Dominou o Nilo",
+      "duration_sec": 62.712,
+      "youtube_video_id": "27A13FOIdJk",
+      "youtube_url": "https://www.youtube.com/shorts/27A13FOIdJk",
+      "youtube_publish_at": "2026-12-30T16:30:00+00:00",
+      "facebook_video_id": "2366583220798008",
+      "facebook_url": "https://www.facebook.com/reel/2366583220798008",
+      "facebook_publish_at": "2026-12-30T16:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T01:44:14.246871+00:00"
+    },
+    {
+      "run_id": "20261230_013209_3d25e1",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "How Al-Farghani Measured the Nile's Rise in 9th-Century Cairo",
+      "duration_sec": 61.68,
+      "youtube_video_id": "MvtWiQC-_tQ",
+      "youtube_url": "https://www.youtube.com/shorts/MvtWiQC-_tQ",
+      "youtube_publish_at": "2026-12-30T19:00:00+00:00",
+      "facebook_video_id": "29967110342885240",
+      "facebook_url": "https://www.facebook.com/reel/29967110342885240",
+      "facebook_publish_at": "2026-12-30T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T01:45:20.682195+00:00"
+    },
+    {
+      "run_id": "20261230_013209_3d25e1",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Al-Farghani et le Nilomètre de Rouda : Le Génie Islamique",
+      "duration_sec": 58.896,
+      "youtube_video_id": "X6bQm3hYS0k",
+      "youtube_url": "https://www.youtube.com/shorts/X6bQm3hYS0k",
+      "youtube_publish_at": "2026-12-30T13:30:00+00:00",
+      "facebook_video_id": "1708602364294835",
+      "facebook_url": "https://www.facebook.com/reel/1708602364294835",
+      "facebook_publish_at": "2026-12-30T13:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T01:51:12.008828+00:00"
+    },
+    {
+      "run_id": "20261230_013209_3d25e1",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Wie ein islamischer Gelehrter den Puls des Nils bändigte",
+      "duration_sec": 65.496,
+      "youtube_video_id": "ELcb3Yx-5BE",
+      "youtube_url": "https://www.youtube.com/shorts/ELcb3Yx-5BE",
+      "youtube_publish_at": "2026-12-30T13:00:00+00:00",
+      "facebook_video_id": "1204305018662177",
+      "facebook_url": "https://www.facebook.com/reel/1204305018662177",
+      "facebook_publish_at": "2026-12-30T13:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T01:54:24.927034+00:00"
+    },
+    {
+      "run_id": "20261230_013209_3d25e1",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "ナイルの命運を握った天文学者：アル・ファルガーニとローダのナイロメーター",
+      "duration_sec": 76.392,
+      "youtube_video_id": "ZFyFVAdzbFI",
+      "youtube_url": "https://www.youtube.com/shorts/ZFyFVAdzbFI",
+      "youtube_publish_at": "2026-12-30T06:00:00+00:00",
+      "facebook_video_id": "2184026805541225",
+      "facebook_url": "https://www.facebook.com/reel/2184026805541225",
+      "facebook_publish_at": "2026-12-30T06:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T01:57:04.776394+00:00"
+    },
+    {
+      "run_id": "20261230_013209_3d25e1",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "나일강의 숨겨진 심장, 천재 천문학자 알 파르가니의 위대한 수리학 혁명",
+      "duration_sec": 74.112,
+      "youtube_video_id": "C7fwVSIhxAU",
+      "youtube_url": "https://www.youtube.com/shorts/C7fwVSIhxAU",
+      "youtube_publish_at": "2026-12-30T06:30:00+00:00",
+      "facebook_video_id": "1196308393357718",
+      "facebook_url": "https://www.facebook.com/reel/1196308393357718",
+      "facebook_publish_at": "2026-12-30T06:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T01:59:04.665921+00:00"
     }
   ],
   "job_locks": {},
@@ -4754,6 +4880,14 @@
       "message": "Generated topic: Al-Kashi and the Planetary Computing Board",
       "metadata": {},
       "created_at": "2026-12-29T20:32:10.030417+00:00"
+    },
+    {
+      "run_id": "20261230_013209_3d25e1",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Farghani and the Rhoda Nilometer",
+      "metadata": {},
+      "created_at": "2026-12-30T01:32:51.565014+00:00"
     }
   ],
   "first_commented_records": {
@@ -4963,6 +5097,69 @@
       "youtube_publish_at": "2026-12-30T01:30:00+00:00",
       "facebook_video_id": "1164235503058972",
       "facebook_publish_at": "2026-12-30T01:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "title": "Al-Farghani y el secreto del Nilo: La genialidad islámica",
+      "youtube_video_id": "8vnR-i3143E",
+      "youtube_publish_at": "2026-12-30T19:30:00+00:00",
+      "facebook_video_id": "4437463403230413",
+      "facebook_publish_at": "2026-12-30T19:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "title": "Al-Farghani e o Nilómetro: A Engenharia que Dominou o Nilo",
+      "youtube_video_id": "27A13FOIdJk",
+      "youtube_publish_at": "2026-12-30T16:30:00+00:00",
+      "facebook_video_id": "2366583220798008",
+      "facebook_publish_at": "2026-12-30T16:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "title": "How Al-Farghani Measured the Nile's Rise in 9th-Century Cairo",
+      "youtube_video_id": "MvtWiQC-_tQ",
+      "youtube_publish_at": "2026-12-30T19:00:00+00:00",
+      "facebook_video_id": "29967110342885240",
+      "facebook_publish_at": "2026-12-30T19:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "title": "Al-Farghani et le Nilomètre de Rouda : Le Génie Islamique",
+      "youtube_video_id": "X6bQm3hYS0k",
+      "youtube_publish_at": "2026-12-30T13:30:00+00:00",
+      "facebook_video_id": "1708602364294835",
+      "facebook_publish_at": "2026-12-30T13:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "title": "Wie ein islamischer Gelehrter den Puls des Nils bändigte",
+      "youtube_video_id": "ELcb3Yx-5BE",
+      "youtube_publish_at": "2026-12-30T13:00:00+00:00",
+      "facebook_video_id": "1204305018662177",
+      "facebook_publish_at": "2026-12-30T13:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "title": "ナイルの命運を握った天文学者：アル・ファルガーニとローダのナイロメーター",
+      "youtube_video_id": "ZFyFVAdzbFI",
+      "youtube_publish_at": "2026-12-30T06:00:00+00:00",
+      "facebook_video_id": "2184026805541225",
+      "facebook_publish_at": "2026-12-30T06:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-farghani-rhoda-nilometer",
+      "title": "나일강의 숨겨진 심장, 천재 천문학자 알 파르가니의 위대한 수리학 혁명",
+      "youtube_video_id": "C7fwVSIhxAU",
+      "youtube_publish_at": "2026-12-30T06:30:00+00:00",
+      "facebook_video_id": "1196308393357718",
+      "facebook_publish_at": "2026-12-30T06:30:00+00:00"
     }
   ]
 }
