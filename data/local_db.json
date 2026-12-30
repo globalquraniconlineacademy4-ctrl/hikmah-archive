@@ -5016,7 +5016,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1197926969359598": "2026-12-27T16:32:41.652271+00:00",
     "fb:1010856961744065": "2026-12-27T19:02:37.896428+00:00",
     "fb:1626408132504402": "2026-12-27T19:02:37.896428+00:00",
     "fb:2579193469237731": "2026-12-27T19:02:37.896428+00:00",
@@ -5078,11 +5077,11 @@
     "fb:1204305018662177": "2026-12-30T13:02:49.106949+00:00",
     "fb:2208335837223895": "2026-12-30T14:16:12.276766+00:00",
     "fb:1708602364294835": "2026-12-30T14:16:12.276766+00:00",
-    "fb:2177370089530360": "2026-12-30T15:02:46.611639+00:00"
+    "fb:2177370089530360": "2026-12-30T15:02:46.611639+00:00",
+    "fb:2366583220798008": "2026-12-30T16:33:01.435578+00:00"
   },
   "recent_first_comments": {
     "pt": [
-      "Gente, é incrível notar como aquela simples cúpula original nem sempre foi verde, tendo passado por séculos de restaurações e mudanças de cor até se tornar esse marco icônico em Medina. Já parou para pensar em qual dessas reformas ao longo da história você acha que mais marcou a identidade visual da mesquita? 🕌",
       "Gente, é fascinante ver como Al-Kashi conseguiu simplificar cálculos tão complexos e aproximar o valor de Pi com tanta precisão lá no século XV. Já parou para pensar em como a matemática dele abriu portas para a tecnologia que usamos hoje? 🔢",
       "Gente, é impressionante ver como Thabit ibn Qurra usou a geometria para antecipar conceitos fundamentais do cálculo séculos antes de Newton. Já parou para pensar em como a mente humana consegue enxergar tão longe no futuro? 📐",
       "Gente, é impressionante pensar que Al-Idrisi gravou o mundo inteiro em uma enorme placa de prata pura a pedido do rei da Sicília na Idade Média. Já parou para imaginar como seria navegar por mapas antigos usando uma precisão geográfica tão surpreendente para aquela época? 🗺️",
@@ -5091,7 +5090,8 @@
       "Gente, é genial ver como Mimar Sinan usou jarras de cerâmica vazias e galerias ocultas para fazer com que a voz do imã chegasse perfeitamente a cada canto da Mesquita de Süleymaniye sem microfone. Você já tinha reparado em algum detalhe de engenharia acústica nas mesquitas antigas? 🏛️",
       "Gente, é fascinante caminhar pelo pátio da Grande Mesquita de Kairouan e ver aquelas centenas de colunas romanas reaproveitadas que contam tanta história. Você já conhecia a importância desse monumento para a expansão da arquitetura islâmica no Norte da África? 🕌",
       "Gente, é fascinante ver como Al-Zarqali conseguiu simplificar o uso do astrolábio com a sua *Safiha*, permitindo calcular a posição dos astros em qualquer lugar da Terra sem precisar trocar de placa. Você já imaginou o nível de precisão que esse gênio andaluz alcançou na Idade Média? 🧭",
-      "Gente, é fascinante pensar que Al-Kashi calculou a posição dos planetas com tanta precisão séculos antes de qualquer tecnologia moderna. Você já conhecia a história desse gênio da matemática que encantou a corte de Samarcanda? 🪐"
+      "Gente, é fascinante pensar que Al-Kashi calculou a posição dos planetas com tanta precisão séculos antes de qualquer tecnologia moderna. Você já conhecia a história desse gênio da matemática que encantou a corte de Samarcanda? 🪐",
+      "Gente, é incrível ver como Al-Farghani aplicou a ciência para decifrar os segredos e medir as cheias do Nilo com tanta precisão no nilómetro da Rhoda. Você já conhecia a genialidade desse astrônomo na engenharia civil? 🌊"
     ],
     "es": [
       "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿",
@@ -5175,15 +5175,6 @@
       "youtube_publish_at": "2026-12-30T19:30:00+00:00",
       "facebook_video_id": "4437463403230413",
       "facebook_publish_at": "2026-12-30T19:30:00+00:00"
-    },
-    {
-      "language_code": "pt",
-      "topic_key": "al-farghani-rhoda-nilometer",
-      "title": "Al-Farghani e o Nilómetro: A Engenharia que Dominou o Nilo",
-      "youtube_video_id": "27A13FOIdJk",
-      "youtube_publish_at": "2026-12-30T16:30:00+00:00",
-      "facebook_video_id": "2366583220798008",
-      "facebook_publish_at": "2026-12-30T16:30:00+00:00"
     },
     {
       "language_code": "en",
