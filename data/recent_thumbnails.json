@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-27T01:32:38.785529+00:00",
-      "bg_hash": "4ffd01cc228d7c114168f08cdf298889",
-      "prompt": "An open ancient Arabic mathematics manuscript with intricate geometric marginalia illuminated by warm candle amber, Dark Navy Blue background, no people, no animals",
-      "headlines": [
-        "El Genio Matemático",
-        "O Gênio da Aritmética",
-        "Master of Numbers",
-        "Le Génie Oublié",
-        "Schlüssel der Arithmetik",
-        "計算の鍵",
-        "산술의 열쇠"
-      ]
-    },
-    {
       "ts": "2026-12-27T04:33:30.486454+00:00",
       "bg_hash": "6d45bb34cfe3c9e1e93b6f5cc65ea8d1",
       "prompt": "An ancient leather-bound manuscript open to a geometric proof illuminated by warm golden candlelight, dark navy blue background, no people, no animals, no text.",
@@ -138,6 +124,19 @@
         "DAS MEISTERWERK AM NIL",
         "ナイルを操る測量術",
         "나일강의 거대한 설계"
+      ]
+    },
+    {
+      "ts": "2026-12-30T04:41:20.709596+00:00",
+      "bg_hash": "ab34f11e9d447ff6257d585033e9a586",
+      "prompt": "An intricate medieval brass mechanical gear assembly under dramatic dark navy blue and antique gold lighting, no people, no animals, no text",
+      "headlines": [
+        "Dominando o Tempo",
+        "Dominando el Tiempo",
+        "The Ultimate Mechanical Marvel",
+        "Dompter le Temps",
+        "時を統べる技術",
+        "시간을 지배하다"
       ]
     }
   ]

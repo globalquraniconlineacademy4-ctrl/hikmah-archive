@@ -219,6 +219,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-30T01:32:50.582194+00:00"
+    },
+    {
+      "topic_key": "al-jazari-castle-water-clock-revised",
+      "topic_title": "Al-Jazari and the Monumental Castle Water Clock",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "deep_dive",
+      "created_at": "2026-12-30T04:37:26.510256+00:00"
     }
   ],
   "used_media_ids": [
@@ -4517,6 +4524,108 @@
       "facebook_publish_at": "2026-12-30T06:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-30T01:59:04.665921+00:00"
+    },
+    {
+      "run_id": "20261230_043156_4114d4",
+      "topic_key": "al-jazari-castle-water-clock-revised",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "deep_dive",
+      "title": "Al-Jazari e o Monumental Relógio de Água do Castelo",
+      "duration_sec": 2268.0,
+      "youtube_video_id": "wVpLrmaGAGU",
+      "youtube_url": "https://www.youtube.com/watch?v=wVpLrmaGAGU",
+      "youtube_publish_at": "2026-12-30T22:30:00+00:00",
+      "facebook_video_id": "2765750377210469",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/2765750377210469",
+      "facebook_publish_at": "2026-12-30T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T06:28:27.939317+00:00"
+    },
+    {
+      "run_id": "20261230_043156_4114d4",
+      "topic_key": "al-jazari-castle-water-clock-revised",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "deep_dive",
+      "title": "Al-Jazari y el Monumental Reloj de Agua del Castillo",
+      "duration_sec": 2235.144,
+      "youtube_video_id": "dOZnN_FaR1A",
+      "youtube_url": "https://www.youtube.com/watch?v=dOZnN_FaR1A",
+      "youtube_publish_at": "2026-12-31T01:00:00+00:00",
+      "facebook_video_id": "1534327235259027",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/1534327235259027",
+      "facebook_publish_at": "2026-12-31T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T06:38:04.756938+00:00"
+    },
+    {
+      "run_id": "20261230_043156_4114d4",
+      "topic_key": "al-jazari-castle-water-clock-revised",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "deep_dive",
+      "title": "Al-Jazari's Castle Water Clock: Engineering Masterpiece of Medieval Islam",
+      "duration_sec": 2254.344,
+      "youtube_video_id": "t6MlzbJGkhQ",
+      "youtube_url": "https://www.youtube.com/watch?v=t6MlzbJGkhQ",
+      "youtube_publish_at": "2026-12-31T00:30:00+00:00",
+      "facebook_video_id": "4394693957342269",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/4394693957342269",
+      "facebook_publish_at": "2026-12-31T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T08:40:02.063879+00:00"
+    },
+    {
+      "run_id": "20261230_043156_4114d4",
+      "topic_key": "al-jazari-castle-water-clock-revised",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "deep_dive",
+      "title": "L'Horloge-Château d'Al-Jazari : Le Merveilleux Automate Médiéval",
+      "duration_sec": 2230.296,
+      "youtube_video_id": "AzykrTCDK6E",
+      "youtube_url": "https://www.youtube.com/watch?v=AzykrTCDK6E",
+      "youtube_publish_at": "2026-12-30T19:00:00+00:00",
+      "facebook_video_id": "1950343165993469",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/1950343165993469",
+      "facebook_publish_at": "2026-12-30T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T08:48:17.566714+00:00"
+    },
+    {
+      "run_id": "20261230_043156_4114d4",
+      "topic_key": "al-jazari-castle-water-clock-revised",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "deep_dive",
+      "title": "アル＝ジャザリーの城塞水時計：イスラム黄金時代に生まれた驚異の自動機械",
+      "duration_sec": 2389.176,
+      "youtube_video_id": "uc-oNql66BQ",
+      "youtube_url": "https://www.youtube.com/watch?v=uc-oNql66BQ",
+      "youtube_publish_at": "2026-12-30T11:00:00+00:00",
+      "facebook_video_id": "1706392257609761",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/1706392257609761",
+      "facebook_publish_at": "2026-12-30T11:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T09:01:34.348079+00:00"
+    },
+    {
+      "run_id": "20261230_043156_4114d4",
+      "topic_key": "al-jazari-castle-water-clock-revised",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "deep_dive",
+      "title": "추시 장치 이전에 존재했던 거대한 물시계, 알 자자리의 성곽 물시계",
+      "duration_sec": 2322.912,
+      "youtube_video_id": "PlmHtdOhRtE",
+      "youtube_url": "https://www.youtube.com/watch?v=PlmHtdOhRtE",
+      "youtube_publish_at": "2026-12-30T11:30:00+00:00",
+      "facebook_video_id": "1203688185436318",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1203688185436318",
+      "facebook_publish_at": "2026-12-30T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T09:45:56.021350+00:00"
     }
   ],
   "job_locks": {},
@@ -4888,6 +4997,22 @@
       "message": "Generated topic: Al-Farghani and the Rhoda Nilometer",
       "metadata": {},
       "created_at": "2026-12-30T01:32:51.565014+00:00"
+    },
+    {
+      "run_id": "20261230_043156_4114d4",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Jazari and the Monumental Castle Water Clock",
+      "metadata": {},
+      "created_at": "2026-12-30T04:37:27.633600+00:00"
+    },
+    {
+      "run_id": "20261230_043156_4114d4",
+      "level": "ERROR",
+      "module": "lang_de",
+      "message": "Gemini JSON generation failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 1h19m13.384684029s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '4753s'}]}}",
+      "metadata": {},
+      "created_at": "2026-12-30T06:41:01.628692+00:00"
     }
   ],
   "first_commented_records": {
