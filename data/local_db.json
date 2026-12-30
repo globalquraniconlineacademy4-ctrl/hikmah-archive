@@ -4757,7 +4757,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2470507740351760": "2026-12-27T00:32:45.218716+00:00",
     "fb:1532385458813201": "2026-12-27T01:02:46.164234+00:00",
     "fb:3095106590841774": "2026-12-27T01:02:46.164234+00:00",
     "fb:1896265311563965": "2026-12-27T02:02:56.077099+00:00",
@@ -4819,7 +4818,8 @@
     "fb:2144889349548682": "2026-12-29T19:02:49.219981+00:00",
     "fb:1197998345945482": "2026-12-29T19:02:49.219981+00:00",
     "fb:2284378685456843": "2026-12-29T19:32:41.827940+00:00",
-    "fb:1013336758156422": "2026-12-29T22:30:54.121515+00:00"
+    "fb:1013336758156422": "2026-12-29T22:30:54.121515+00:00",
+    "fb:1103405009463363": "2026-12-30T00:32:54.222060+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4847,7 +4847,6 @@
       "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️"
     ],
     "en": [
-      "It’s incredible how centuries ago, Islamic scholars were mapping the stars and translating ancient philosophies just to preserve knowledge for future generations. What’s a piece of history you wish was taught in everyday classrooms? 🌙",
       "It’s fascinating how Al-Zarqali managed to design an astrolabe that worked for any latitude, long before modern GPS made navigation effortless. Have you ever tried using an old-school map or compass to find your way without relying on a phone? 🧭",
       "It's wild to think that the famous green color was actually added relatively late in its history, after centuries of being white and purple. Have you ever visited the Prophet's Mosque and noticed how peaceful the courtyard feels beneath it? 🌿",
       "It's mind-blowing that Al-Kashi was calculating the value of pi to 16 decimal places way back in the 15th century using just pen and paper. Have you ever tried solving a complex math problem by hand without reaching for a calculator? 📐",
@@ -4856,7 +4855,8 @@
       "It’s amazing how Al-Kashi took a basic geometric rule we all learned in school and expanded it to work for literally any triangle, all without a calculator in sight. Do you actually enjoy working through geometry puzzles, or did math class give you a headache? 📐",
       "It’s incredible how Al-Jazari used nothing more than ingenious water flow and gravity to power a massive, automated clock tower back in the 13th century. Have you ever seen any of his other mechanical inventions in person? 💧",
       "It’s incredible how Sinan tested the acoustics in Süleymaniye by whispering from the back of the hall and actually hearing it bounce off every single dome. Have you ever noticed just how peaceful the atmosphere feels inside compared to the busy streets outside? 🕌",
-      "Walking through the courtyard pillars of Kairouan and realizing every single column was salvaged from ancient Roman and Byzantine sites is just surreal. Have you ever visited a historic landmark that completely repurposed older ruins like this? 🏛️"
+      "Walking through the courtyard pillars of Kairouan and realizing every single column was salvaged from ancient Roman and Byzantine sites is just surreal. Have you ever visited a historic landmark that completely repurposed older ruins like this? 🏛️",
+      "It’s fascinating how Al-Zarqali managed to map the entire sky for any latitude on a single flat plate instead of needing a different astrolabe for every city. Have you ever tried using a traditional map or compass when traveling without any digital tech? 🧭"
     ],
     "fr": [
       "Franchement, réussir à se passer de plusieurs plaques pour n'en garder qu'une seule universelle grâce à la géniale intuition d'Al-Zarqali à Tolède, c'est vraiment fascinant. Est-ce que vous saviez que cette astrolabe universel permettait de calculer l'heure et la position des astres peu importe l'endroit où l'on se trouvait sur Terre ? 🧭",
@@ -4916,15 +4916,6 @@
       "youtube_publish_at": "2026-12-30T01:00:00+00:00",
       "facebook_video_id": "41510728851873609",
       "facebook_publish_at": "2026-12-30T01:00:00+00:00"
-    },
-    {
-      "language_code": "en",
-      "topic_key": "al-zarqali-and-the-safiha",
-      "title": "Al-Zarqali's Masterpiece: The Invention of the Universal Safiha Astrolabe",
-      "youtube_video_id": "E5ymTAP9Tu4",
-      "youtube_publish_at": "2026-12-30T00:30:00+00:00",
-      "facebook_video_id": "1103405009463363",
-      "facebook_publish_at": "2026-12-30T00:30:00+00:00"
     },
     {
       "language_code": "es",
