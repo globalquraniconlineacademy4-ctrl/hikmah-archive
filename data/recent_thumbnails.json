@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-27T04:33:30.486454+00:00",
-      "bg_hash": "6d45bb34cfe3c9e1e93b6f5cc65ea8d1",
-      "prompt": "An ancient leather-bound manuscript open to a geometric proof illuminated by warm golden candlelight, dark navy blue background, no people, no animals, no text.",
-      "headlines": [
-        "El Cálculo Antiguo",
-        "Cálculo da Antiguidade",
-        "Calculus Before Newton",
-        "Le Calcul Ancien",
-        "Mathematik der Antike",
-        "無限の幾何学",
-        "고대의 미적분"
-      ]
-    },
-    {
       "ts": "2026-12-27T20:33:43.866684+00:00",
       "bg_hash": "780063b8348c3fea9dd01d027e6f1377",
       "prompt": "An engraved antique silver planisphere disc resting on a dark navy blue surface, illuminated by dramatic antique gold side lighting (#D4AF37) in a quiet stone vault, cinematic depth of field, no people, no animals, no text",
@@ -137,6 +123,20 @@
         "Dompter le Temps",
         "時を統べる技術",
         "시간을 지배하다"
+      ]
+    },
+    {
+      "ts": "2026-12-30T20:32:12.294825+00:00",
+      "bg_hash": "b8ca78a91295a15077396c2cb6299edb",
+      "prompt": "An intricate brass water mechanism with elaborate gears under warm lantern amber and dark navy blue shadows, no people, no animals, no text",
+      "headlines": [
+        "Secreto Mecánico Ancestral",
+        "The Mechanical Marvel",
+        "Engenharia Ancestral Secreta",
+        "Le Secret Hydraulique",
+        "Uraltes Ingenieurs Geheimnis",
+        "知られざる古代カラクリ",
+        "천 년 전 로봇"
       ]
     }
   ]

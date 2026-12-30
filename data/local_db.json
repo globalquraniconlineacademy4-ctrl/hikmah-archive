@@ -226,6 +226,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "deep_dive",
       "created_at": "2026-12-30T04:37:26.510256+00:00"
+    },
+    {
+      "topic_key": "al-jazari-rotating-fountain",
+      "topic_title": "Forgotten Wonders — Part 1: The Self-Changing Fountain of Al-Jazari",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-30T20:32:02.829640+00:00"
     }
   ],
   "used_media_ids": [
@@ -1224,6 +1231,66 @@
       "media_id": "6835469",
       "query": "islamic architecture dome architecture",
       "used_at": "2026-12-29T20:32:17.706037+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "408364",
+      "query": "brass gears mechanism antique architecture",
+      "used_at": "2026-12-30T20:32:04.254022+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4680963",
+      "query": "islamic architecture courtyard fountain architecture",
+      "used_at": "2026-12-30T20:32:05.125317+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7333130",
+      "query": "ancient arabic manuscript parchment architecture",
+      "used_at": "2026-12-30T20:32:05.990920+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7965967",
+      "query": "brass metal texture dark architecture",
+      "used_at": "2026-12-30T20:32:06.790942+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "604367",
+      "query": "water ripples night reflection architecture",
+      "used_at": "2026-12-30T20:32:07.734197+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "479270",
+      "query": "mechanical gears close up architecture",
+      "used_at": "2026-12-30T20:32:08.651535+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4807321",
+      "query": "ancient mosque gate night architecture",
+      "used_at": "2026-12-30T20:32:09.487618+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7719357",
+      "query": "islamic geometric pattern gold architecture",
+      "used_at": "2026-12-30T20:32:10.354428+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8070703",
+      "query": "desert night sky stars architecture",
+      "used_at": "2026-12-30T20:32:10.994817+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4572094",
+      "query": "islamic architecture dome architecture",
+      "used_at": "2026-12-30T20:32:11.859253+00:00"
     }
   ],
   "videos": [
@@ -4626,6 +4693,125 @@
       "facebook_publish_at": "2026-12-30T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-30T09:45:56.021350+00:00"
+    },
+    {
+      "run_id": "20261230_203156_7f2c4c",
+      "topic_key": "al-jazari-rotating-fountain",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "La fuente autómata de Al-Jazari: El secreto del genio medieval",
+      "duration_sec": 56.832,
+      "youtube_video_id": "Wk9RH2_7OVY",
+      "youtube_url": "https://www.youtube.com/shorts/Wk9RH2_7OVY",
+      "youtube_publish_at": "2026-12-31T14:30:00+00:00",
+      "facebook_video_id": "1697926998510044",
+      "facebook_url": "https://www.facebook.com/reel/1697926998510044",
+      "facebook_publish_at": "2026-12-31T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T20:39:15.461251+00:00"
+    },
+    {
+      "run_id": "20261230_203156_7f2c4c",
+      "topic_key": "al-jazari-rotating-fountain",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "The Self-Changing Fountain of Al-Jazari | Forgotten Wonders P1",
+      "duration_sec": 52.392,
+      "youtube_video_id": "9gCslb8PwEA",
+      "youtube_url": "https://www.youtube.com/shorts/9gCslb8PwEA",
+      "youtube_publish_at": "2026-12-31T14:00:00+00:00",
+      "facebook_video_id": "1178177191653362",
+      "facebook_url": "https://www.facebook.com/reel/1178177191653362",
+      "facebook_publish_at": "2026-12-31T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T20:42:55.766213+00:00"
+    },
+    {
+      "run_id": "20261230_203156_7f2c4c",
+      "topic_key": "al-jazari-rotating-fountain",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "A Fonte Misteriosa que Mudava Sozinha no Século XIII",
+      "duration_sec": 57.936,
+      "youtube_video_id": "Jcll1H3vj1Y",
+      "youtube_url": "https://www.youtube.com/shorts/Jcll1H3vj1Y",
+      "youtube_publish_at": "2026-12-31T11:30:00+00:00",
+      "facebook_video_id": "3211006849248244",
+      "facebook_url": "https://www.facebook.com/reel/3211006849248244",
+      "facebook_publish_at": "2026-12-31T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T20:44:25.403624+00:00"
+    },
+    {
+      "run_id": "20261230_203156_7f2c4c",
+      "topic_key": "al-jazari-rotating-fountain",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Merveilles Oubliées : La Fontaine Métamorphe d’Al-Jazari",
+      "duration_sec": 55.08,
+      "youtube_video_id": "Xhs2uTbqmBc",
+      "youtube_url": "https://www.youtube.com/shorts/Xhs2uTbqmBc",
+      "youtube_publish_at": "2026-12-31T08:30:00+00:00",
+      "facebook_video_id": "1058650847276795",
+      "facebook_url": "https://www.facebook.com/reel/1058650847276795",
+      "facebook_publish_at": "2026-12-31T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T20:48:04.004981+00:00"
+    },
+    {
+      "run_id": "20261230_203156_7f2c4c",
+      "topic_key": "al-jazari-rotating-fountain",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Vergessene Wunder: Das selbstverändernde Springbrunnen-Rätsel von Al-Jazari",
+      "duration_sec": 59.664,
+      "youtube_video_id": "HEMbtQx45Ns",
+      "youtube_url": "https://www.youtube.com/shorts/HEMbtQx45Ns",
+      "youtube_publish_at": "2026-12-31T08:00:00+00:00",
+      "facebook_video_id": "1681363176217278",
+      "facebook_url": "https://www.facebook.com/reel/1681363176217278",
+      "facebook_publish_at": "2026-12-31T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T20:53:18.341033+00:00"
+    },
+    {
+      "run_id": "20261230_203156_7f2c4c",
+      "topic_key": "al-jazari-rotating-fountain",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "忘れ去られた偉業 第1篇：アル＝ジャザリーの自変噴水と自動カラクリの謎",
+      "duration_sec": 70.704,
+      "youtube_video_id": "POGaPJUcdv4",
+      "youtube_url": "https://www.youtube.com/shorts/POGaPJUcdv4",
+      "youtube_publish_at": "2026-12-31T01:00:00+00:00",
+      "facebook_video_id": "1157689333828998",
+      "facebook_url": "https://www.facebook.com/reel/1157689333828998",
+      "facebook_publish_at": "2026-12-31T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T20:55:50.857583+00:00"
+    },
+    {
+      "run_id": "20261230_203156_7f2c4c",
+      "topic_key": "al-jazari-rotating-fountain",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "스스로 모양을 바꾸는 천 년 전의 분수, 그 놀라운 기계공학의 비밀",
+      "duration_sec": 67.848,
+      "youtube_video_id": "lvpdqGvlxXg",
+      "youtube_url": "https://www.youtube.com/shorts/lvpdqGvlxXg",
+      "youtube_publish_at": "2026-12-31T01:30:00+00:00",
+      "facebook_video_id": "1228247603187712",
+      "facebook_url": "https://www.facebook.com/reel/1228247603187712",
+      "facebook_publish_at": "2026-12-31T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-30T20:56:48.956036+00:00"
     }
   ],
   "job_locks": {},
@@ -5013,6 +5199,14 @@
       "message": "Gemini JSON generation failed after 5 attempts: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20, model: gemini-3.6-flash, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\nPlease retry in 1h19m13.384684029s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://aistudio.google.com/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'description': 'Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.', 'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-3.6-flash'}, 'quotaValue': '20'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '4753s'}]}}",
       "metadata": {},
       "created_at": "2026-12-30T06:41:01.628692+00:00"
+    },
+    {
+      "run_id": "20261230_203156_7f2c4c",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Forgotten Wonders — Part 1: The Self-Changing Fountain of Al-Jazari",
+      "metadata": {},
+      "created_at": "2026-12-30T20:32:03.243778+00:00"
     }
   ],
   "first_commented_records": {
@@ -5165,5 +5359,69 @@
       "추시 장치가 나오기도 훨씬 전에 오직 물과 기중기만으로 그 거대한 성곽 물시계를 움직였다는 걸 보면 선조들의 지혜는 정말 끝이 없는 것 같아요. 여러분은 영상 속 알 자자리의 발명품들 중에서 어떤 장치가 가장 기억에 남으시나요? 🏰"
     ]
   },
-  "pending_first_comments": []
+  "pending_first_comments": [
+    {
+      "language_code": "es",
+      "topic_key": "al-jazari-rotating-fountain",
+      "title": "La fuente autómata de Al-Jazari: El secreto del genio medieval",
+      "youtube_video_id": "Wk9RH2_7OVY",
+      "youtube_publish_at": "2026-12-31T14:30:00+00:00",
+      "facebook_video_id": "1697926998510044",
+      "facebook_publish_at": "2026-12-31T14:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-jazari-rotating-fountain",
+      "title": "The Self-Changing Fountain of Al-Jazari | Forgotten Wonders P1",
+      "youtube_video_id": "9gCslb8PwEA",
+      "youtube_publish_at": "2026-12-31T14:00:00+00:00",
+      "facebook_video_id": "1178177191653362",
+      "facebook_publish_at": "2026-12-31T14:00:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-jazari-rotating-fountain",
+      "title": "A Fonte Misteriosa que Mudava Sozinha no Século XIII",
+      "youtube_video_id": "Jcll1H3vj1Y",
+      "youtube_publish_at": "2026-12-31T11:30:00+00:00",
+      "facebook_video_id": "3211006849248244",
+      "facebook_publish_at": "2026-12-31T11:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-jazari-rotating-fountain",
+      "title": "Merveilles Oubliées : La Fontaine Métamorphe d’Al-Jazari",
+      "youtube_video_id": "Xhs2uTbqmBc",
+      "youtube_publish_at": "2026-12-31T08:30:00+00:00",
+      "facebook_video_id": "1058650847276795",
+      "facebook_publish_at": "2026-12-31T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-jazari-rotating-fountain",
+      "title": "Vergessene Wunder: Das selbstverändernde Springbrunnen-Rätsel von Al-Jazari",
+      "youtube_video_id": "HEMbtQx45Ns",
+      "youtube_publish_at": "2026-12-31T08:00:00+00:00",
+      "facebook_video_id": "1681363176217278",
+      "facebook_publish_at": "2026-12-31T08:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-jazari-rotating-fountain",
+      "title": "忘れ去られた偉業 第1篇：アル＝ジャザリーの自変噴水と自動カラクリの謎",
+      "youtube_video_id": "POGaPJUcdv4",
+      "youtube_publish_at": "2026-12-31T01:00:00+00:00",
+      "facebook_video_id": "1157689333828998",
+      "facebook_publish_at": "2026-12-31T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-jazari-rotating-fountain",
+      "title": "스스로 모양을 바꾸는 천 년 전의 분수, 그 놀라운 기계공학의 비밀",
+      "youtube_video_id": "lvpdqGvlxXg",
+      "youtube_publish_at": "2026-12-31T01:30:00+00:00",
+      "facebook_video_id": "1228247603187712",
+      "facebook_publish_at": "2026-12-31T01:30:00+00:00"
+    }
+  ]
 }
