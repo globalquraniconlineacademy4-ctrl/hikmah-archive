@@ -8,6 +8,7 @@ import re
 import time
 from typing import Any, Dict, List, Optional
 
+import requests
 from google import genai
 from google.genai import types
 
@@ -29,10 +30,70 @@ class ScriptGenerator:
         self.client = genai.Client(api_key=api_key)
         self.model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 
-    def _call_gemini_json(self, prompt: str, temperature: float = 0.65, retries: int = 5) -> Dict[str, Any]:
-        fallback_models = [self.model, "gemini-3.5-flash", "gemini-3.6-flash"]
+    @staticmethod
+    def _extract_json_obj(text: str) -> Dict[str, Any]:
+        cleaned = (text or "").strip()
+        if cleaned.startswith("```"):
+            cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.DOTALL).strip()
+        try:
+            return json.loads(cleaned)
+        except json.JSONDecodeError:
+            m = re.search(r"\{.*\}", cleaned, flags=re.DOTALL)
+            if m:
+                return json.loads(m.group(0))
+            raise
+
+    def _call_cloudflare_json(self, prompt: str, temperature: float = 0.55) -> Dict[str, Any]:
+        account_id = os.getenv("CLOUDFLARE_ACCOUNT_ID", "").strip()
+        api_token = os.getenv("CLOUDFLARE_API_TOKEN", "").strip()
+        if not (account_id and api_token):
+            raise RuntimeError("Cloudflare AI credentials not configured for fallback.")
+
+        cf_models = [
+            "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
+            "@cf/meta/llama-3.1-70b-instruct",
+        ]
+        last_err: Optional[Exception] = None
+        for cf_model in cf_models:
+            try:
+                resp = requests.post(
+                    f"https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/run/{cf_model}",
+                    headers={"Authorization": f"Bearer {api_token}"},
+                    json={
+                        "messages": [
+                            {
+                                "role": "system",
+                                "content": "You are a precise JSON generator. Return ONLY valid JSON matching the requested schema, with no markdown fences or commentary.",
+                            },
+                            {"role": "user", "content": prompt},
+                        ],
+                        "temperature": temperature,
+                        "max_tokens": 4096,
+                    },
+                    timeout=90,
+                )
+                if resp.status_code != 200:
+                    raise RuntimeError(f"HTTP {resp.status_code}: {resp.text[:200]}")
+                result = resp.json().get("result") or {}
+                raw_text = result.get("response") or ""
+                if isinstance(raw_text, dict):
+                    return raw_text
+                return self._extract_json_obj(str(raw_text))
+            except Exception as exc:
+                last_err = exc
+                print(f"[ScriptGen] Cloudflare fallback ({cf_model}) failed: {exc}")
+        raise RuntimeError(f"Cloudflare JSON fallback failed: {last_err}")
+
+    def _call_gemini_json(self, prompt: str, temperature: float = 0.65, retries: int = 7) -> Dict[str, Any]:
+        fallback_models = [
+            self.model,
+            "gemini-3.5-flash",
+            "gemini-2.5-flash",
+            "gemini-2.5-flash-lite",
+            "gemini-3.1-flash-lite",
+        ]
         # Deduplicate while preserving order
-        models_to_try = list(dict.fromkeys(fallback_models))
+        models_to_try = list(dict.fromkeys(m for m in fallback_models if m))
         last_err: Optional[Exception] = None
         for attempt in range(1, retries + 1):
             model_name = models_to_try[(attempt - 1) % len(models_to_try)]
@@ -46,15 +107,27 @@ class ScriptGenerator:
                         max_output_tokens=8192,
                     ),
                 )
-                text = (resp.text or "").strip()
-                if text.startswith("```"):
-                    text = re.sub(r"^```(?:json)?\s*|\s*```$", "", text, flags=re.DOTALL).strip()
-                return json.loads(text)
+                data = self._extract_json_obj(resp.text or "")
+                time.sleep(0.8)  # Gentle RPM pacing across multi-language batches
+                return data
             except Exception as exc:
                 last_err = exc
+                err_str = str(exc)
                 print(f"[ScriptGen] Gemini attempt {attempt}/{retries} ({model_name}) failed: {exc}")
-                time.sleep(min(20, 3 * attempt))
-        raise RuntimeError(f"Gemini JSON generation failed after {retries} attempts: {last_err}")
+                is_rate_limit = "429" in err_str or "RESOURCE_EXHAUSTED" in err_str
+                if is_rate_limit:
+                    m_delay = re.search(r"retry\s*(?:in|Delay[\"']?\s*:\s*[\"']?)\s*(\d+(?:\.\d+)?)\s*s", err_str, re.IGNORECASE)
+                    wait_sec = float(m_delay.group(1)) + 2.0 if m_delay else min(65.0, 12.0 * attempt)
+                else:
+                    wait_sec = min(15.0, 3.0 * attempt)
+                time.sleep(wait_sec)
+
+        # Last-resort fallback to Cloudflare Workers AI if Gemini quota is exhausted
+        try:
+            print("[ScriptGen] Gemini exhausted; switching to Cloudflare Workers AI fallback...")
+            return self._call_cloudflare_json(prompt, temperature=temperature)
+        except Exception as cf_exc:
+            raise RuntimeError(f"Gemini JSON generation failed after {retries} attempts: {last_err} | CF fallback: {cf_exc}")
 
     HOOK_STYLES = (
         ("CURIOSITY_GAP", "Open Scene 1 (first 2 seconds) with a paradoxical 'How did they do it?' question or impossible pre-modern feat (e.g., 'Without satellites, how did one 11th-century scholar measure the Earth from a mountain?')."),
@@ -248,7 +321,8 @@ Return strict JSON:
             }
             for s in master["scenes"]
         ]
-        first_batch = narrations[:12]
+        batch_size = 20
+        first_batch = narrations[:batch_size]
         loc_prompt = f"""
 You are a native {ch['language_name']} documentary writer for '{ch['channel_name']}'.
 Translate and NATIVELY ADAPT (not robotic literal translation) the following script and metadata into natural, dignified {ch['language_name']}.
@@ -285,9 +359,9 @@ Return strict JSON:
         loc = self._call_gemini_json(loc_prompt, temperature=0.55)
         loc_map = {int(s["scene_number"]): s for s in loc.get("scenes", []) if "scene_number" in s}
 
-        # Translate remaining scenes in batches of 12 so long-form scripts are never truncated
-        for start in range(12, len(narrations), 12):
-            batch = narrations[start : start + 12]
+        # Translate remaining scenes in batches of 20 so long-form scripts are never truncated
+        for start in range(batch_size, len(narrations), batch_size):
+            batch = narrations[start : start + batch_size]
             batch_prompt = f"""
 You are a native {ch['language_name']} documentary writer for '{ch['channel_name']}'.
 Translate and NATIVELY ADAPT these {len(batch)} scenes into natural, dignified {ch['language_name']}.
