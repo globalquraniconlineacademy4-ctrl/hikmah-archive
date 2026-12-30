@@ -5016,7 +5016,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1242462074819232": "2026-12-27T13:02:42.142234+00:00",
     "fb:42290187953913230": "2026-12-27T14:16:21.665866+00:00",
     "fb:1187648880855163": "2026-12-27T14:16:21.665866+00:00",
     "fb:1216089604421917": "2026-12-27T15:02:46.360393+00:00",
@@ -5078,7 +5077,8 @@
     "fb:1196308393357718": "2026-12-30T09:02:56.300141+00:00",
     "fb:1706392257609761": "2026-12-30T11:03:03.304064+00:00",
     "fb:40693816943594757": "2026-12-30T11:32:41.331104+00:00",
-    "fb:1203688185436318": "2026-12-30T11:32:41.331104+00:00"
+    "fb:1203688185436318": "2026-12-30T11:32:41.331104+00:00",
+    "fb:1204305018662177": "2026-12-30T13:02:49.106949+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -5130,7 +5130,6 @@
       "Franchement, voir Al-Kashi concevoir ce chef-d'œuvre de calcul et d'engrenages pour prédire les mouvements célestes avec autant de précision, ça force vraiment l'admiration. Est-ce que vous imaginiez que leodinateur planétaire du XVe siècle pouvait atteindre une telle complexité mécanique ? ⚙️"
     ],
     "de": [
-      "Es ist schon faszinierend zu wissen, dass die berühmte Grüne Kuppel über dem Grab des Propheten (ﷺ) ursprünglich gar nicht grün war, sondern jahrhundertelang weiß, blau und lila strahlte. Wusstet ihr eigentlich, wann sie zum ersten Mal in diesem charakteristischen Grün gestrichen wurde? 🌿",
       "Es ist faszinierend, wie Al-Kashi im 15. Jahrhundert mit seinem Werk nicht nur die Mathematik revolutionierte, sondern auch schon den Dezimalbruch für den Alltag nutzbar machte. Hättet ihr gedacht, dass viele unserer heutigen Rechenmethoden ihre Wurzeln in diesen genialen Berechnungen aus Samarkand haben? 📐",
       "Es ist echt faszinierend, wie Thabit ibn Qurra damals schon die Methoden entwickelt hat, die den Weg für die moderne Integralrechnung geebnet haben. Hättet ihr gedacht, dass diese mathematischen Grundlagen schon vor über tausend Jahren im 9. Jahrhundert gelegt wurden? 📐",
       "Es ist wirklich faszinierend, wie Al-Idrisi im 12. Jahrhundert die damals bekannte Welt mit dieser riesigen Silberplatte so detailgetreu kartografiert hat. Hättet ihr gedacht, dass seine geologischen Beschreibungen für die Normannenkönige damals so präzise waren? 🗺️",
@@ -5139,7 +5138,8 @@
       "Es ist einfach unglaublich, wie Mimar Sinan damals die Akustik der Süleymaniye-Moschee so perfekt berechnet hat, dass man jede Predigt von jedem Platz aus klar hören konnte. Hättet ihr gedacht, dass er dafür sogar hohle Tongefäße in die Wände eingebaut hat? 🏛️",
       "Es ist wirklich beeindruckend, wie die Erbauer der Großen Moschee von Kairouan antike römische Säulen so harmonisch in dieses riesige, spirituelle Bauwerk integriert haben. Hättet ihr gedacht, dass viele dieser recycelten Säulen bis heute die Jahrtaushnte überdauert haben? 🏛️",
       "Es ist echt faszinierend, wie Al-Zarqali mit der Safiha ein Astrolabium erfunden hat, das für jeden Breitengrad funktionierte, ohne dass man die Scheibe wechseln musste. Hättet ihr gedacht, dass man im islamischen Spanien schon im 11. Jahrhundert so universal und geräteübergreifend denken konnte? 🧭",
-      "Es ist wirklich faszinierend, wie Al-Kashi damals mit seinen genialen Zahnradsystemen den Lauf der Planeten so präzise mechanisch berechnen konnte. Hättet ihr gedacht, dass man im 15. Jahrhundert schon solche komplexen analogen Computer für die Astronomie gebaut hat? ⚙️"
+      "Es ist wirklich faszinierend, wie Al-Kashi damals mit seinen genialen Zahnradsystemen den Lauf der Planeten so präzise mechanisch berechnen konnte. Hättet ihr gedacht, dass man im 15. Jahrhundert schon solche komplexen analogen Computer für die Astronomie gebaut hat? ⚙️",
+      "Es ist echt faszinierend, wie Al-Farghani damals mit dem Nilometer den Wasserstand so präzise vorhersagen konnte, um die Ernte zu sichern. Hättet ihr gedacht, dass diese historische Messanlage auf Rhoda bis heute als geniales Meisterwerk der Ingenieurskunst gilt? 🌊"
     ],
     "ja": [
       "数式すらない時代に無限の広がりを計算で捉えようとしたサービット・イブン・クッラの発想力には、数学の枠を超えたロマンを感じますよね。皆さんは、現代のように便利な道具がない中で、昔の人が何かを成し遂げたエピソードで一番驚いたものは何ですか？📐",
@@ -5220,15 +5220,6 @@
       "youtube_publish_at": "2026-12-30T13:30:00+00:00",
       "facebook_video_id": "1708602364294835",
       "facebook_publish_at": "2026-12-30T13:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "al-farghani-rhoda-nilometer",
-      "title": "Wie ein islamischer Gelehrter den Puls des Nils bändigte",
-      "youtube_video_id": "ELcb3Yx-5BE",
-      "youtube_publish_at": "2026-12-30T13:00:00+00:00",
-      "facebook_video_id": "1204305018662177",
-      "facebook_publish_at": "2026-12-30T13:00:00+00:00"
     }
   ]
 }
