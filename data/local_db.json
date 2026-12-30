@@ -5016,9 +5016,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:42290187953913230": "2026-12-27T14:16:21.665866+00:00",
-    "fb:1187648880855163": "2026-12-27T14:16:21.665866+00:00",
-    "fb:1216089604421917": "2026-12-27T15:02:46.360393+00:00",
     "fb:1197926969359598": "2026-12-27T16:32:41.652271+00:00",
     "fb:1010856961744065": "2026-12-27T19:02:37.896428+00:00",
     "fb:1626408132504402": "2026-12-27T19:02:37.896428+00:00",
@@ -5080,7 +5077,8 @@
     "fb:1203688185436318": "2026-12-30T11:32:41.331104+00:00",
     "fb:1204305018662177": "2026-12-30T13:02:49.106949+00:00",
     "fb:2208335837223895": "2026-12-30T14:16:12.276766+00:00",
-    "fb:1708602364294835": "2026-12-30T14:16:12.276766+00:00"
+    "fb:1708602364294835": "2026-12-30T14:16:12.276766+00:00",
+    "fb:2177370089530360": "2026-12-30T15:02:46.611639+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -5096,7 +5094,6 @@
       "Gente, é fascinante pensar que Al-Kashi calculou a posição dos planetas com tanta precisão séculos antes de qualquer tecnologia moderna. Você já conhecia a história desse gênio da matemática que encantou a corte de Samarcanda? 🪐"
     ],
     "es": [
-      "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar en Toledo un astrolabe universal que servía para cualquier latitud del mundo, sin necesidad de recalcularlo todo desde cero. ¿Te imaginas el nivel de ingenio y precisión que se necesitaba hace siglos para lograr una maravilla así? 🧭",
       "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿",
       "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢",
       "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐",
@@ -5105,7 +5102,8 @@
       "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️",
       "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌",
       "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️",
-      "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar una lámina universal capaz de funcionar en cualquier parte del mundo sin importar las coordenadas. ¿Te imaginas el nivel de ingenio que se necesitaba para meter todo el cosmos en una sola pieza de metal? 🧭"
+      "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar una lámina universal capaz de funcionar en cualquier parte del mundo sin importar las coordenadas. ¿Te imaginas el nivel de ingenio que se necesitaba para meter todo el cosmos en una sola pieza de metal? 🧭",
+      "Me vuela la cabeza pensar cómo Al-Kashí logró calcular las posiciones de los astros con tanta precisión usando solo engranajes y tablas hace seiscientos años. ¿Te imaginas lo que habría hecho si hubiera tenido la tecnología actual en sus manos? ⚙️"
     ],
     "en": [
       "It's wild to think that the famous green color was actually added relatively late in its history, after centuries of being white and purple. Have you ever visited the Prophet's Mosque and noticed how peaceful the courtyard feels beneath it? 🌿",
@@ -5169,15 +5167,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-kashi-planetary-computer",
-      "title": "Al-Kashí y la computadora planetaria del siglo XV",
-      "youtube_video_id": "56o4tojJ2HE",
-      "youtube_publish_at": "2026-12-30T14:30:00+00:00",
-      "facebook_video_id": "2177370089530360",
-      "facebook_publish_at": "2026-12-30T14:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-farghani-rhoda-nilometer",
