@@ -4819,7 +4819,9 @@
     "fb:1197998345945482": "2026-12-29T19:02:49.219981+00:00",
     "fb:2284378685456843": "2026-12-29T19:32:41.827940+00:00",
     "fb:1013336758156422": "2026-12-29T22:30:54.121515+00:00",
-    "fb:1103405009463363": "2026-12-30T00:32:54.222060+00:00"
+    "fb:1103405009463363": "2026-12-30T00:32:54.222060+00:00",
+    "fb:41510728851873609": "2026-12-30T01:02:44.378472+00:00",
+    "fb:1630457218852012": "2026-12-30T01:02:44.378472+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -4835,7 +4837,6 @@
       "Gente, é fascinante ver como Al-Zarqali conseguiu simplificar o uso do astrolábio com a sua *Safiha*, permitindo calcular a posição dos astros em qualquer lugar da Terra sem precisar trocar de placa. Você já imaginou o nível de precisão que esse gênio andaluz alcançou na Idade Média? 🧭"
     ],
     "es": [
-      "Me fascina pensar en cómo los relatos y saberes de nuestra historia han viajado de generación en generación para llegar hasta nosotros hoy. ¿Cuál de los episodios de este archivo te ha sorprendido más hasta ahora? 📜",
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar en Toledo un astrolabe universal que servía para cualquier latitud del mundo, sin necesidad de recalcularlo todo desde cero. ¿Te imaginas el nivel de ingenio y precisión que se necesitaba hace siglos para lograr una maravilla así? 🧭",
       "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿",
       "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢",
@@ -4844,7 +4845,8 @@
       "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐",
       "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️",
       "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌",
-      "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️"
+      "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️",
+      "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar una lámina universal capaz de funcionar en cualquier parte del mundo sin importar las coordenadas. ¿Te imaginas el nivel de ingenio que se necesitaba para meter todo el cosmos en una sola pieza de metal? 🧭"
     ],
     "en": [
       "It’s fascinating how Al-Zarqali managed to design an astrolabe that worked for any latitude, long before modern GPS made navigation effortless. Have you ever tried using an old-school map or compass to find your way without relying on a phone? 🧭",
@@ -4883,7 +4885,6 @@
       "Es ist echt faszinierend, wie Al-Zarqali mit der Safiha ein Astrolabium erfunden hat, das für jeden Breitengrad funktionierte, ohne dass man die Scheibe wechseln musste. Hättet ihr gedacht, dass man im islamischen Spanien schon im 11. Jahrhundert so universal und geräteübergreifend denken konnte? 🧭"
     ],
     "ja": [
-      "何枚もの複雑な盤を重ねる必要がない「万能」なアストロラーベをたった一人で発明してしまうなんて、アル・ザルカリの柔軟な発想には本当に脱帽させられますよね。皆さんは、これまでに「どうしてこんなすごいアイデアが思いついたんだろう」と感動した道具や仕組みに出会ったことはありますか？ astrolabe",
       "最初は控えめな霊廟の一部だった場所が、時代を経てあの美しい「緑のドーム」へと姿を変えていく過程には、何とも言えない深い歴史のロマンを感じますよね。皆さんは、写真や映像を見て「いつか実際に訪れて、その空気を肌で感じてみたい」と心惹かれる特別な場所はありますか？🕌",
       "手作業での計算が当たり前だった時代に、円周率を小数点以下桁まで正確に求めてしまったアル＝カーシの執念には、ただただ圧倒されますよね。皆さんは、気の遠くなるような細かい作業や研究に、コツコツと没頭してやり遂げた経験はありますか？🧮",
       "数式すらない時代に無限の広がりを計算で捉えようとしたサービット・イブン・クッラの発想力には、数学の枠を超えたロマンを感じますよね。皆さんは、現代のように便利な道具がない中で、昔の人が何かを成し遂げたエピソードで一番驚いたものは何ですか？📐",
@@ -4892,7 +4893,8 @@
       "何世紀も昔に水力と歯車だけであんな複雑な仕掛けを動かしてしまうなんて、アル・ジャザリーのエンジニアリング精神には本当にワクワクさせられますよね。皆さんは、昔の人の発明や職人技の中で「どうやって作ったんだろう」と一番驚かされたものは何ですか？ ⚙️",
       "数百年も昔に、最新の音響機器すらなかった時代にこれほど計算し尽くされた空間が作られていたなんて、スィナンの天才的な建築術には本当に圧倒されますよね。皆さんは、実際にその場へ足を踏み入れたら、まずはどんな音を響かせてその空間の広がりを感じてみたいですか？🕌",
       "砂漠の真ん中にあれほど緻密で美しい柱の森が広がっているなんて、当時の人々の技術と信仰心には本当に息をのむ思いがしますよね。皆さんは、写真や映像越しでも「一度は自分の足で訪れて空気を肌で感じてみたい」と思う場所はありますか？🏛️",
-      "どの緯度でも使えるなんて、何世紀も昔にそんな万能な道具を考え出すアル・ザルカリの発想力には本当に驚かされますよね。皆さんは、昔の人の発明の中で「どうしてそんなアイデアが思いついたんだろう」と一番感心してしまうものは何ですか？🧭"
+      "どの緯度でも使えるなんて、何世紀も昔にそんな万能な道具を考え出すアル・ザルカリの発想力には本当に驚かされますよね。皆さんは、昔の人の発明の中で「どうしてそんなアイデアが思いついたんだろう」と一番感心してしまうものは何ですか？🧭",
+      "コンピュータなんて無い時代に、複雑な天体の動きを歯車と計算だけで解き明かしてしまうアル・カーシーの執念には本当にロマンを感じますよね。皆さんは、昔の人が残した驚異的な発明の中で、もしタイムマシンがあったら一番間近で見てみたいものは何ですか？ 🔭"
     ],
     "ko": [
       "하나의 판으로 모든 위도의 별을 담아냈던 알 자르칼리의 만능 아스트롤라베를 보니, 그 정교함에 새삼 감탄하게 되더라고요. 여러분은 오늘 영상 속 발명품들 중 시대를 앞선 그 놀라운 기술력에 가장 마음이 가셨던 부분이 있으신가요? 🧭",
@@ -4908,15 +4910,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-zarqali-and-the-safiha",
-      "title": "El Astrolabio Universal de Al-Zarqali: La Genialidad de Al-Andalus",
-      "youtube_video_id": "IiKlEDn3GcY",
-      "youtube_publish_at": "2026-12-30T01:00:00+00:00",
-      "facebook_video_id": "41510728851873609",
-      "facebook_publish_at": "2026-12-30T01:00:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-kashi-planetary-computer",
@@ -4970,15 +4963,6 @@
       "youtube_publish_at": "2026-12-30T01:30:00+00:00",
       "facebook_video_id": "1164235503058972",
       "facebook_publish_at": "2026-12-30T01:30:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "al-kashi-planetary-computer",
-      "title": "アル・カーシーと古代の天体計算機：コンピュータ以前に宇宙の軌道を解き明かした中世イスラムの天才",
-      "youtube_video_id": "kWRVFVfLU6g",
-      "youtube_publish_at": "2026-12-30T01:00:00+00:00",
-      "facebook_video_id": "1630457218852012",
-      "facebook_publish_at": "2026-12-30T01:00:00+00:00"
     }
   ]
 }
