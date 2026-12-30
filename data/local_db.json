@@ -5016,7 +5016,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:3126763837662081": "2026-12-27T19:32:38.403207+00:00",
     "fb:4105660489738930": "2026-12-27T23:02:44.799149+00:00",
     "fb:1912499543499467": "2026-12-28T00:32:46.376139+00:00",
     "fb:1487015156880102": "2026-12-28T01:02:48.394899+00:00",
@@ -5077,7 +5076,8 @@
     "fb:2177370089530360": "2026-12-30T15:02:46.611639+00:00",
     "fb:2366583220798008": "2026-12-30T16:33:01.435578+00:00",
     "fb:29967110342885240": "2026-12-30T19:02:56.766968+00:00",
-    "fb:1950343165993469": "2026-12-30T19:02:56.766968+00:00"
+    "fb:1950343165993469": "2026-12-30T19:02:56.766968+00:00",
+    "fb:4437463403230413": "2026-12-30T19:32:42.391256+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -5093,7 +5093,6 @@
       "Gente, é incrível ver como Al-Farghani aplicou a ciência para decifrar os segredos e medir as cheias do Nilo com tanta precisão no nilómetro da Rhoda. Você já conhecia a genialidade desse astrônomo na engenharia civil? 🌊"
     ],
     "es": [
-      "Me vuela la cabeza pensar cómo una estructura que empezó siendo tan sencilla y sin pretensiones terminó albergando el lugar de descanso del Profeta bajo esa imponente cúpula verde. ¿Sabías cuál era el color original de la cúpula antes de que la pintaran de verde por primera vez? 🌿",
       "Me vuela la cabeza pensar en cómo al-Kashi logró calcular la circunferencia de un círculo con una precisión asombrosa usando solo matemáticas y geometría mental hace tantos siglos. ¿Te imaginas qué herramientas usaría hoy si tuviera una computadora moderna? 🔢",
       "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐",
       "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️",
@@ -5102,7 +5101,8 @@
       "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌",
       "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️",
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar una lámina universal capaz de funcionar en cualquier parte del mundo sin importar las coordenadas. ¿Te imaginas el nivel de ingenio que se necesitaba para meter todo el cosmos en una sola pieza de metal? 🧭",
-      "Me vuela la cabeza pensar cómo Al-Kashí logró calcular las posiciones de los astros con tanta precisión usando solo engranajes y tablas hace seiscientos años. ¿Te imaginas lo que habría hecho si hubiera tenido la tecnología actual en sus manos? ⚙️"
+      "Me vuela la cabeza pensar cómo Al-Kashí logró calcular las posiciones de los astros con tanta precisión usando solo engranajes y tablas hace seiscientos años. ¿Te imaginas lo que habría hecho si hubiera tenido la tecnología actual en sus manos? ⚙️",
+      "Me vuela la cabeza pensar cómo Al-Farghani logró calcular con tanta exactitud las crecidas del Nilo midiendo el agua desde la isla de Rhoda hace más de mil años. ¿Te imaginas el nivel de ingeniería y observación que se necesitaba para descifrar los secretos de un río tan inmenso en esa época? 🌊"
     ],
     "en": [
       "It's mind-blowing that Al-Kashi was calculating the value of pi to 16 decimal places way back in the 15th century using just pen and paper. Have you ever tried solving a complex math problem by hand without reaching for a calculator? 📐",
@@ -5165,15 +5165,5 @@
       "추시 장치가 나오기도 훨씬 전에 오직 물과 기중기만으로 그 거대한 성곽 물시계를 움직였다는 걸 보면 선조들의 지혜는 정말 끝이 없는 것 같아요. 여러분은 영상 속 알 자자리의 발명품들 중에서 어떤 장치가 가장 기억에 남으시나요? 🏰"
     ]
   },
-  "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-farghani-rhoda-nilometer",
-      "title": "Al-Farghani y el secreto del Nilo: La genialidad islámica",
-      "youtube_video_id": "8vnR-i3143E",
-      "youtube_publish_at": "2026-12-30T19:30:00+00:00",
-      "facebook_video_id": "4437463403230413",
-      "facebook_publish_at": "2026-12-30T19:30:00+00:00"
-    }
-  ]
+  "pending_first_comments": []
 }
