@@ -240,6 +240,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-31T01:32:28.194916+00:00"
+    },
+    {
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "topic_title": "Jamshid al-Kashi and the Mathematical Geometry of Muqarnas",
+      "category": "Historic Architecture",
+      "video_mode": "medium",
+      "created_at": "2026-12-31T04:32:56.773558+00:00"
     }
   ],
   "used_media_ids": [
@@ -1370,6 +1377,240 @@
       "media_id": "6231915",
       "query": "islamic architecture dome architecture",
       "used_at": "2026-12-31T01:32:38.242453+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "196911",
+      "query": "samarkand architecture arch architecture",
+      "used_at": "2026-12-31T04:32:58.975524+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2371501",
+      "query": "ancient manuscript geometry architecture",
+      "used_at": "2026-12-31T04:33:00.246925+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "122960",
+      "query": "brass astrolabe instrument architecture",
+      "used_at": "2026-12-31T04:33:01.001987+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2290299",
+      "query": "islamic muqarnas architecture architecture",
+      "used_at": "2026-12-31T04:33:01.965952+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2379639",
+      "query": "architectural blueprint compass architecture",
+      "used_at": "2026-12-31T04:33:03.204764+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4517680",
+      "query": "islamic geometric wood carving architecture",
+      "used_at": "2026-12-31T04:33:05.262235+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7410428",
+      "query": "dome interior architecture architecture",
+      "used_at": "2026-12-31T04:33:06.510911+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4634017",
+      "query": "ancient mosque courtyard architecture",
+      "used_at": "2026-12-31T04:33:07.539276+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8002792",
+      "query": "islamic architecture mosque",
+      "used_at": "2026-12-31T04:33:09.331187+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5137269",
+      "query": "astrolabe navigation antique architecture",
+      "used_at": "2026-12-31T04:33:10.680300+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2689720",
+      "query": "islamic geometric pattern architecture",
+      "used_at": "2026-12-31T04:33:11.897341+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "196913",
+      "query": "muqarnas architecture ceiling architecture",
+      "used_at": "2026-12-31T04:33:13.996030+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8547944",
+      "query": "islamic mosaic tiles architecture",
+      "used_at": "2026-12-31T04:33:15.210436+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5834006",
+      "query": "historic architecture portal architecture",
+      "used_at": "2026-12-31T04:33:16.588023+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "9060100",
+      "query": "ancient arabic manuscript architecture",
+      "used_at": "2026-12-31T04:33:17.580754+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1474454",
+      "query": "architectural drafting architecture",
+      "used_at": "2026-12-31T04:33:18.947671+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1852906",
+      "query": "ceramic tiles pattern architecture",
+      "used_at": "2026-12-31T04:33:20.332111+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7592445",
+      "query": "antique map navigation architecture",
+      "used_at": "2026-12-31T04:33:21.566434+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2011140",
+      "query": "stone carving tool architecture",
+      "used_at": "2026-12-31T04:33:22.970679+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "77836",
+      "query": "antique astrolabe architecture",
+      "used_at": "2026-12-31T04:33:23.990962+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4134459",
+      "query": "islamic architecture mosque",
+      "used_at": "2026-12-31T04:33:25.094979+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8098404",
+      "query": "architectural drawing tools architecture",
+      "used_at": "2026-12-31T04:33:25.865439+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "3598458",
+      "query": "stone architecture geometry architecture",
+      "used_at": "2026-12-31T04:33:26.666786+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "3728646",
+      "query": "ancient scroll map architecture",
+      "used_at": "2026-12-31T04:33:27.461285+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7404323",
+      "query": "vintage book pages architecture",
+      "used_at": "2026-12-31T04:33:28.461407+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4832734",
+      "query": "islamic architecture ceiling architecture",
+      "used_at": "2026-12-31T04:33:30.074334+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6657475",
+      "query": "islamic architecture mosque",
+      "used_at": "2026-12-31T04:33:31.322400+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2713819",
+      "query": "islamic geometric tile architecture",
+      "used_at": "2026-12-31T04:33:32.140944+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1220586",
+      "query": "ancient architectural scroll architecture",
+      "used_at": "2026-12-31T04:33:33.382738+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2592496",
+      "query": "vintage drafting tools architecture",
+      "used_at": "2026-12-31T04:33:34.234537+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1096934",
+      "query": "ancient desert night sky",
+      "used_at": "2026-12-31T04:33:35.232928+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "274614",
+      "query": "geometric wireframe architecture",
+      "used_at": "2026-12-31T04:33:35.928080+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "10123467",
+      "query": "ancient manuscript geometry architecture",
+      "used_at": "2026-12-31T04:33:36.468899+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4522800",
+      "query": "brass astrolabe islamic architecture",
+      "used_at": "2026-12-31T04:33:37.304356+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2262789",
+      "query": "islamic geometric pattern architecture",
+      "used_at": "2026-12-31T04:33:38.521090+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4517679",
+      "query": "muqarnas architecture detail architecture",
+      "used_at": "2026-12-31T04:33:40.057670+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1130731",
+      "query": "antique map gold architecture",
+      "used_at": "2026-12-31T04:33:40.740896+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8804313",
+      "query": "digital wireframe geometry architecture",
+      "used_at": "2026-12-31T04:33:41.400429+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6638964",
+      "query": "ancient desert night sky",
+      "used_at": "2026-12-31T04:33:42.214464+00:00"
     }
   ],
   "videos": [
@@ -5010,6 +5251,125 @@
       "facebook_publish_at": "2026-12-31T06:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-31T01:52:20.680513+00:00"
+    },
+    {
+      "run_id": "20261231_043232_f4ef4b",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "A Geometria Sagrada de Al-Kashi e os Segredos dos Muqarnas",
+      "duration_sec": 718.224,
+      "youtube_video_id": "wy5P_Fb1Ti4",
+      "youtube_url": "https://www.youtube.com/watch?v=wy5P_Fb1Ti4",
+      "youtube_publish_at": "2026-12-31T22:30:00+00:00",
+      "facebook_video_id": "1535042808535248",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/1535042808535248",
+      "facebook_publish_at": "2026-12-31T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T04:57:32.546455+00:00"
+    },
+    {
+      "run_id": "20261231_043232_f4ef4b",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "La geometría secreta de las cúpulas islámicas y Jamshid al-Kashi",
+      "duration_sec": 655.224,
+      "youtube_video_id": "ckC8IaekroE",
+      "youtube_url": "https://www.youtube.com/watch?v=ckC8IaekroE",
+      "youtube_publish_at": "2027-01-01T01:00:00+00:00",
+      "facebook_video_id": "29982454254712518",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/29982454254712518",
+      "facebook_publish_at": "2027-01-01T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T04:59:00.558477+00:00"
+    },
+    {
+      "run_id": "20261231_043232_f4ef4b",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Jamshid al-Kashi et la Géométrie Secrète des Muqarnas",
+      "duration_sec": 662.256,
+      "youtube_video_id": "1lrtqSJodr0",
+      "youtube_url": "https://www.youtube.com/watch?v=1lrtqSJodr0",
+      "youtube_publish_at": "2026-12-31T19:00:00+00:00",
+      "facebook_video_id": "1216280607408743",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/1216280607408743",
+      "facebook_publish_at": "2026-12-31T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T05:18:13.476532+00:00"
+    },
+    {
+      "run_id": "20261231_043232_f4ef4b",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Jamshid al-Kashi: Die mathematische Geometrie der Muqarnas",
+      "duration_sec": 666.792,
+      "youtube_video_id": "Zh4c5CpY_S0",
+      "youtube_url": "https://www.youtube.com/watch?v=Zh4c5CpY_S0",
+      "youtube_publish_at": "2026-12-31T18:30:00+00:00",
+      "facebook_video_id": "2306096969963306",
+      "facebook_url": "https://www.facebook.com/1430916140114831/videos/2306096969963306",
+      "facebook_publish_at": "2026-12-31T18:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T05:27:19.653551+00:00"
+    },
+    {
+      "run_id": "20261231_043232_f4ef4b",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Jamshid al-Kashi & The Mathematical Geometry of Muqarnas",
+      "duration_sec": 670.392,
+      "youtube_video_id": "pFGvD4Sz9_w",
+      "youtube_url": "https://www.youtube.com/watch?v=pFGvD4Sz9_w",
+      "youtube_publish_at": "2027-01-01T00:30:00+00:00",
+      "facebook_video_id": "1189063853594862",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/1189063853594862",
+      "facebook_publish_at": "2027-01-01T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T05:36:36.504570+00:00"
+    },
+    {
+      "run_id": "20261231_043232_f4ef4b",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "設計ソフトなき時代の幾何学｜アル＝カーシーと中世イスラム建築の美学",
+      "duration_sec": 701.88,
+      "youtube_video_id": "kDUeHcVd2YA",
+      "youtube_url": "https://www.youtube.com/watch?v=kDUeHcVd2YA",
+      "youtube_publish_at": "2026-12-31T11:00:00+00:00",
+      "facebook_video_id": "1510288494636593",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/1510288494636593",
+      "facebook_publish_at": "2026-12-31T11:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T05:50:00.212966+00:00"
+    },
+    {
+      "run_id": "20261231_043232_f4ef4b",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "천상의 돔을 설계한 수학자: 잼시드 알카시와 무카르나스 기하학",
+      "duration_sec": 665.208,
+      "youtube_video_id": "VamxrXzbveM",
+      "youtube_url": "https://www.youtube.com/watch?v=VamxrXzbveM",
+      "youtube_publish_at": "2026-12-31T11:30:00+00:00",
+      "facebook_video_id": "1902805417833861",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1902805417833861",
+      "facebook_publish_at": "2026-12-31T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T05:53:38.986702+00:00"
     }
   ],
   "job_locks": {},
@@ -5413,6 +5773,14 @@
       "message": "Generated topic: Al-Jazari and the Revolutionary Fluid Escapement",
       "metadata": {},
       "created_at": "2026-12-31T01:32:28.335016+00:00"
+    },
+    {
+      "run_id": "20261231_043232_f4ef4b",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Jamshid al-Kashi and the Mathematical Geometry of Muqarnas",
+      "metadata": {},
+      "created_at": "2026-12-31T04:32:57.478824+00:00"
     }
   ],
   "first_commented_records": {
@@ -5673,6 +6041,69 @@
       "youtube_publish_at": "2026-12-31T06:30:00+00:00",
       "facebook_video_id": "1196992689687605",
       "facebook_publish_at": "2026-12-31T06:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "title": "A Geometria Sagrada de Al-Kashi e os Segredos dos Muqarnas",
+      "youtube_video_id": "wy5P_Fb1Ti4",
+      "youtube_publish_at": "2026-12-31T22:30:00+00:00",
+      "facebook_video_id": "1535042808535248",
+      "facebook_publish_at": "2026-12-31T22:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "title": "La geometría secreta de las cúpulas islámicas y Jamshid al-Kashi",
+      "youtube_video_id": "ckC8IaekroE",
+      "youtube_publish_at": "2027-01-01T01:00:00+00:00",
+      "facebook_video_id": "29982454254712518",
+      "facebook_publish_at": "2027-01-01T01:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "title": "Jamshid al-Kashi et la Géométrie Secrète des Muqarnas",
+      "youtube_video_id": "1lrtqSJodr0",
+      "youtube_publish_at": "2026-12-31T19:00:00+00:00",
+      "facebook_video_id": "1216280607408743",
+      "facebook_publish_at": "2026-12-31T19:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "title": "Jamshid al-Kashi: Die mathematische Geometrie der Muqarnas",
+      "youtube_video_id": "Zh4c5CpY_S0",
+      "youtube_publish_at": "2026-12-31T18:30:00+00:00",
+      "facebook_video_id": "2306096969963306",
+      "facebook_publish_at": "2026-12-31T18:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "title": "Jamshid al-Kashi & The Mathematical Geometry of Muqarnas",
+      "youtube_video_id": "pFGvD4Sz9_w",
+      "youtube_publish_at": "2027-01-01T00:30:00+00:00",
+      "facebook_video_id": "1189063853594862",
+      "facebook_publish_at": "2027-01-01T00:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "title": "設計ソフトなき時代の幾何学｜アル＝カーシーと中世イスラム建築の美学",
+      "youtube_video_id": "kDUeHcVd2YA",
+      "youtube_publish_at": "2026-12-31T11:00:00+00:00",
+      "facebook_video_id": "1510288494636593",
+      "facebook_publish_at": "2026-12-31T11:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-kashi-algebraic-muqarnas",
+      "title": "천상의 돔을 설계한 수학자: 잼시드 알카시와 무카르나스 기하학",
+      "youtube_video_id": "VamxrXzbveM",
+      "youtube_publish_at": "2026-12-31T11:30:00+00:00",
+      "facebook_video_id": "1902805417833861",
+      "facebook_publish_at": "2026-12-31T11:30:00+00:00"
     }
   ]
 }

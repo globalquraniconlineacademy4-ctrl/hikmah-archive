@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-28T01:32:43.947256+00:00",
-      "bg_hash": "9beabb1d31e010f2b681b37d7a27e012",
-      "prompt": "An ancient geometric parchment manuscript showing precise triangle diagrams illuminated by warm lantern amber, Dark Navy Blue and Antique Gold, no people, no animals, no text",
-      "headlines": [
-        "Más allá de Pitágoras",
-        "Beyond Pythagoras",
-        "Além dos Triângulos",
-        "Au-delà des triangles",
-        "Jenseits des Winkels",
-        "直角を超えた数学",
-        "직각을 넘어서"
-      ]
-    },
-    {
       "ts": "2026-12-28T04:32:55.236652+00:00",
       "bg_hash": "379bd563f027ff8ade881f3df076c295",
       "prompt": "A close-up view of intricate brass gears and moving mechanical birds on an ancient wooden frame, illuminated by warm amber lantern light against a dark navy blue background, no people, no animals, no text.",
@@ -137,6 +123,20 @@
         "Die flüssige Zeit",
         "流体で刻む時間",
         "흐르는 시간을 지배하다"
+      ]
+    },
+    {
+      "ts": "2026-12-31T04:33:42.460793+00:00",
+      "bg_hash": "b52b9db29d04d6b9035ef01b7e20ccc0",
+      "prompt": "A close-up shot of intricate honeycombed stucco muqarnas vaulting in a historic mosque ceiling, illuminated by warm antique gold light against deep navy blue shadows, no people, no animals, no text",
+      "headlines": [
+        "A Mágica dos Muqarnas",
+        "Geometría de Cúpulas",
+        "La Magie des Dômes",
+        "Geometrie der Kuppeln",
+        "Mathematics of Muqarnas",
+        "ドームを 支える 数理",
+        "돔에 숨겨진 기하학"
       ]
     }
   ]
