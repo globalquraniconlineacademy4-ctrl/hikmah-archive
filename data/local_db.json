@@ -5989,7 +5989,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1830576341501670": "2026-12-28T23:02:45.678504+00:00",
     "fb:2340227880093964": "2026-12-29T00:32:45.399891+00:00",
     "fb:1680838690456351": "2026-12-29T01:02:46.416816+00:00",
     "fb:1753775286111318": "2026-12-29T01:02:46.416816+00:00",
@@ -6050,11 +6049,11 @@
     "fb:1198816829365519": "2026-12-31T19:02:40.353992+00:00",
     "fb:1216280607408743": "2026-12-31T19:02:40.353992+00:00",
     "fb:2306096969963306": "2026-12-31T19:02:40.353992+00:00",
-    "fb:2358886101320961": "2026-12-31T19:32:40.901375+00:00"
+    "fb:2358886101320961": "2026-12-31T19:32:40.901375+00:00",
+    "fb:1535042808535248": "2026-12-31T23:02:46.869808+00:00"
   },
   "recent_first_comments": {
     "pt": [
-      "Gente, ver como Al-Kashi transformou o Teorema de Pitágoras para funcionar em qualquer triângulo é daquelas genialidades que a gente mal acredita que demorou tanto para aprender na escola. Você lembra quando aprendeu a lei dos cossenos pela primeira vez? 📐",
       "Gente, é impressionante como Al-Jazari conseguiu misturar engenharia hidráulica e arte pura para criar aquele relógio de água gigante em formato de castelo. Você já imaginou como seria ver essa incrível máquina funcionando ao vivo na Idade Média? ⏳",
       "Gente, é genial ver como Mimar Sinan usou jarras de cerâmica vazias e galerias ocultas para fazer com que a voz do imã chegasse perfeitamente a cada canto da Mesquita de Süleymaniye sem microfone. Você já tinha reparado em algum detalhe de engenharia acústica nas mesquitas antigas? 🏛️",
       "Gente, é fascinante caminhar pelo pátio da Grande Mesquita de Kairouan e ver aquelas centenas de colunas romanas reaproveitadas que contam tanta história. Você já conhecia a importância desse monumento para a expansão da arquitetura islâmica no Norte da África? 🕌",
@@ -6063,7 +6062,8 @@
       "Gente, é incrível ver como Al-Farghani aplicou a ciência para decifrar os segredos e medir as cheias do Nilo com tanta precisão no nilómetro da Rhoda. Você já conhecia a genialidade desse astrônomo na engenharia civil? 🌊",
       "Gente, é surreal pensar que Al-Jazari conseguiu programar autômatos mecânicos e usar fluxo de água para marcar o tempo com tanta perfeição naquele castelo gigante. Você já parou para imaginar o nível de engenharia e paciência que exigia criar uma máquina dessas na Idade Média? ⏳",
       "Gente, é impressionante ver como Al-Jazari usou sifões e fluxos de água para fazer aquela bacia mudar de direção sozinha e surpreender os convidados no século XIII. Você já conhecia essa engenharia hidráulica genial da Idade de Ouro Islâmica? ⛲",
-      "Gente, é genial ver como Al-Jazari usou um engenhoso sistema de fluxo de água para controlar o ritmo dos relógios mecânicos com tanta exatidão. Você já conhecia essa invenção que revolucionou a forma como o tempo líquido era medido no século XIII? 💧"
+      "Gente, é genial ver como Al-Jazari usou um engenhoso sistema de fluxo de água para controlar o ritmo dos relógios mecânicos com tanta exatidão. Você já conhecia essa invenção que revolucionou a forma como o tempo líquido era medido no século XIII? 💧",
+      "Gente, é impressionante como Al-Kashi uniu a precisão da álgebra com a beleza dos muqarnas para transformar cálculos matemáticos em verdadeiras obras de arte na arquitetura. Você já conhecia essa ligação genial entre a geometria sagrada e os monumentos islâmicos? 📐"
     ],
     "es": [
       "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐",
@@ -6139,15 +6139,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "pt",
-      "topic_key": "al-kashi-algebraic-muqarnas",
-      "title": "A Geometria Sagrada de Al-Kashi e os Segredos dos Muqarnas",
-      "youtube_video_id": "wy5P_Fb1Ti4",
-      "youtube_publish_at": "2026-12-31T22:30:00+00:00",
-      "facebook_video_id": "1535042808535248",
-      "facebook_publish_at": "2026-12-31T22:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-kashi-algebraic-muqarnas",
