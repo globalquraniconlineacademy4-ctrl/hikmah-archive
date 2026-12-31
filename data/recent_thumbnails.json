@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-27T20:33:43.866684+00:00",
-      "bg_hash": "780063b8348c3fea9dd01d027e6f1377",
-      "prompt": "An engraved antique silver planisphere disc resting on a dark navy blue surface, illuminated by dramatic antique gold side lighting (#D4AF37) in a quiet stone vault, cinematic depth of field, no people, no animals, no text",
-      "headlines": [
-        "El mapa de plata",
-        "O Mapa de Prata",
-        "The Silver Map",
-        "La Carte d'Argent",
-        "Karte aus Silber",
-        "純銀の世界地図",
-        "순은의 세계지도"
-      ]
-    },
-    {
       "ts": "2026-12-28T01:32:43.947256+00:00",
       "bg_hash": "9beabb1d31e010f2b681b37d7a27e012",
       "prompt": "An ancient geometric parchment manuscript showing precise triangle diagrams illuminated by warm lantern amber, Dark Navy Blue and Antique Gold, no people, no animals, no text",
@@ -137,6 +123,20 @@
         "Uraltes Ingenieurs Geheimnis",
         "知られざる古代カラクリ",
         "천 년 전 로봇"
+      ]
+    },
+    {
+      "ts": "2026-12-31T01:32:38.402538+00:00",
+      "bg_hash": "34457d83e6463004ea546b9072fe6644",
+      "prompt": "A close-up of intricate ancient brass gears and water channels inside a mechanical clock, warm lantern amber lighting, dark navy blue background, no people, no animals, no text",
+      "headlines": [
+        "EL SECRETO: Dominando El Tiempo",
+        "Dominando o Tempo Líquido",
+        "Father of Robotics",
+        "Le Temps Liquide",
+        "Die flüssige Zeit",
+        "流体で刻む時間",
+        "흐르는 시간을 지배하다"
       ]
     }
   ]
