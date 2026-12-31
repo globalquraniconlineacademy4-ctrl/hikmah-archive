@@ -5784,9 +5784,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2107168609973721": "2026-12-28T14:16:14.002567+00:00",
-    "fb:1602953021637460": "2026-12-28T14:16:14.002567+00:00",
-    "fb:1740555960983418": "2026-12-28T15:02:39.524270+00:00",
     "fb:1893004541915412": "2026-12-28T16:32:50.300117+00:00",
     "fb:1521899076585338": "2026-12-28T19:02:47.498659+00:00",
     "fb:1896240654849204": "2026-12-28T19:02:47.498659+00:00",
@@ -5847,7 +5844,8 @@
     "fb:1902805417833861": "2026-12-31T11:32:59.443642+00:00",
     "fb:29322258310808254": "2026-12-31T13:02:40.621660+00:00",
     "fb:1178177191653362": "2026-12-31T14:16:10.854094+00:00",
-    "fb:2201854733748966": "2026-12-31T14:16:10.854094+00:00"
+    "fb:2201854733748966": "2026-12-31T14:16:10.854094+00:00",
+    "fb:1697926998510044": "2026-12-31T15:02:43.104775+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -5863,7 +5861,6 @@
       "Gente, é impressionante ver como Al-Jazari usou sifões e fluxos de água para fazer aquela bacia mudar de direção sozinha e surpreender os convidados no século XIII. Você já conhecia essa engenharia hidráulica genial da Idade de Ouro Islâmica? ⛲"
     ],
     "es": [
-      "Me vuela la cabeza pensar cómo Thabit ibn Qurra logró calcular el área bajo curvas parabólicas siglos antes de que Newton y Leibniz formalizaran el cálculo moderno. ¿Te imaginas cuántas de estas genialidades matemáticas del mundo islámico medieval aún nos quedan por redescubrir? 📐",
       "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️",
       "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐",
       "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️",
@@ -5872,7 +5869,8 @@
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar una lámina universal capaz de funcionar en cualquier parte del mundo sin importar las coordenadas. ¿Te imaginas el nivel de ingenio que se necesitaba para meter todo el cosmos en una sola pieza de metal? 🧭",
       "Me vuela la cabeza pensar cómo Al-Kashí logró calcular las posiciones de los astros con tanta precisión usando solo engranajes y tablas hace seiscientos años. ¿Te imaginas lo que habría hecho si hubiera tenido la tecnología actual en sus manos? ⚙️",
       "Me vuela la cabeza pensar cómo Al-Farghani logró calcular con tanta exactitud las crecidas del Nilo midiendo el agua desde la isla de Rhoda hace más de mil años. ¿Te imaginas el nivel de ingeniería y observación que se necesitaba para descifrar los secretos de un río tan inmenso en esa época? 🌊",
-      "Me impresiona ver cómo Al-Jazari combinó el arte y la ingeniería para hacer que ese gigantesco reloj de agua contara las horas con figuras en movimiento. ¿Cuál de todos sus inventos mecánicos te sorprende más? 💧"
+      "Me impresiona ver cómo Al-Jazari combinó el arte y la ingeniería para hacer que ese gigantesco reloj de agua contara las horas con figuras en movimiento. ¿Cuál de todos sus inventos mecánicos te sorprende más? 💧",
+      "Me vuela la cabeza pensar cómo Al-Jazari logró cambiar el flujo del agua una y otra vez usando solo la gravedad y unos ingeniosos sifones ocultos. ¿Te imaginas ver esta fuente en directo en pleno siglo XIII sin entender nada de física? ⛲"
     ],
     "en": [
       "It blows my mind that Al-Idrisi literally poured 300 pounds of silver into casting a massive, hyper-accurate map of the known world way back in the 12th century. Would you trust an ancient metal map to navigate a road trip today, or are you sticking strictly to Google Maps? 🗺️",
@@ -5936,15 +5934,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-jazari-rotating-fountain",
-      "title": "La fuente autómata de Al-Jazari: El secreto del genio medieval",
-      "youtube_video_id": "Wk9RH2_7OVY",
-      "youtube_publish_at": "2026-12-31T14:30:00+00:00",
-      "facebook_video_id": "1697926998510044",
-      "facebook_publish_at": "2026-12-31T14:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-jazari-fluid-escapement",
