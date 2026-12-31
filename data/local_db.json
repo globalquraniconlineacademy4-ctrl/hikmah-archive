@@ -5784,10 +5784,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1748657830115990": "2026-12-28T07:06:04.524105+00:00",
-    "fb:4839591376259863": "2026-12-28T07:06:04.524105+00:00",
-    "fb:3169744040025167": "2026-12-28T09:02:47.567301+00:00",
-    "fb:2453443235460618": "2026-12-28T09:02:47.567301+00:00",
     "fb:1860884431823442": "2026-12-28T11:02:56.929883+00:00",
     "fb:1510524637692970": "2026-12-28T11:32:44.874989+00:00",
     "fb:1647926399983742": "2026-12-28T11:32:44.874989+00:00",
@@ -5845,7 +5841,11 @@
     "fb:4394693957342269": "2026-12-31T00:32:46.115170+00:00",
     "fb:1157689333828998": "2026-12-31T01:02:43.919813+00:00",
     "fb:1534327235259027": "2026-12-31T01:02:43.919813+00:00",
-    "fb:1228247603187712": "2026-12-31T02:03:01.334965+00:00"
+    "fb:1228247603187712": "2026-12-31T02:03:01.334965+00:00",
+    "fb:1058650847276795": "2026-12-31T09:02:50.571534+00:00",
+    "fb:1681363176217278": "2026-12-31T09:02:50.571534+00:00",
+    "fb:3562718593905544": "2026-12-31T09:02:50.571534+00:00",
+    "fb:1196992689687605": "2026-12-31T09:02:50.571534+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -5885,7 +5885,6 @@
       "It blows my mind how Al-Jazari managed to coordinate all those automated musicians, moving animals, and water flows using just clever gravity tricks. Have you ever tried building any kind of mechanical contraption or clockwork yourself? ⚙️"
     ],
     "fr": [
-      "Franchement, voir Thabit ibn Qurra anticiper les méthodes du calcul intégral en calculant l'aire de paraboles bien avant l'heure, ça force le respect. Est-ce que vous soupçonniez que les mathématiciens de cette époque avaient déjà poussé la géométrie aussi loin ? 📐",
       "Franchement, imaginer cette immense carte du monde gravée sur un disque de trois mètres de pur argent par Al-Idrisi pour le roi Roger II, c'est tout simplement vertigineux. Est-ce que vous saviez que ce chef-d'œuvre de la cartographie médiévale a nécessité quinze années de recherches et de voyages avant d'être enfin assemblé ? 🗺️",
       "Quel moment de \"Ghiyath al-Kashi et la révolution du théorème de Pythagore\" vous a le plus marqué ? Curieux de lire vos avis.",
       "Franchement, voir ce chef-d'œuvre d'ingénierie mécanique s'animer avec autant de précision au cœur de ce château, ça laisse vraiment rêveur. Est-ce que vous imaginiez que la technologie hydraulique du XIIe siècle pouvait être poussée à un tel niveau de complexité ? 💧",
@@ -5894,10 +5893,10 @@
       "Franchement, voir Al-Zarqali s'affranchir des limites des astrolabes traditionnels en inventant cette fameuse *safiha* universelle utilisable sous n'importe quelle latitude, ça force l'admiration. Est-ce que vous saviez que cette innovation majeure d'Al-Andalus allait simplifier l'astronomie pour des siècles ? 🧭",
       "Franchement, voir Al-Kashi concevoir ce chef-d'œuvre de calcul et d'engrenages pour prédire les mouvements célestes avec autant de précision, ça force vraiment l'admiration. Est-ce que vous imaginiez que leodinateur planétaire du XVe siècle pouvait atteindre une telle complexité mécanique ? ⚙️",
       "Franchement, voir Al-Farghani calculer la crue du Nil avec une telle précision grâce au nilomètre de Rouda, ça force le respect. Est-ce que vous imaginiez que l'astronomie et l'ingénierie civile étaient à ce point connectées au IXe siècle ? 🌊",
-      "Franchement, voir ce gigantesque automate à eau combiner l'art, l'astronomie et la mécanique aussi parfaitement au XIIIe siècle, ça laisse sans voix. Quel autre secret des ingénieurs arabo-musulmans aimeriez-vous qu'on explore dans une prochaine vidéo ? ⏳"
+      "Franchement, voir ce gigantesque automate à eau combiner l'art, l'astronomie et la mécanique aussi parfaitement au XIIIe siècle, ça laisse sans voix. Quel autre secret des ingénieurs arabo-musulmans aimeriez-vous qu'on explore dans une prochaine vidéo ? ⏳",
+      "Franchement, voir Al-Jazari réussir à faire changer de forme et de couleur l'eau de cette fontaine grâce à de si ingénieux mécanismes au XIIIe siècle, c'est absolument fascinant. Est-ce que vous pensiez que la robotique et l'art hydraulique avaient atteint un tel niveau de raffinement à cette époque ? ⛲"
     ],
     "de": [
-      "Es ist faszinierend, wie Al-Kashi im 15. Jahrhundert mit seinem Werk nicht nur die Mathematik revolutionierte, sondern auch schon den Dezimalbruch für den Alltag nutzbar machte. Hättet ihr gedacht, dass viele unserer heutigen Rechenmethoden ihre Wurzeln in diesen genialen Berechnungen aus Samarkand haben? 📐",
       "Es ist echt faszinierend, wie Thabit ibn Qurra damals schon die Methoden entwickelt hat, die den Weg für die moderne Integralrechnung geebnet haben. Hättet ihr gedacht, dass diese mathematischen Grundlagen schon vor über tausend Jahren im 9. Jahrhundert gelegt wurden? 📐",
       "Es ist wirklich faszinierend, wie Al-Idrisi im 12. Jahrhundert die damals bekannte Welt mit dieser riesigen Silberplatte so detailgetreu kartografiert hat. Hättet ihr gedacht, dass seine geologischen Beschreibungen für die Normannenkönige damals so präzise waren? 🗺️",
       "Es ist echt stark zu sehen, wie Al-Kashi den Satz des Pythagoras mit dem Kosinussatz einfach mal um die Ecken von ungleichschenkligen Dreiecken erweitert hat. Hättet ihr gedacht, dass man schon im 15. Jahrhundert solche genialen geometrischen Durchbrüche brauchte, um die Sterne zu vermessen? 📐",
@@ -5906,10 +5905,10 @@
       "Es ist wirklich beeindruckend, wie die Erbauer der Großen Moschee von Kairouan antike römische Säulen so harmonisch in dieses riesige, spirituelle Bauwerk integriert haben. Hättet ihr gedacht, dass viele dieser recycelten Säulen bis heute die Jahrtaushnte überdauert haben? 🏛️",
       "Es ist echt faszinierend, wie Al-Zarqali mit der Safiha ein Astrolabium erfunden hat, das für jeden Breitengrad funktionierte, ohne dass man die Scheibe wechseln musste. Hättet ihr gedacht, dass man im islamischen Spanien schon im 11. Jahrhundert so universal und geräteübergreifend denken konnte? 🧭",
       "Es ist wirklich faszinierend, wie Al-Kashi damals mit seinen genialen Zahnradsystemen den Lauf der Planeten so präzise mechanisch berechnen konnte. Hättet ihr gedacht, dass man im 15. Jahrhundert schon solche komplexen analogen Computer für die Astronomie gebaut hat? ⚙️",
-      "Es ist echt faszinierend, wie Al-Farghani damals mit dem Nilometer den Wasserstand so präzise vorhersagen konnte, um die Ernte zu sichern. Hättet ihr gedacht, dass diese historische Messanlage auf Rhoda bis heute als geniales Meisterwerk der Ingenieurskunst gilt? 🌊"
+      "Es ist echt faszinierend, wie Al-Farghani damals mit dem Nilometer den Wasserstand so präzise vorhersagen konnte, um die Ernte zu sichern. Hättet ihr gedacht, dass diese historische Messanlage auf Rhoda bis heute als geniales Meisterwerk der Ingenieurskunst gilt? 🌊",
+      "Es ist absolut faszinierend, wie Al-Jazari allein durch clevere Wasserführung und Mechanik diesen Brunnen erschaffen hat, der seine Form wie von Zauberhand selbst verändert. Hättet ihr gewusst, dass seine genialen Automaten aus dem 13. Jahrhundert oft als die Wiege der modernen Robotik gelten? ⛲"
     ],
     "ja": [
-      "人工衛星すら無い時代に、どうやってあんなに正確な世界地図を銀で作れちゃったのか、アル＝イドリースィーの執念には本当にロマンを感じますよね。皆さんは、もし昔の世界を旅できるとしたら、まずはどの地域を描いてみたいですか？🗺️",
       "ピタゴラスの定理のその先へと視点を広げたカーシャーのひらめきには、時代を超えた美しさを感じますよね。皆さんは、一つの疑問をどこまでも突き詰めて新しい発見に至った瞬間に出会ったことはありますか？ 📐",
       "何世紀も昔に水力と歯車だけであんな複雑な仕掛けを動かしてしまうなんて、アル・ジャザリーのエンジニアリング精神には本当にワクワクさせられますよね。皆さんは、昔の人の発明や職人技の中で「どうやって作ったんだろう」と一番驚かされたものは何ですか？ ⚙️",
       "数百年も昔に、最新の音響機器すらなかった時代にこれほど計算し尽くされた空間が作られていたなんて、スィナンの天才的な建築術には本当に圧倒されますよね。皆さんは、実際にその場へ足を踏み入れたら、まずはどんな音を響かせてその空間の広がりを感じてみたいですか？🕌",
@@ -5918,10 +5917,10 @@
       "コンピュータなんて無い時代に、複雑な天体の動きを歯車と計算だけで解き明かしてしまうアル・カーシーの執念には本当にロマンを感じますよね。皆さんは、昔の人が残した驚異的な発明の中で、もしタイムマシンがあったら一番間近で見てみたいものは何ですか？ 🔭",
       "ナイル川の水位を正確に測ることが文明の命運を左右していたなんて、当時の科学者たちの知恵には本当に引き込まれますよね。皆さんは、昔の人が残した遺産の中で、自然の力をここまで緻密に計算し尽くした仕組みに一番ロマンを感じますか？ 🌊",
       "水と歯車の力だけであんな複雑な仕掛けを動かしていたなんて、アル＝ジャザリーの発想力には本当にロマンを感じますよね。皆さんは、昔の人の発明の中で「どうして当時の技術でこれが作れたんだろう」と一番驚かされたものは何ですか？ ⚙️",
-      "何世紀も昔に水流の圧力だけで自動的に水が入れ替わる仕組みを考えていたなんて、アル＝ジャザリーの知恵には本当に圧倒されますよね。皆さんは、昔の人の発明の中で「現代の技術でも再現するのが難しそうだな」と一番感心してしまうものは何ですか？ 💧"
+      "何世紀も昔に水流の圧力だけで自動的に水が入れ替わる仕組みを考えていたなんて、アル＝ジャザリーの知恵には本当に圧倒されますよね。皆さんは、昔の人の発明の中で「現代の技術でも再現するのが難しそうだな」と一番感心してしまうものは何ですか？ 💧",
+      "電気もデジタルもない時代に水と重力だけで正確な時間を刻もうとするなんて、アル・ジャザリーの執念には本当にロマンを感じますよね。皆さんは、昔の人の発明の中で「当時の技術でどうやって思いついたんだろう」と一番不思議に思うものは何ですか？ ⏳"
     ],
     "ko": [
-      "중세에 순은 판 위에 세계를 새겨 넣었다는 사실 자체가 참 로맨틱하게 느껴지더라고요. 여러분은 오늘 영상 속 알이드리시의 지도에서 가장 흥미로웠던 지역이 어디이신가요? 🗺️",
       "피타고라스 정리 하나로 모든 삼각형의 길이를 척척 구해낼 수 있게 확장시킨 알 카시의 통찰이 새삼 대단하게 느껴지더라고요. 여러분은 오늘 영상 속 이야기 중 그의 천재성에 가장 감탄하셨던 부분이 어디인가요? 📐",
       "800년 전에 물과 기중기만으로 그 거대한 성벽 시계가 스스로 움직였다는 걸 생각할수록 정말 대단하다는 소리가 절로 나오더라고요. 여러분은 오늘 영상 속 알 자자리의 놀라운 발명품들 중에서 가장 신기했던 장치가 어떤 것이었나요? 🏰",
       "현대 첨단 음향 장비도 없던 수백 년 전에 건축만으로 공간 전체를 울리게 만들었다는 게 편집하면서도 새삼 정말 신기하더라고요. 여러분은 오늘 영상 속 미마르 시난의 놀라운 설계 중 어떤 비밀이 가장 흥미로우셨나요? 🏛️",
@@ -5930,7 +5929,8 @@
       "컴퓨터나 전기도 없던 시대에 머릿속 계산과 정교한 판 하나만으로 행성의 움직임을 정확히 읽어냈다는 게 새삼 정말 놀랍게 다가오더라고요. 여러분은 오늘 영상 속 알 카시의 천체 계산판을 보면서 어떤 부분이 가장 신기하셨나요? 🪐",
       "나일강의 물높이를 재는 일 하나로 수많은 사람들의 생명을 지켜냈다는 게 편집하면서도 새삼 참 대단하게 느껴지더라고요. 여러분은 오늘 영상 속 알 파르가니의 위대한 수리학 이야기 중 어떤 장치나 원리가 가장 인상 깊으셨나요? 🌊",
       "추시 장치가 나오기도 훨씬 전에 오직 물과 기중기만으로 그 거대한 성곽 물시계를 움직였다는 걸 보면 선조들의 지혜는 정말 끝이 없는 것 같아요. 여러분은 영상 속 알 자자리의 발명품들 중에서 어떤 장치가 가장 기억에 남으시나요? 🏰",
-      "컴퓨터나 전기도 없던 천 년 전에 물의 흐름만으로 스스로 모양을 바꾸는 분수를 만들어냈다는 게 편집하면서도 새삼 참 신기하더라고요. 여러분은 오늘 영상 속 알 자자리의 기발한 기계공학 원리 중에서 어떤 부분이 가장 흥미로우셨나요? ⛲"
+      "컴퓨터나 전기도 없던 천 년 전에 물의 흐름만으로 스스로 모양을 바꾸는 분수를 만들어냈다는 게 편집하면서도 새삼 참 신기하더라고요. 여러분은 오늘 영상 속 알 자자리의 기발한 기계공학 원리 중에서 어떤 부분이 가장 흥미로우셨나요? ⛲",
+      "전기도 없던 시대에 오직 물의 흐름과 중력만으로 시간의 오차를 완벽하게 잡아냈다는 게 편집하면서도 새삼 참 경이롭게 느껴지더라고요. 여러분은 오늘 영상 속 알 자자리의 놀라운 탈출기구 원리 중에서 어떤 장치가 가장 인상 깊으셨나요? 💧"
     ]
   },
   "pending_first_comments": [
@@ -5960,24 +5960,6 @@
       "youtube_publish_at": "2026-12-31T11:30:00+00:00",
       "facebook_video_id": "3211006849248244",
       "facebook_publish_at": "2026-12-31T11:30:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "al-jazari-rotating-fountain",
-      "title": "Merveilles Oubliées : La Fontaine Métamorphe d’Al-Jazari",
-      "youtube_video_id": "Xhs2uTbqmBc",
-      "youtube_publish_at": "2026-12-31T08:30:00+00:00",
-      "facebook_video_id": "1058650847276795",
-      "facebook_publish_at": "2026-12-31T08:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "al-jazari-rotating-fountain",
-      "title": "Vergessene Wunder: Das selbstverändernde Springbrunnen-Rätsel von Al-Jazari",
-      "youtube_video_id": "HEMbtQx45Ns",
-      "youtube_publish_at": "2026-12-31T08:00:00+00:00",
-      "facebook_video_id": "1681363176217278",
-      "facebook_publish_at": "2026-12-31T08:00:00+00:00"
     },
     {
       "language_code": "es",
@@ -6023,24 +6005,6 @@
       "youtube_publish_at": "2026-12-31T13:00:00+00:00",
       "facebook_video_id": "29322258310808254",
       "facebook_publish_at": "2026-12-31T13:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "al-jazari-fluid-escapement",
-      "title": "失われた液体の刻印：アル・ジャザリーと流体時計の革命",
-      "youtube_video_id": "BqyMewxpyz8",
-      "youtube_publish_at": "2026-12-31T06:00:00+00:00",
-      "facebook_video_id": "3562718593905544",
-      "facebook_publish_at": "2026-12-31T06:00:00+00:00"
-    },
-    {
-      "language_code": "ko",
-      "topic_key": "al-jazari-fluid-escapement",
-      "title": "현대 동력 없이 시간을 지배했던 천재 공학자, 알 자자리의 비밀",
-      "youtube_video_id": "pnqUr35xWFg",
-      "youtube_publish_at": "2026-12-31T06:30:00+00:00",
-      "facebook_video_id": "1196992689687605",
-      "facebook_publish_at": "2026-12-31T06:30:00+00:00"
     },
     {
       "language_code": "pt",
