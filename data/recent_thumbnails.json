@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-28T04:32:55.236652+00:00",
-      "bg_hash": "379bd563f027ff8ade881f3df076c295",
-      "prompt": "A close-up view of intricate brass gears and moving mechanical birds on an ancient wooden frame, illuminated by warm amber lantern light against a dark navy blue background, no people, no animals, no text.",
-      "headlines": [
-        "El Gran Reloj",
-        "O Relógio Monumental",
-        "Masterpiece of Automata",
-        "La Tour de l'Heure",
-        "Die Meisteruhr",
-        "巨大な城塞水時計",
-        "거대한 성벽 시계"
-      ]
-    },
-    {
       "ts": "2026-12-28T20:34:20.485380+00:00",
       "bg_hash": "3c345680b56630a8d1fd685c33165556",
       "prompt": "A majestic architectural low-angle view of an illuminated vaulted mosque dome, dark navy blue ceiling decorated with intricate antique gold geometric motifs, glowing warm lantern light, completely faceless, no people, no text",
@@ -138,6 +124,12 @@
         "ドームを 支える 数理",
         "돔에 숨겨진 기하학"
       ]
+    },
+    {
+      "ts": "2026-12-31T20:34:26.625172+00:00",
+      "bg_hash": "c5051cd518d815b6e00a9a937c401140",
+      "prompt": "A majestic antique brass hydrostatic balance scale sitting on dark velvet, illuminated by warm lantern light with intricate Islamic geometric background patterns, dark navy blue (#0A1128) and antique gold (#D4AF37) lighting, highly detailed, no people",
+      "headlines": []
     }
   ]
 }

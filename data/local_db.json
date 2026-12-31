@@ -247,6 +247,13 @@
       "category": "Historic Architecture",
       "video_mode": "medium",
       "created_at": "2026-12-31T04:32:56.773558+00:00"
+    },
+    {
+      "topic_key": "al-khazini-balance-of-wisdom",
+      "topic_title": "Al-Khazini and the Balance of Wisdom",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-31T20:34:05.108402+00:00"
     }
   ],
   "used_media_ids": [
@@ -5781,6 +5788,70 @@
       "message": "Generated topic: Jamshid al-Kashi and the Mathematical Geometry of Muqarnas",
       "metadata": {},
       "created_at": "2026-12-31T04:32:57.478824+00:00"
+    },
+    {
+      "run_id": "20261231_203219_d45d0e",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Khazini and the Balance of Wisdom",
+      "metadata": {},
+      "created_at": "2026-12-31T20:34:06.071312+00:00"
+    },
+    {
+      "run_id": "20261231_203219_d45d0e",
+      "level": "ERROR",
+      "module": "lang_pt",
+      "message": "cannot access local variable 'meta' where it is not associated with a value",
+      "metadata": {},
+      "created_at": "2026-12-31T20:34:26.666565+00:00"
+    },
+    {
+      "run_id": "20261231_203219_d45d0e",
+      "level": "ERROR",
+      "module": "lang_es",
+      "message": "cannot access local variable 'meta' where it is not associated with a value",
+      "metadata": {},
+      "created_at": "2026-12-31T20:34:27.397584+00:00"
+    },
+    {
+      "run_id": "20261231_203219_d45d0e",
+      "level": "ERROR",
+      "module": "lang_ja",
+      "message": "cannot access local variable 'meta' where it is not associated with a value",
+      "metadata": {},
+      "created_at": "2026-12-31T20:34:28.235287+00:00"
+    },
+    {
+      "run_id": "20261231_203219_d45d0e",
+      "level": "ERROR",
+      "module": "lang_de",
+      "message": "cannot access local variable 'meta' where it is not associated with a value",
+      "metadata": {},
+      "created_at": "2026-12-31T20:34:28.975004+00:00"
+    },
+    {
+      "run_id": "20261231_203219_d45d0e",
+      "level": "ERROR",
+      "module": "lang_fr",
+      "message": "cannot access local variable 'meta' where it is not associated with a value",
+      "metadata": {},
+      "created_at": "2026-12-31T20:34:29.721699+00:00"
+    },
+    {
+      "run_id": "20261231_203219_d45d0e",
+      "level": "ERROR",
+      "module": "lang_ko",
+      "message": "cannot access local variable 'meta' where it is not associated with a value",
+      "metadata": {},
+      "created_at": "2026-12-31T20:34:29.958820+00:00"
+    },
+    {
+      "run_id": "20261231_203219_d45d0e",
+      "level": "ERROR",
+      "module": "lang_en",
+      "message": "cannot access local variable 'merged_scenes' where it is not associated with a value",
+      "metadata": {},
+      "created_at": "2026-12-31T20:34:30.713827+00:00"
     }
   ],
   "first_commented_records": {
