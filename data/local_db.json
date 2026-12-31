@@ -5845,7 +5845,8 @@
     "fb:1196992689687605": "2026-12-31T09:02:50.571534+00:00",
     "fb:1510288494636593": "2026-12-31T11:03:00.859188+00:00",
     "fb:3211006849248244": "2026-12-31T11:32:59.443642+00:00",
-    "fb:1902805417833861": "2026-12-31T11:32:59.443642+00:00"
+    "fb:1902805417833861": "2026-12-31T11:32:59.443642+00:00",
+    "fb:29322258310808254": "2026-12-31T13:02:40.621660+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -5897,7 +5898,6 @@
       "Franchement, voir Al-Jazari réussir à faire changer de forme et de couleur l'eau de cette fontaine grâce à de si ingénieux mécanismes au XIIIe siècle, c'est absolument fascinant. Est-ce que vous pensiez que la robotique et l'art hydraulique avaient atteint un tel niveau de raffinement à cette époque ? ⛲"
     ],
     "de": [
-      "Es ist echt faszinierend, wie Thabit ibn Qurra damals schon die Methoden entwickelt hat, die den Weg für die moderne Integralrechnung geebnet haben. Hättet ihr gedacht, dass diese mathematischen Grundlagen schon vor über tausend Jahren im 9. Jahrhundert gelegt wurden? 📐",
       "Es ist wirklich faszinierend, wie Al-Idrisi im 12. Jahrhundert die damals bekannte Welt mit dieser riesigen Silberplatte so detailgetreu kartografiert hat. Hättet ihr gedacht, dass seine geologischen Beschreibungen für die Normannenkönige damals so präzise waren? 🗺️",
       "Es ist echt stark zu sehen, wie Al-Kashi den Satz des Pythagoras mit dem Kosinussatz einfach mal um die Ecken von ungleichschenkligen Dreiecken erweitert hat. Hättet ihr gedacht, dass man schon im 15. Jahrhundert solche genialen geometrischen Durchbrüche brauchte, um die Sterne zu vermessen? 📐",
       "Es ist unglaublich, wie Al-Dschasari damals allein mit fließendem Wasser, Seilen und Automatikgetrieben diese riesige Schlossuhr zum Leben erweckt hat. Hättet ihr gedacht, dass man schon im Mittelalter so komplexe mechanische Abläufe ganz ohne Strom programmieren konnte? ⚙️",
@@ -5906,7 +5906,8 @@
       "Es ist echt faszinierend, wie Al-Zarqali mit der Safiha ein Astrolabium erfunden hat, das für jeden Breitengrad funktionierte, ohne dass man die Scheibe wechseln musste. Hättet ihr gedacht, dass man im islamischen Spanien schon im 11. Jahrhundert so universal und geräteübergreifend denken konnte? 🧭",
       "Es ist wirklich faszinierend, wie Al-Kashi damals mit seinen genialen Zahnradsystemen den Lauf der Planeten so präzise mechanisch berechnen konnte. Hättet ihr gedacht, dass man im 15. Jahrhundert schon solche komplexen analogen Computer für die Astronomie gebaut hat? ⚙️",
       "Es ist echt faszinierend, wie Al-Farghani damals mit dem Nilometer den Wasserstand so präzise vorhersagen konnte, um die Ernte zu sichern. Hättet ihr gedacht, dass diese historische Messanlage auf Rhoda bis heute als geniales Meisterwerk der Ingenieurskunst gilt? 🌊",
-      "Es ist absolut faszinierend, wie Al-Jazari allein durch clevere Wasserführung und Mechanik diesen Brunnen erschaffen hat, der seine Form wie von Zauberhand selbst verändert. Hättet ihr gewusst, dass seine genialen Automaten aus dem 13. Jahrhundert oft als die Wiege der modernen Robotik gelten? ⛲"
+      "Es ist absolut faszinierend, wie Al-Jazari allein durch clevere Wasserführung und Mechanik diesen Brunnen erschaffen hat, der seine Form wie von Zauberhand selbst verändert. Hättet ihr gewusst, dass seine genialen Automaten aus dem 13. Jahrhundert oft als die Wiege der modernen Robotik gelten? ⛲",
+      "Es ist wirklich faszinierend, wie Al-Jazari vor Jahrhunderten allein mit cleverer Hydrodynamik und einer automatischen Wasserregelung den Lauf der Zeit so präzise steuern konnte. Hättet ihr gewusst, dass seine genialen Mechanismen zur Wasseruhr oft als der Ursprung der modernen Regelungstechnik gelten? ⏳"
     ],
     "ja": [
       "何世紀も昔に水力と歯車だけであんな複雑な仕掛けを動かしてしまうなんて、アル・ジャザリーのエンジニアリング精神には本当にワクワクさせられますよね。皆さんは、昔の人の発明や職人技の中で「どうやって作ったんだろう」と一番驚かされたものは何ですか？ ⚙️",
@@ -5987,15 +5988,6 @@
       "youtube_publish_at": "2026-12-31T13:30:00+00:00",
       "facebook_video_id": "2201854733748966",
       "facebook_publish_at": "2026-12-31T13:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "al-jazari-fluid-escapement",
-      "title": "Al-Jazari und das revolutionäre Geheimnis der flüssigen Zeit",
-      "youtube_video_id": "JkbacypZ7qQ",
-      "youtube_publish_at": "2026-12-31T13:00:00+00:00",
-      "facebook_video_id": "29322258310808254",
-      "facebook_publish_at": "2026-12-31T13:00:00+00:00"
     },
     {
       "language_code": "pt",
