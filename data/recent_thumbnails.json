@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-28T20:34:20.485380+00:00",
-      "bg_hash": "3c345680b56630a8d1fd685c33165556",
-      "prompt": "A majestic architectural low-angle view of an illuminated vaulted mosque dome, dark navy blue ceiling decorated with intricate antique gold geometric motifs, glowing warm lantern light, completely faceless, no people, no text",
-      "headlines": [
-        "Sonido sagrado oculto",
-        "Acústica Sagrada",
-        "Sinan's Acoustic Secret",
-        "Le Son Sacré",
-        "Klang der Jahrhunderte",
-        "神聖な音の秘密",
-        "성스러운 소리의 비밀"
-      ]
-    },
-    {
       "ts": "2026-12-29T01:32:31.246011+00:00",
       "bg_hash": "8d9fd6a8df64926dc949a14b3add3ce3",
       "prompt": "A forest of ancient marble columns inside a grand hypostyle hall with dramatic Dark Navy Blue shadows and Antique Gold lantern light, no people, no animals, no text",
@@ -130,6 +116,20 @@
       "bg_hash": "c5051cd518d815b6e00a9a937c401140",
       "prompt": "A majestic antique brass hydrostatic balance scale sitting on dark velvet, illuminated by warm lantern light with intricate Islamic geometric background patterns, dark navy blue (#0A1128) and antique gold (#D4AF37) lighting, highly detailed, no people",
       "headlines": []
+    },
+    {
+      "ts": "2026-12-31T22:25:30.945496+00:00",
+      "bg_hash": "53053668deb0c4e91d0055634e6204cc",
+      "prompt": "A close-up of a precision-crafted brass cylinder with protruding pins inside a 9th-century workshop, lit by warm lantern amber, dark navy blue shadows, highly detailed, no people, no animals, no text",
+      "headlines": [
+        "Música Automatizada Antiga",
+        "Música Mecánica Ancestral",
+        "Ancient Robotic Music",
+        "Musique Automatisée Ancienne",
+        "Antike Automaten Musik",
+        "古代の自動演奏",
+        "천 년 전 자동 악기"
+      ]
     }
   ]
 }

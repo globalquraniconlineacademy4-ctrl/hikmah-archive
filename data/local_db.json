@@ -254,6 +254,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-31T20:34:05.108402+00:00"
+    },
+    {
+      "topic_key": "banu-musa-mechanical-organ",
+      "topic_title": "The Banu Musa Brothers and the Programmable Mechanical Organ",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2026-12-31T22:25:08.721105+00:00"
     }
   ],
   "used_media_ids": [
@@ -5377,6 +5384,125 @@
       "facebook_publish_at": "2026-12-31T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-31T05:53:38.986702+00:00"
+    },
+    {
+      "run_id": "20261231_222502_912a5d",
+      "topic_key": "banu-musa-mechanical-organ",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Os Irmãos Banu Musa e o Órgão Mecânico Programável",
+      "duration_sec": 59.76,
+      "youtube_video_id": "uODmAZsNjbQ",
+      "youtube_url": "https://www.youtube.com/shorts/uODmAZsNjbQ",
+      "youtube_publish_at": "2027-01-01T11:30:00+00:00",
+      "facebook_video_id": "1178684804939637",
+      "facebook_url": "https://www.facebook.com/reel/1178684804939637",
+      "facebook_publish_at": "2027-01-01T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T22:31:22.930324+00:00"
+    },
+    {
+      "run_id": "20261231_222502_912a5d",
+      "topic_key": "banu-musa-mechanical-organ",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Los Hermanos Banu Musa y el Órgano Mecánico Programable",
+      "duration_sec": 65.448,
+      "youtube_video_id": "kku1VWskM7I",
+      "youtube_url": "https://www.youtube.com/shorts/kku1VWskM7I",
+      "youtube_publish_at": "2027-01-01T14:30:00+00:00",
+      "facebook_video_id": "2768304596966850",
+      "facebook_url": "https://www.facebook.com/reel/2768304596966850",
+      "facebook_publish_at": "2027-01-01T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T22:31:47.487165+00:00"
+    },
+    {
+      "run_id": "20261231_222502_912a5d",
+      "topic_key": "banu-musa-mechanical-organ",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "The 9th-Century Programmable Mechanical Organ of the Banu Musa",
+      "duration_sec": 52.68,
+      "youtube_video_id": "-DuEaux2XC0",
+      "youtube_url": "https://www.youtube.com/shorts/-DuEaux2XC0",
+      "youtube_publish_at": "2027-01-01T14:00:00+00:00",
+      "facebook_video_id": "1875051233805181",
+      "facebook_url": "https://www.facebook.com/reel/1875051233805181",
+      "facebook_publish_at": "2027-01-01T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T22:33:47.391161+00:00"
+    },
+    {
+      "run_id": "20261231_222502_912a5d",
+      "topic_key": "banu-musa-mechanical-organ",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Les Frères Banu Musa : L'Orgues Mécanique Programmable du IXe Siècle",
+      "duration_sec": 57.48,
+      "youtube_video_id": "-X4xzQQDbqA",
+      "youtube_url": "https://www.youtube.com/shorts/-X4xzQQDbqA",
+      "youtube_publish_at": "2027-01-01T08:30:00+00:00",
+      "facebook_video_id": "1197050683255036",
+      "facebook_url": "https://www.facebook.com/reel/1197050683255036",
+      "facebook_publish_at": "2027-01-01T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T22:37:24.586343+00:00"
+    },
+    {
+      "run_id": "20261231_222502_912a5d",
+      "topic_key": "banu-musa-mechanical-organ",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Die Banu Musa und die erste programmierbare Orgel",
+      "duration_sec": 69.768,
+      "youtube_video_id": "eQWBeU_lpGM",
+      "youtube_url": "https://www.youtube.com/shorts/eQWBeU_lpGM",
+      "youtube_publish_at": "2027-01-01T08:00:00+00:00",
+      "facebook_video_id": "4615728835345524",
+      "facebook_url": "https://www.facebook.com/reel/4615728835345524",
+      "facebook_publish_at": "2027-01-01T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T22:38:56.590027+00:00"
+    },
+    {
+      "run_id": "20261231_222502_912a5d",
+      "topic_key": "banu-musa-mechanical-organ",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "バヌ・ムース兄弟と自動演奏装置：失われた知恵の鼓動",
+      "duration_sec": 74.984833,
+      "youtube_video_id": "XAa9oOfeYKc",
+      "youtube_url": "https://www.youtube.com/shorts/XAa9oOfeYKc",
+      "youtube_publish_at": "2027-01-01T01:00:00+00:00",
+      "facebook_video_id": "4587135478166891",
+      "facebook_url": "https://www.facebook.com/reel/4587135478166891",
+      "facebook_publish_at": "2027-01-01T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T22:41:13.735926+00:00"
+    },
+    {
+      "run_id": "20261231_222502_912a5d",
+      "topic_key": "banu-musa-mechanical-organ",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "바누 무사 형제와 인류 최초의 프로그래밍 자동 악기",
+      "duration_sec": 75.768,
+      "youtube_video_id": "A0rcUDCRLF4",
+      "youtube_url": "https://www.youtube.com/shorts/A0rcUDCRLF4",
+      "youtube_publish_at": "2027-01-01T01:30:00+00:00",
+      "facebook_video_id": "1950859445922053",
+      "facebook_url": "https://www.facebook.com/reel/1950859445922053",
+      "facebook_publish_at": "2027-01-01T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2026-12-31T22:42:39.865310+00:00"
     }
   ],
   "job_locks": {},
@@ -5852,6 +5978,14 @@
       "message": "cannot access local variable 'merged_scenes' where it is not associated with a value",
       "metadata": {},
       "created_at": "2026-12-31T20:34:30.713827+00:00"
+    },
+    {
+      "run_id": "20261231_222502_912a5d",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: The Banu Musa Brothers and the Programmable Mechanical Organ",
+      "metadata": {},
+      "created_at": "2026-12-31T22:25:08.888413+00:00"
     }
   ],
   "first_commented_records": {
@@ -6031,6 +6165,69 @@
       "youtube_publish_at": "2027-01-01T00:30:00+00:00",
       "facebook_video_id": "1189063853594862",
       "facebook_publish_at": "2027-01-01T00:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "banu-musa-mechanical-organ",
+      "title": "Os Irmãos Banu Musa e o Órgão Mecânico Programável",
+      "youtube_video_id": "uODmAZsNjbQ",
+      "youtube_publish_at": "2027-01-01T11:30:00+00:00",
+      "facebook_video_id": "1178684804939637",
+      "facebook_publish_at": "2027-01-01T11:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "banu-musa-mechanical-organ",
+      "title": "Los Hermanos Banu Musa y el Órgano Mecánico Programable",
+      "youtube_video_id": "kku1VWskM7I",
+      "youtube_publish_at": "2027-01-01T14:30:00+00:00",
+      "facebook_video_id": "2768304596966850",
+      "facebook_publish_at": "2027-01-01T14:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "banu-musa-mechanical-organ",
+      "title": "The 9th-Century Programmable Mechanical Organ of the Banu Musa",
+      "youtube_video_id": "-DuEaux2XC0",
+      "youtube_publish_at": "2027-01-01T14:00:00+00:00",
+      "facebook_video_id": "1875051233805181",
+      "facebook_publish_at": "2027-01-01T14:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "banu-musa-mechanical-organ",
+      "title": "Les Frères Banu Musa : L'Orgues Mécanique Programmable du IXe Siècle",
+      "youtube_video_id": "-X4xzQQDbqA",
+      "youtube_publish_at": "2027-01-01T08:30:00+00:00",
+      "facebook_video_id": "1197050683255036",
+      "facebook_publish_at": "2027-01-01T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "banu-musa-mechanical-organ",
+      "title": "Die Banu Musa und die erste programmierbare Orgel",
+      "youtube_video_id": "eQWBeU_lpGM",
+      "youtube_publish_at": "2027-01-01T08:00:00+00:00",
+      "facebook_video_id": "4615728835345524",
+      "facebook_publish_at": "2027-01-01T08:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "banu-musa-mechanical-organ",
+      "title": "バヌ・ムース兄弟と自動演奏装置：失われた知恵の鼓動",
+      "youtube_video_id": "XAa9oOfeYKc",
+      "youtube_publish_at": "2027-01-01T01:00:00+00:00",
+      "facebook_video_id": "4587135478166891",
+      "facebook_publish_at": "2027-01-01T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "banu-musa-mechanical-organ",
+      "title": "바누 무사 형제와 인류 최초의 프로그래밍 자동 악기",
+      "youtube_video_id": "A0rcUDCRLF4",
+      "youtube_publish_at": "2027-01-01T01:30:00+00:00",
+      "facebook_video_id": "1950859445922053",
+      "facebook_publish_at": "2027-01-01T01:30:00+00:00"
     }
   ]
 }
