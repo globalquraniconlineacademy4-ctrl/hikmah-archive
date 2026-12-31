@@ -322,12 +322,7 @@ Return strict JSON:
 }}
 """
             meta = self._call_gemini_json(meta_prompt, temperature=0.5)
-            merged_scenes = self._dedup_closing_scene(
-            merged_scenes,
-            ch["cta_short"] if spec.is_short else ch["cta_long"],
-        )
-
-        return {
+            return {
                 "language_code": "en",
                 "channel_name": ch["channel_name"],
                 "title": meta["title"],
