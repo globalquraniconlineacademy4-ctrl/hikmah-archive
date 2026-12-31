@@ -2,16 +2,18 @@
 
 from __future__ import annotations
 
+import hashlib
 import io
 import os
 import re
 from pathlib import Path
-from typing import Dict, List, Optional
+from typing import Dict, List, Optional, Set
 
 import requests
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageStat
 
 from engine.config import (
+    BLOCKED_BROLL_TERMS,
     FORBIDDEN_VISUAL_TERMS,
     FORMAT_SPECS,
     THEME_GOLD_RGB,
@@ -23,12 +25,13 @@ from engine.db import DatabaseManager
 def sanitize_flux_prompt(raw_prompt: str) -> str:
     """Enforce Strictly Halal, Faceless, watermark-free, Dark Navy & Antique Gold visual style."""
     cleaned = raw_prompt or "Ancient Islamic geometric courtyard under starry night sky"
-    for term in FORBIDDEN_VISUAL_TERMS:
+    for term in FORBIDDEN_VISUAL_TERMS + BLOCKED_BROLL_TERMS:
         cleaned = re.sub(rf"\b{re.escape(term)}s?\b", "", cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r"\b(watermark|logo|text|signature|caption|label|brand)\b", "", cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r"\s+", " ", cleaned).strip(" ,.")
     return (
         f"{cleaned}, strictly faceless, no humans, no people, no animals, no text, no watermark, "
+        "no glitch, no neon, no backpack, no mountain hiking, no modern stairs, no Japanese torii gate, no Asian bell, "
         "cinematic minimalist documentary aesthetic, dark navy blue and antique golden lighting, "
         "ultra detailed architectural photography, 8k, dignified atmosphere"
     )
@@ -44,6 +47,37 @@ class MediaFetcher:
         self.pixabay_key = os.getenv("PIXABAY_API_KEY", "").strip()
         self.flux_exhausted = False
         self._used_pixabay_ids = self.db.get_used_media_ids("pixabay")
+        self._used_image_hashes: Set[str] = set()
+
+    @staticmethod
+    def _is_valid_image(img: Image.Image) -> bool:
+        """Reject tiny, flat/corrupt, or hyper-saturated RGB glitch frames."""
+        if min(img.size) < 480:
+            return False
+        stat = ImageStat.Stat(img)
+        if sum(stat.stddev) / 3.0 < 8.0:
+            return False
+        # Sample on 64x64 thumbnail to detect neon/glitch saturation spikes
+        hsv = img.resize((64, 64), Image.Resampling.BILINEAR).convert("HSV")
+        pixels = list(hsv.getdata())
+        neon_count = sum(1 for _, s, v in pixels if s > 215 and v > 145)
+        if neon_count / max(1, len(pixels)) > 0.35:
+            return False
+        return True
+
+    def _save_verified_image(self, img: Image.Image, width: int, height: int, out_path: Path) -> bool:
+        if not self._is_valid_image(img):
+            return False
+        fitted = self._fit_cover(img, width, height)
+        buf = io.BytesIO()
+        fitted.save(buf, "JPEG", quality=92)
+        raw_bytes = buf.getvalue()
+        img_hash = hashlib.sha256(raw_bytes).hexdigest()
+        if img_hash in self._used_image_hashes:
+            return False
+        self._used_image_hashes.add(img_hash)
+        out_path.write_bytes(raw_bytes)
+        return True
 
     def _generate_flux_image(self, prompt: str, width: int, height: int, out_path: Path) -> bool:
         if self.flux_exhausted or not self.cf_account_id or not self.cf_token:
@@ -82,16 +116,14 @@ class MediaFetcher:
                     import base64
 
                     img = Image.open(io.BytesIO(base64.b64decode(b64_img))).convert("RGB")
-                    img = self._fit_cover(img, width, height)
-                    img.save(out_path, "JPEG", quality=92)
-                    return True
+                    if self._save_verified_image(img, width, height, out_path):
+                        return True
                 return False
 
             if resp.status_code == 200 and resp.content:
                 img = Image.open(io.BytesIO(resp.content)).convert("RGB")
-                img = self._fit_cover(img, width, height)
-                img.save(out_path, "JPEG", quality=92)
-                return True
+                if self._save_verified_image(img, width, height, out_path):
+                    return True
         except Exception as exc:
             print(f"[Media] Flux request warning: {exc}")
         return False
@@ -101,12 +133,20 @@ class MediaFetcher:
             return False
 
         orientation = "vertical" if height > width else "horizontal"
+        clean_q = query or "islamic architecture"
+        for term in FORBIDDEN_VISUAL_TERMS + BLOCKED_BROLL_TERMS:
+            clean_q = re.sub(rf"\b{re.escape(term)}s?\b", "", clean_q, flags=re.IGNORECASE)
+        clean_q = re.sub(r"\s+", " ", clean_q).strip() or "islamic architecture"
         safe_queries = [
-            f"{query} architecture",
+            clean_q,
+            f"{clean_q} historic",
             "islamic architecture mosque",
-            "ancient desert night sky",
-            "historic library manuscript",
+            "ancient arabic manuscript",
+            "brass astrolabe antique",
         ]
+        blocked_tags = set(FORBIDDEN_VISUAL_TERMS + BLOCKED_BROLL_TERMS) | {
+            "watermark", "logo", "frame", "border", "magazine", "mockup", "banner", "text",
+        }
         for q in safe_queries:
             try:
                 resp = requests.get(
@@ -129,13 +169,7 @@ class MediaFetcher:
                     tags = (hit.get("tags") or "").lower()
                     if not mid or mid in self._used_pixabay_ids:
                         continue
-                    if any(
-                        bad in tags
-                        for bad in (
-                            "woman", "man", "portrait", "face", "people", "girl", "boy", "animal",
-                            "watermark", "logo", "frame", "border", "magazine", "mockup", "banner", "text",
-                        )
-                    ):
+                    if any(bad in tags for bad in blocked_tags):
                         continue
                     img_url = hit.get("largeImageURL") or hit.get("fullHDURL") or hit.get("webformatURL")
                     if not img_url:
@@ -143,8 +177,8 @@ class MediaFetcher:
                     img_resp = requests.get(img_url, timeout=30)
                     if img_resp.status_code == 200:
                         img = Image.open(io.BytesIO(img_resp.content)).convert("RGB")
-                        img = self._fit_cover(img, width, height)
-                        img.save(out_path, "JPEG", quality=92)
+                        if not self._save_verified_image(img, width, height, out_path):
+                            continue
                         self._used_pixabay_ids.add(mid)
                         self.db.record_used_media_id("pixabay", mid, q)
                         return True

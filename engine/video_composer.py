@@ -42,16 +42,27 @@ class VideoComposer:
 
         lang_offset = sum(ord(c) for c in lang_code) % len(KEN_BURNS_PRESETS)
         clip_paths: List[Path] = []
+        segment_durations: List[float] = []
 
+        # Split scenes > 4.0s into 2.5-3.5s segments so motion/visual shifts every 2-4s
+        raw_segments: List[tuple[int, float, int]] = []
         for idx, timing in enumerate(scene_timings):
             sn = int(timing["scene_number"])
             dur = max(1.0, float(timing["duration_sec"]))
-            # Add 0.35s overlap when using xfade for Shorts so total duration stays exact
-            use_xfade = len(scene_timings) <= 16 and len(scene_timings) > 1
-            clip_dur = dur + (0.35 if (use_xfade and idx < len(scene_timings) - 1) else 0.0)
+            if dur <= 4.0:
+                raw_segments.append((sn, dur, (idx + lang_offset) % len(KEN_BURNS_PRESETS)))
+            else:
+                n_parts = max(2, int(round(dur / 3.0)))
+                part_dur = dur / n_parts
+                for p_idx in range(n_parts):
+                    preset = (idx + p_idx + lang_offset) % len(KEN_BURNS_PRESETS)
+                    raw_segments.append((sn, part_dur, preset))
+
+        use_xfade = 1 < len(raw_segments) <= 24
+        for seg_idx, (sn, dur, preset_idx) in enumerate(raw_segments):
+            clip_dur = dur + (0.35 if (use_xfade and seg_idx < len(raw_segments) - 1) else 0.0)
             frames = max(spec.fps, int(round(clip_dur * spec.fps)))
             img_path = scene_visuals[sn]
-            preset_idx = (idx + lang_offset) % len(KEN_BURNS_PRESETS)
             zstep_in = f"{0.0008 * 30.0 / spec.fps:.6f}"
             zstep_out = f"{0.0007 * 30.0 / spec.fps:.6f}"
             zp = KEN_BURNS_PRESETS[preset_idx].format(
@@ -68,7 +79,7 @@ class VideoComposer:
                 fade_out_st = max(0.3, dur - 0.22)
                 fade_filter = f",fade=t=in:st=0:d=0.22,fade=t=out:st={fade_out_st:.3f}:d=0.22"
 
-            clip_path = clips_dir / f"clip_{sn:03d}.mp4"
+            clip_path = clips_dir / f"clip_{seg_idx:04d}.mp4"
             subprocess.run(
                 [
                     "ffmpeg",
@@ -98,12 +109,13 @@ class VideoComposer:
                 stderr=subprocess.DEVNULL,
             )
             clip_paths.append(clip_path)
+            segment_durations.append(dur)
 
         raw_video = clips_dir / f"raw_{lang_code}.mp4"
         concat_txt = clips_dir / "concat.txt"
 
-        if len(clip_paths) > 1 and len(clip_paths) <= 16:
-            # Smooth xfade crossfade transitions for Shorts
+        if use_xfade:
+            # Smooth xfade crossfade transitions
             xf_inputs: List[str] = []
             for cp in clip_paths:
                 xf_inputs.extend(["-i", str(cp)])
@@ -111,7 +123,7 @@ class VideoComposer:
             prev_lbl = "0:v"
             cum_offset = 0.0
             for i in range(1, len(clip_paths)):
-                cum_offset += max(0.65, float(scene_timings[i - 1]["duration_sec"]))
+                cum_offset += max(0.65, segment_durations[i - 1])
                 out_lbl = "vxf" if i == len(clip_paths) - 1 else f"x{i}"
                 xf_filters.append(
                     f"[{prev_lbl}][{i}:v]xfade=transition=fade:duration=0.35:offset={cum_offset:.3f}[{out_lbl}]"

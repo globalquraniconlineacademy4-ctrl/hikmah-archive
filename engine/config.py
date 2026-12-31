@@ -54,6 +54,14 @@ FORBIDDEN_VISUAL_TERMS = [
     "instrument", "guitar", "oud", "violin", "drum", "flute", "alcohol", "wine",
 ]
 
+BLOCKED_BROLL_TERMS = [
+    "backpack", "hiking", "hiker", "trekker", "climber", "mountain", "summit", "camping", "tent",
+    "stair", "stairs", "staircase", "escalator", "elevator", "skyscraper", "modern office",
+    "japanese", "japan", "torii", "shinto", "shrine", "pagoda", "temple bell", "asian bell",
+    "gong", "buddha", "east asian", "korean temple", "chinese temple",
+    "glitch", "corrupt", "neon", "cyberpunk", "rgb", "static", "distortion", "pixelated", "rainbow",
+]
+
 
 # Country-Native Fixed Publish Schedule (IANA Timezones -> Auto-DST, all within 08:00-22:00 local)
 # Order per day: Short #1 (morning) -> Short #2 (afternoon) -> Long (evening / 3rd slot)

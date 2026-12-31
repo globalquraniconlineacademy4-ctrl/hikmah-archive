@@ -325,21 +325,24 @@ class VoiceSynthesizer:
         font_family = font_info["family"]
 
         if spec.is_short:
-            font_size = 74 if lang_code not in ("ja", "ko") else 60
-            hook_size = 54 if lang_code not in ("ja", "ko") else 46
-            era_size = 38 if lang_code not in ("ja", "ko") else 34
-            margin_v = 360
-            hook_margin_v = 160
-            era_margin_v = 290
+            font_size = 82 if lang_code not in ("ja", "ko") else 66
+            hook_size = 56 if lang_code not in ("ja", "ko") else 48
+            era_size = 40 if lang_code not in ("ja", "ko") else 34
+            margin_v = 430
+            hook_margin_v = 175
+            era_margin_v = 300
             words_per_cue = 2 if lang_code not in ("ja", "ko") else 5
         else:
-            font_size = 52 if lang_code not in ("ja", "ko") else 46
-            hook_size = 44 if lang_code not in ("ja", "ko") else 38
-            era_size = 32 if lang_code not in ("ja", "ko") else 28
-            margin_v = 85
-            hook_margin_v = 38
-            era_margin_v = 110
+            font_size = 56 if lang_code not in ("ja", "ko") else 48
+            hook_size = 46 if lang_code not in ("ja", "ko") else 40
+            era_size = 34 if lang_code not in ("ja", "ko") else 30
+            margin_v = 95
+            hook_margin_v = 42
+            era_margin_v = 115
             words_per_cue = 6 if lang_code not in ("ja", "ko") else 12
+
+        margin_l = 95 if spec.is_short else 80
+        margin_r = 135 if spec.is_short else 80
 
         # ASS colors are &HAABBGGRR (Antique Gold: #D4AF37 -> &H0037AFD4, Cream: #F8F6F0 -> &H00F0F6F8, Navy: #0A1128 -> &H0028110A)
         header = f"""[Script Info]
@@ -351,7 +354,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font_family},{font_size},&H0037AFD4,&H00F0F6F8,&H0028110A,&H90080D1E,-1,0,0,0,100,100,0,0,1,5,2,2,80,80,{margin_v},1
+Style: Default,{font_family},{font_size},&H0037AFD4,&H00F0F6F8,&H0028110A,&H90080D1E,-1,0,0,0,100,100,0,0,1,6,2,2,{margin_l},{margin_r},{margin_v},1
 Style: TopHook,{font_family},{hook_size},&H00F0F6F8,&H0037AFD4,&H0028110A,&HB00A1128,-1,0,0,0,100,100,0,0,3,14,0,8,80,80,{hook_margin_v},1
 Style: EraBadge,{font_family},{era_size},&H0037AFD4,&H00F0F6F8,&H0028110A,&HC00A1128,-1,0,0,0,100,100,1,0,3,10,0,8,80,80,{era_margin_v},1
 

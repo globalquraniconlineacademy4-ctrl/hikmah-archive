@@ -167,15 +167,15 @@ MANDATORY RULES (STRICTLY HALAL, FACELESS & ACCURATE):
 2. NEVER repeat or closely overlap any topic in this FORBIDDEN LIST:
 {forbidden_block}
 3. ACCURACY: Use ONLY verified facts from the Qur'an, Sahih Hadith, or established academic/Islamic history (e.g., House of Wisdom, Al-Khwarizmi, Ibn al-Haytham, Fatima al-Fihri, Al-Jazari, Cordoba, Samarkand, Ottoman architecture, etc.). Zero fabricated stories, zero exaggeration, zero clickbait.
-4. STRICTLY FACELESS VISUALS: Every scene's `visual_prompt` MUST depict ONLY inanimate, dignified subjects: Islamic geometric architecture, historic mosques, illuminated Arabic calligraphy, ancient parchment manuscripts, brass astrolabes, desert horizons, starry night skies, mountain passes, courtyards, fountains, or ancient maps.
-   - NEVER include humans, faces, silhouettes of people, animals, birds, horses, statues, or musical instruments in `visual_prompt`.
+4. STRICTLY FACELESS VISUALS: Every scene's `visual_prompt` MUST depict ONLY inanimate, dignified subjects matching that exact sentence: Islamic geometric architecture, historic mosques, illuminated Arabic calligraphy, ancient parchment manuscripts, brass astrolabes, courtyards, fountains, or ancient maps.
+   - NEVER include humans, faces, silhouettes, animals, backpacks, mountains/hiking, modern stairs/escalators, Japanese/East Asian bells or torii gates, or neon/glitch effects in `visual_prompt` or `pixabay_query`.
    - Use Dark Navy Blue (#0A1128) and Antique Gold (#D4AF37) cinematic lighting cues.
 5. AMBIENT AUDIO: For each scene, pick `ambient_sfx` ONLY from: "wind", "rain", "ocean", "space", "whoosh". (NO music, NO instruments).
-6. HIGH-RETENTION HOOK ({hook_name}) & CLOSING RULES:
+6. HIGH-RETENTION HOOK ({hook_name}) & CLOSING CTA RULES:
    - STRICTLY BANNED INTROS: NEVER start Scene 1 with generic filler like "Welcome back", "Today we will talk about", "In this video", "Hello everyone", or "Let's explore".
-   - SCENE 1 HOOK ({hook_name}): {hook_directive}
-   - PACING: Keep Scene 1 crisp (8-12 words) for an immediate 2-second visual+audio punch, and maintain brisk visual progression across scenes.
-   - CLOSING / LOOP ({'for Shorts' if spec.is_short else 'for Documentary'}): {'End the final scene with a resonant reflection or smooth narrative loop back to Scene 1 so viewers watch to the end and reflect in comments.' if spec.is_short else 'End with a timeless, thought-provoking takeaway.'}
+   - SCENE 1 HOOK (first 3 seconds): {hook_directive} Keep Scene 1 crisp (8-12 words) for an immediate visual+audio punch.
+   - NO END-LOOP REPETITION: NEVER repeat, paraphrase, or echo Scene 1's opening question or hook in the final scene! Duplicated opening/closing audio or text is strictly forbidden.
+   - FINAL 3-5 SECONDS CTA & NEXT EPISODE: End the final scene with a concise, dignified takeaway plus a clear call-to-action to follow/subscribe and a brief curiosity tease for the next episode.
 7. THUMBNAIL RULES (CLEAN & 2-4 WORDS):
    - `thumbnail_headline`: Strictly 2 to 4 punchy words that COMPLEMENT (never copy) `topic_title`.
    - `thumbnail_prompt`: ONE clear, uncluttered focal subject (e.g., a single brass astrolabe, an illuminated manuscript, a lone grand arch) with dramatic, dignified lighting and varied mood (twilight indigo, warm lantern amber, starlit silhouette, or golden dawn) so thumbnails never look repetitive.
@@ -213,7 +213,28 @@ Return strict JSON with this exact schema:
         if mode in ("medium", "deep_dive"):
             data["scenes"] = self._ensure_long_form_length(data, mode)
 
+        data["scenes"] = self._dedup_closing_scene(
+            data["scenes"],
+            "Follow Hikmah Archive for the next forgotten chapter of history.",
+        )
         return data
+
+    @staticmethod
+    def _dedup_closing_scene(scenes: List[Dict[str, Any]], fallback_cta: str) -> List[Dict[str, Any]]:
+        """Prevent the final scene from repeating Scene 1's opening hook/question."""
+        if len(scenes) < 2:
+            return scenes
+        first_txt = (scenes[0].get("narration") or "").strip()
+        last_txt = (scenes[-1].get("narration") or "").strip()
+        if not first_txt or not last_txt:
+            return scenes
+
+        first_words = set(re.findall(r"\w+", first_txt.lower()))
+        last_words = set(re.findall(r"\w+", last_txt.lower()))
+        overlap = len(first_words & last_words) / max(1, min(len(first_words), len(last_words)))
+        if overlap >= 0.55 or (first_txt.endswith("?") and first_txt.lower() in last_txt.lower()):
+            scenes[-1]["narration"] = fallback_cta
+        return scenes
 
     @staticmethod
     def _count_words(scenes: List[Dict[str, Any]]) -> int:
@@ -301,7 +322,12 @@ Return strict JSON:
 }}
 """
             meta = self._call_gemini_json(meta_prompt, temperature=0.5)
-            return {
+            merged_scenes = self._dedup_closing_scene(
+            merged_scenes,
+            ch["cta_short"] if spec.is_short else ch["cta_long"],
+        )
+
+        return {
                 "language_code": "en",
                 "channel_name": ch["channel_name"],
                 "title": meta["title"],
@@ -329,7 +355,8 @@ Translate and NATIVELY ADAPT (not robotic literal translation) the following scr
 
 RULES:
 - Keep the exact same number of scenes ({len(first_batch)}) and preserve all historical facts, Qur'an/Hadith references, and scholarly dignity.
-- SCENE 1 HOOK: Do NOT translate word-for-word! Craft a natural, dignified, spoken {ch['language_name']} hook for Scene 1 (no generic "Welcome/In this video" intros) that sparks curiosity in 1.5-3 seconds.
+- SCENE 1 HOOK: Do NOT translate word-for-word! Craft a natural, dignified, spoken {ch['language_name']} hook for Scene 1 (no generic "Welcome/In this video" intros) that sparks curiosity in the first 3 seconds.
+- NO END REPETITION & FINAL CTA: Never repeat Scene 1's opening question/hook at the end. Ensure the final scene ends with a natural {ch['language_name']} CTA and next-episode tease.
 - Preserve full narration depth and sentence count—NEVER summarize or shorten scenes.
 - Include CTA naturally in description: "{ch['cta_short'] if spec.is_short else ch['cta_long']}"
 - Generate a short, complementary `thumbnail_headline` of strictly 2 to 4 punchy words in {ch['language_name']} (never copy the title).
@@ -400,6 +427,11 @@ Return strict JSON:
                     "ambient_sfx": orig.get("ambient_sfx", "wind"),
                 }
             )
+
+        merged_scenes = self._dedup_closing_scene(
+            merged_scenes,
+            ch["cta_short"] if spec.is_short else ch["cta_long"],
+        )
 
         return {
             "language_code": lang_code,
