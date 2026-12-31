@@ -5784,7 +5784,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1893004541915412": "2026-12-28T16:32:50.300117+00:00",
     "fb:1521899076585338": "2026-12-28T19:02:47.498659+00:00",
     "fb:1896240654849204": "2026-12-28T19:02:47.498659+00:00",
     "fb:1718434096601869": "2026-12-28T19:02:47.498659+00:00",
@@ -5845,11 +5844,11 @@
     "fb:29322258310808254": "2026-12-31T13:02:40.621660+00:00",
     "fb:1178177191653362": "2026-12-31T14:16:10.854094+00:00",
     "fb:2201854733748966": "2026-12-31T14:16:10.854094+00:00",
-    "fb:1697926998510044": "2026-12-31T15:02:43.104775+00:00"
+    "fb:1697926998510044": "2026-12-31T15:02:43.104775+00:00",
+    "fb:1183885714394284": "2026-12-31T16:33:12.749200+00:00"
   },
   "recent_first_comments": {
     "pt": [
-      "Gente, é impressionante pensar que Al-Idrisi gravou o mundo inteiro em uma enorme placa de prata pura a pedido do rei da Sicília na Idade Média. Já parou para imaginar como seria navegar por mapas antigos usando uma precisão geográfica tão surpreendente para aquela época? 🗺️",
       "Gente, ver como Al-Kashi transformou o Teorema de Pitágoras para funcionar em qualquer triângulo é daquelas genialidades que a gente mal acredita que demorou tanto para aprender na escola. Você lembra quando aprendeu a lei dos cossenos pela primeira vez? 📐",
       "Gente, é impressionante como Al-Jazari conseguiu misturar engenharia hidráulica e arte pura para criar aquele relógio de água gigante em formato de castelo. Você já imaginou como seria ver essa incrível máquina funcionando ao vivo na Idade Média? ⏳",
       "Gente, é genial ver como Mimar Sinan usou jarras de cerâmica vazias e galerias ocultas para fazer com que a voz do imã chegasse perfeitamente a cada canto da Mesquita de Süleymaniye sem microfone. Você já tinha reparado em algum detalhe de engenharia acústica nas mesquitas antigas? 🏛️",
@@ -5858,7 +5857,8 @@
       "Gente, é fascinante pensar que Al-Kashi calculou a posição dos planetas com tanta precisão séculos antes de qualquer tecnologia moderna. Você já conhecia a história desse gênio da matemática que encantou a corte de Samarcanda? 🪐",
       "Gente, é incrível ver como Al-Farghani aplicou a ciência para decifrar os segredos e medir as cheias do Nilo com tanta precisão no nilómetro da Rhoda. Você já conhecia a genialidade desse astrônomo na engenharia civil? 🌊",
       "Gente, é surreal pensar que Al-Jazari conseguiu programar autômatos mecânicos e usar fluxo de água para marcar o tempo com tanta perfeição naquele castelo gigante. Você já parou para imaginar o nível de engenharia e paciência que exigia criar uma máquina dessas na Idade Média? ⏳",
-      "Gente, é impressionante ver como Al-Jazari usou sifões e fluxos de água para fazer aquela bacia mudar de direção sozinha e surpreender os convidados no século XIII. Você já conhecia essa engenharia hidráulica genial da Idade de Ouro Islâmica? ⛲"
+      "Gente, é impressionante ver como Al-Jazari usou sifões e fluxos de água para fazer aquela bacia mudar de direção sozinha e surpreender os convidados no século XIII. Você já conhecia essa engenharia hidráulica genial da Idade de Ouro Islâmica? ⛲",
+      "Gente, é genial ver como Al-Jazari usou um engenhoso sistema de fluxo de água para controlar o ritmo dos relógios mecânicos com tanta exatidão. Você já conhecia essa invenção que revolucionou a forma como o tempo líquido era medido no século XIII? 💧"
     ],
     "es": [
       "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️",
@@ -5942,15 +5942,6 @@
       "youtube_publish_at": "2026-12-31T19:30:00+00:00",
       "facebook_video_id": "2358886101320961",
       "facebook_publish_at": "2026-12-31T19:30:00+00:00"
-    },
-    {
-      "language_code": "pt",
-      "topic_key": "al-jazari-fluid-escapement",
-      "title": "Al-Jazari e a Incrível Invenção que Dominou o Tempo Líquido",
-      "youtube_video_id": "QPHRFQ5bhTs",
-      "youtube_publish_at": "2026-12-31T16:30:00+00:00",
-      "facebook_video_id": "1183885714394284",
-      "facebook_publish_at": "2026-12-31T16:30:00+00:00"
     },
     {
       "language_code": "en",
