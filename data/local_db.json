@@ -5784,9 +5784,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1521899076585338": "2026-12-28T19:02:47.498659+00:00",
-    "fb:1896240654849204": "2026-12-28T19:02:47.498659+00:00",
-    "fb:1718434096601869": "2026-12-28T19:02:47.498659+00:00",
     "fb:4560360927510065": "2026-12-28T19:32:46.443080+00:00",
     "fb:1830576341501670": "2026-12-28T23:02:45.678504+00:00",
     "fb:2340227880093964": "2026-12-29T00:32:45.399891+00:00",
@@ -5848,7 +5845,8 @@
     "fb:1183885714394284": "2026-12-31T16:33:12.749200+00:00",
     "fb:1198816829365519": "2026-12-31T19:02:40.353992+00:00",
     "fb:1216280607408743": "2026-12-31T19:02:40.353992+00:00",
-    "fb:2306096969963306": "2026-12-31T19:02:40.353992+00:00"
+    "fb:2306096969963306": "2026-12-31T19:02:40.353992+00:00",
+    "fb:2358886101320961": "2026-12-31T19:32:40.901375+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -5864,7 +5862,6 @@
       "Gente, é genial ver como Al-Jazari usou um engenhoso sistema de fluxo de água para controlar o ritmo dos relógios mecânicos com tanta exatidão. Você já conhecia essa invenção que revolucionou a forma como o tempo líquido era medido no século XIII? 💧"
     ],
     "es": [
-      "Me vuela la cabeza pensar cómo Al-Idrisi logró mapear todo el mundo conocido del siglo XII tallando nada menos que 150 kilos de plata pura para el rey Roger II de Sicilia. ¿Te imaginas el nivel de detalle que tendrían sus notas de viaje después de recorrer tanto el Mediterráneo? 🗺️",
       "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐",
       "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️",
       "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌",
@@ -5873,7 +5870,8 @@
       "Me vuela la cabeza pensar cómo Al-Kashí logró calcular las posiciones de los astros con tanta precisión usando solo engranajes y tablas hace seiscientos años. ¿Te imaginas lo que habría hecho si hubiera tenido la tecnología actual en sus manos? ⚙️",
       "Me vuela la cabeza pensar cómo Al-Farghani logró calcular con tanta exactitud las crecidas del Nilo midiendo el agua desde la isla de Rhoda hace más de mil años. ¿Te imaginas el nivel de ingeniería y observación que se necesitaba para descifrar los secretos de un río tan inmenso en esa época? 🌊",
       "Me impresiona ver cómo Al-Jazari combinó el arte y la ingeniería para hacer que ese gigantesco reloj de agua contara las horas con figuras en movimiento. ¿Cuál de todos sus inventos mecánicos te sorprende más? 💧",
-      "Me vuela la cabeza pensar cómo Al-Jazari logró cambiar el flujo del agua una y otra vez usando solo la gravedad y unos ingeniosos sifones ocultos. ¿Te imaginas ver esta fuente en directo en pleno siglo XIII sin entender nada de física? ⛲"
+      "Me vuela la cabeza pensar cómo Al-Jazari logró cambiar el flujo del agua una y otra vez usando solo la gravedad y unos ingeniosos sifones ocultos. ¿Te imaginas ver esta fuente en directo en pleno siglo XIII sin entender nada de física? ⛲",
+      "Me vuela la cabeza pensar cómo Al-Jazari logró regular el flujo constante del agua para marcar las horas con tanta exactitud usando solo la gravedad en el siglo XIII. ¿Te imaginas el nivel de paciencia y geometría que había detrás de cada engranaje? ⚙️"
     ],
     "en": [
       "It’s amazing how Al-Kashi took a basic geometric rule we all learned in school and expanded it to work for literally any triangle, all without a calculator in sight. Do you actually enjoy working through geometry puzzles, or did math class give you a headache? 📐",
@@ -5937,15 +5935,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-jazari-fluid-escapement",
-      "title": "Al-Jazari y la Revolución del Reloj de Agua",
-      "youtube_video_id": "6-uOiuxVS98",
-      "youtube_publish_at": "2026-12-31T19:30:00+00:00",
-      "facebook_video_id": "2358886101320961",
-      "facebook_publish_at": "2026-12-31T19:30:00+00:00"
-    },
     {
       "language_code": "pt",
       "topic_key": "al-kashi-algebraic-muqarnas",
