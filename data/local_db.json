@@ -6263,7 +6263,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1530179389057627": "2026-12-29T13:02:50.633940+00:00",
     "fb:1174230512013040": "2026-12-29T14:16:08.992985+00:00",
     "fb:1872503163950588": "2026-12-29T14:16:08.992985+00:00",
     "fb:1871312444532463": "2026-12-29T15:02:50.170226+00:00",
@@ -6325,7 +6324,9 @@
     "fb:956209180815742": "2027-01-01T11:02:39.226545+00:00",
     "fb:1178684804939637": "2027-01-01T11:32:40.778884+00:00",
     "fb:1031093819586144": "2027-01-01T11:32:40.778884+00:00",
-    "fb:29961380963527456": "2027-01-01T13:02:38.941016+00:00"
+    "fb:29961380963527456": "2027-01-01T13:02:38.941016+00:00",
+    "fb:1875051233805181": "2027-01-01T14:16:04.203201+00:00",
+    "fb:1153147030883471": "2027-01-01T14:16:04.203201+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -6353,7 +6354,6 @@
       "Me vuela la cabeza pensar cómo Jamshid al-Kashi logró calcular las funciones trigonométricas y la geometría de los mocárabes con tanta precisión siglos antes de las computadoras. ¿Cuál detalle de estas cúpulas te sorprendió más? 📐"
     ],
     "en": [
-      "It’s incredible how Al-Jazari used nothing more than ingenious water flow and gravity to power a massive, automated clock tower back in the 13th century. Have you ever seen any of his other mechanical inventions in person? 💧",
       "It’s incredible how Sinan tested the acoustics in Süleymaniye by whispering from the back of the hall and actually hearing it bounce off every single dome. Have you ever noticed just how peaceful the atmosphere feels inside compared to the busy streets outside? 🕌",
       "Walking through the courtyard pillars of Kairouan and realizing every single column was salvaged from ancient Roman and Byzantine sites is just surreal. Have you ever visited a historic landmark that completely repurposed older ruins like this? 🏛️",
       "It’s fascinating how Al-Zarqali managed to map the entire sky for any latitude on a single flat plate instead of needing a different astrolabe for every city. Have you ever tried using a traditional map or compass when traveling without any digital tech? 🧭",
@@ -6362,10 +6362,10 @@
       "It blows my mind how Al-Jazari managed to coordinate all those automated musicians, moving animals, and water flows using just clever gravity tricks. Have you ever tried building any kind of mechanical contraption or clockwork yourself? ⚙️",
       "It blows my mind how Al-Jazari managed to make a single water fountain continuously cycle between completely different spray patterns all on its own. Have you ever tried tinkering with any mechanical contraption just to see how gravity and water flow work? ⛲",
       "It’s wild how Al-Jazari used that oscillating water tank to keep a clock ticking with absolute precision. Have you ever tried tinkering with a pendulum or gears just to see how mechanical timing actually works? ⏳",
-      "It’s incredible how Al-Kashi used pure geometry to figure out the exact curved bricks needed to build those stunning 3D muqarnas ceilings. Have you ever looked up at an intricate dome or ceiling and wondered how anyone even begins to calculate something so complex? 📐"
+      "It’s incredible how Al-Kashi used pure geometry to figure out the exact curved bricks needed to build those stunning 3D muqarnas ceilings. Have you ever looked up at an intricate dome or ceiling and wondered how anyone even begins to calculate something so complex? 📐",
+      "It’s fascinating how the Banu Musa managed to program interchangeable melodies on a mechanical organ way back in the 9th century using pinned cylinders. Have you ever tried tinkering with a music box or an instrument to figure out how it makes a tune? 🎶"
     ],
     "fr": [
-      "Franchement, découvrir comment Mimar Sinan a réussi à faire porter le son de la voix de l'imam avec autant de clarté dans l'immensité de Süleymaniye, c'est du génie pur. Est-ce que vous imaginiez que l'acoustique de cette mosquée reposait sur une telle maîtrise de la physique ? 🏛️",
       "Franchement, voir ce chef-d’œuvre de briques et de bois tenir debout depuis plus de treize siècles en plein cœur de la Tunisie, c’est fascinant. Quel détail de cette architecture séculaire vous a le plus impressionné en découvrant la vidéo ? 🕌",
       "Franchement, voir Al-Zarqali s'affranchir des limites des astrolabes traditionnels en inventant cette fameuse *safiha* universelle utilisable sous n'importe quelle latitude, ça force l'admiration. Est-ce que vous saviez que cette innovation majeure d'Al-Andalus allait simplifier l'astronomie pour des siècles ? 🧭",
       "Franchement, voir Al-Kashi concevoir ce chef-d'œuvre de calcul et d'engrenages pour prédire les mouvements célestes avec autant de précision, ça force vraiment l'admiration. Est-ce que vous imaginiez que leodinateur planétaire du XVe siècle pouvait atteindre une telle complexité mécanique ? ⚙️",
@@ -6374,7 +6374,8 @@
       "Franchement, voir Al-Jazari réussir à faire changer de forme et de couleur l'eau de cette fontaine grâce à de si ingénieux mécanismes au XIIIe siècle, c'est absolument fascinant. Est-ce que vous pensiez que la robotique et l'art hydraulique avaient atteint un tel niveau de raffinement à cette époque ? ⛲",
       "Franchement, comprendre comment Al-Jazari a réussi à réguler le débit de l'eau avec une précision aussi millimétrique grâce à son fameux mécanisme d'échappement, ça donne le tournis. Quel détail de cette horloge hydraulique vous a le plus surpris en regardant la vidéo ? 💧",
       "Franchement, voir Al-Kashi lier des calculs trigonométriques aussi poussés à l'art complexe des muqarnas, ça donne une toute autre perspective sur notre patrimoine. Quel autre mariage entre science et architecture islamique aimeriez-vous qu'on explore ensemble ? 📐",
-      "Franchement, voir ces tuyaux et cylindres programmables jouer de la musique tout seuls dès le IXe siècle, c'est bluffant de créativité. Est-ce que vous imaginiez que les bases de la programmation et de la robotique musicale étaient déjà posées il y a plus de mille ans ? 🎵"
+      "Franchement, voir ces tuyaux et cylindres programmables jouer de la musique tout seuls dès le IXe siècle, c'est bluffant de créativité. Est-ce que vous imaginiez que les bases de la programmation et de la robotique musicale étaient déjà posées il y a plus de mille ans ? 🎵",
+      "Franchement, voir Habash al-Hasib calculer les temps de prière et la trajectoire du soleil avec une telle précision géométrique, ça force l'admiration. Est-ce que vous soupçonniez que nos savants maîtrisaient déjà des tables astronomiques aussi pointues dès le IXe siècle ? ☀️"
     ],
     "de": [
       "Es ist einfach unglaublich, wie Mimar Sinan damals die Akustik der Süleymaniye-Moschee so perfekt berechnet hat, dass man jede Predigt von jedem Platz aus klar hören konnte. Hättet ihr gedacht, dass er dafür sogar hohle Tongefäße in die Wände eingebaut hat? 🏛️",
@@ -6424,15 +6425,6 @@
       "facebook_publish_at": "2027-01-01T14:30:00+00:00"
     },
     {
-      "language_code": "en",
-      "topic_key": "banu-musa-mechanical-organ",
-      "title": "The 9th-Century Programmable Mechanical Organ of the Banu Musa",
-      "youtube_video_id": "-DuEaux2XC0",
-      "youtube_publish_at": "2027-01-01T14:00:00+00:00",
-      "facebook_video_id": "1875051233805181",
-      "facebook_publish_at": "2027-01-01T14:00:00+00:00"
-    },
-    {
       "language_code": "es",
       "topic_key": "al-marwazi-timing-sun",
       "title": "Habash al-Hasib y la precisión estelar de la astronomía islámica",
@@ -6458,15 +6450,6 @@
       "youtube_publish_at": "2027-01-01T19:00:00+00:00",
       "facebook_video_id": "1162256646607271",
       "facebook_publish_at": "2027-01-01T19:00:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "al-marwazi-timing-sun",
-      "title": "Habash al-Hasib et la précision astronomique islamique",
-      "youtube_video_id": "ttygDqcD0aM",
-      "youtube_publish_at": "2027-01-01T13:30:00+00:00",
-      "facebook_video_id": "1153147030883471",
-      "facebook_publish_at": "2027-01-01T13:30:00+00:00"
     },
     {
       "language_code": "es",
