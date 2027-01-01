@@ -6263,9 +6263,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2238074500399859": "2026-12-29T19:02:49.219981+00:00",
-    "fb:2144889349548682": "2026-12-29T19:02:49.219981+00:00",
-    "fb:1197998345945482": "2026-12-29T19:02:49.219981+00:00",
     "fb:2284378685456843": "2026-12-29T19:32:41.827940+00:00",
     "fb:1013336758156422": "2026-12-29T22:30:54.121515+00:00",
     "fb:1103405009463363": "2026-12-30T00:32:54.222060+00:00",
@@ -6327,7 +6324,8 @@
     "fb:1195760079518222": "2027-01-01T16:32:36.438171+00:00",
     "fb:1162256646607271": "2027-01-01T19:02:46.335119+00:00",
     "fb:1645989670615690": "2027-01-01T19:02:46.335119+00:00",
-    "fb:4773642706115818": "2027-01-01T19:02:46.335119+00:00"
+    "fb:4773642706115818": "2027-01-01T19:02:46.335119+00:00",
+    "fb:2003509324322270": "2027-01-01T19:32:40.014140+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -6343,7 +6341,6 @@
       "Gente, é fascinante ver como Habash al-Hasib calculava a posição do Sol e determinava os horários das orações com tanta exatidão usando instrumentos astronômicos antigos. Você já imaginava o nível de precisão que os astrônomos muçulmanos alcançavam na Idade de Ouro? 🌌"
     ],
     "es": [
-      "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌",
       "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️",
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar una lámina universal capaz de funcionar en cualquier parte del mundo sin importar las coordenadas. ¿Te imaginas el nivel de ingenio que se necesitaba para meter todo el cosmos en una sola pieza de metal? 🧭",
       "Me vuela la cabeza pensar cómo Al-Kashí logró calcular las posiciones de los astros con tanta precisión usando solo engranajes y tablas hace seiscientos años. ¿Te imaginas lo que habría hecho si hubiera tenido la tecnología actual en sus manos? ⚙️",
@@ -6352,7 +6349,8 @@
       "Me vuela la cabeza pensar cómo Al-Jazari logró cambiar el flujo del agua una y otra vez usando solo la gravedad y unos ingeniosos sifones ocultos. ¿Te imaginas ver esta fuente en directo en pleno siglo XIII sin entender nada de física? ⛲",
       "Me vuela la cabeza pensar cómo Al-Jazari logró regular el flujo constante del agua para marcar las horas con tanta exactitud usando solo la gravedad en el siglo XIII. ¿Te imaginas el nivel de paciencia y geometría que había detrás de cada engranaje? ⚙️",
       "Me vuela la cabeza pensar cómo Jamshid al-Kashi logró calcular las funciones trigonométricas y la geometría de los mocárabes con tanta precisión siglos antes de las computadoras. ¿Cuál detalle de estas cúpulas te sorprendió más? 📐",
-      "Me vuela la cabeza pensar cómo los hermanos Banu Musa lograron programar melodías automáticas usando cilindros de clavijas y vapor hace más de mil años. ¿Te imaginas escuchar este órgano mecánico sonando en una corte medieval sin ver a ningún músico tocar? 🎶"
+      "Me vuela la cabeza pensar cómo los hermanos Banu Musa lograron programar melodías automáticas usando cilindros de clavijas y vapor hace más de mil años. ¿Te imaginas escuchar este órgano mecánico sonando en una corte medieval sin ver a ningún músico tocar? 🎶",
+      "Me impresiona ver cómo Habash al-Hasib logró calcular las horas exactas de oración y las posiciones del sol usando solo astrolabios y fórmulas matemáticas hace tantos siglos. ¿Te imaginas el nivel de precisión que tenían los astrónomos musulmanes para medir el tiempo sin ninguna tecnología moderna? ☀️"
     ],
     "en": [
       "Walking through the courtyard pillars of Kairouan and realizing every single column was salvaged from ancient Roman and Byzantine sites is just surreal. Have you ever visited a historic landmark that completely repurposed older ruins like this? 🏛️",
@@ -6416,15 +6414,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-marwazi-timing-sun",
-      "title": "Habash al-Hasib y la precisión estelar de la astronomía islámica",
-      "youtube_video_id": "GcrNNXRZ33k",
-      "youtube_publish_at": "2027-01-01T19:30:00+00:00",
-      "facebook_video_id": "2003509324322270",
-      "facebook_publish_at": "2027-01-01T19:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "banu-musa-hydro-automatic-valves",
