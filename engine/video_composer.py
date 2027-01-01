@@ -44,19 +44,26 @@ class VideoComposer:
         clip_paths: List[Path] = []
         segment_durations: List[float] = []
 
-        # Split scenes > 4.0s into 2.5-3.5s segments so motion/visual shifts every 2-4s
+        # Split scenes > 3.5s into 2.5-3.5s segments so motion/visual shifts every 2.5-3.5s
         raw_segments: List[tuple[int, float, int]] = []
         for idx, timing in enumerate(scene_timings):
             sn = int(timing["scene_number"])
             dur = max(1.0, float(timing["duration_sec"]))
-            if dur <= 4.0:
-                raw_segments.append((sn, dur, (idx + lang_offset) % len(KEN_BURNS_PRESETS)))
+            if dur <= 3.5:
+                preset = (idx + lang_offset) % len(KEN_BURNS_PRESETS)
+                if idx == len(scene_timings) - 1 and len(scene_timings) >= 3:
+                    # Ensure closing segment never mirrors opening or previous preset
+                    first_p = lang_offset % len(KEN_BURNS_PRESETS)
+                    prev_p = raw_segments[-1][2] if raw_segments else -1
+                    while preset in (first_p, prev_p):
+                        preset = (preset + 1) % len(KEN_BURNS_PRESETS)
+                raw_segments.append((sn, dur, preset))
             else:
                 n_parts = max(2, int(round(dur / 3.0)))
-                part_dur = dur / n_parts
+                part_dur = max(2.5, min(3.5, dur / n_parts)) if dur / n_parts >= 2.5 else dur / n_parts
                 for p_idx in range(n_parts):
                     preset = (idx + p_idx + lang_offset) % len(KEN_BURNS_PRESETS)
-                    raw_segments.append((sn, part_dur, preset))
+                    raw_segments.append((sn, dur / n_parts, preset))
 
         use_xfade = 1 < len(raw_segments) <= 24
         for seg_idx, (sn, dur, preset_idx) in enumerate(raw_segments):

@@ -24,14 +24,15 @@ from engine.db import DatabaseManager
 
 def sanitize_flux_prompt(raw_prompt: str) -> str:
     """Enforce Strictly Halal, Faceless, watermark-free, Dark Navy & Antique Gold visual style."""
-    cleaned = raw_prompt or "Ancient Islamic geometric courtyard under starry night sky"
+    cleaned = raw_prompt or "Ancient Islamic geometric dome under starry night sky"
     for term in FORBIDDEN_VISUAL_TERMS + BLOCKED_BROLL_TERMS:
         cleaned = re.sub(rf"\b{re.escape(term)}s?\b", "", cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r"\b(watermark|logo|text|signature|caption|label|brand)\b", "", cleaned, flags=re.IGNORECASE)
     cleaned = re.sub(r"\s+", " ", cleaned).strip(" ,.")
     return (
         f"{cleaned}, strictly faceless, no humans, no people, no animals, no text, no watermark, "
-        "no glitch, no neon, no backpack, no mountain hiking, no modern stairs, no Japanese torii gate, no Asian bell, "
+        "no glitch, no neon, no backpack, no mountain hiking, no modern stairs, "
+        "no pagoda, no torii, no east asian gate, no lantern, no bamboo temple, no generic courtyard, "
         "cinematic minimalist documentary aesthetic, dark navy blue and antique golden lighting, "
         "ultra detailed architectural photography, 8k, dignified atmosphere"
     )

@@ -167,15 +167,15 @@ MANDATORY RULES (STRICTLY HALAL, FACELESS & ACCURATE):
 2. NEVER repeat or closely overlap any topic in this FORBIDDEN LIST:
 {forbidden_block}
 3. ACCURACY: Use ONLY verified facts from the Qur'an, Sahih Hadith, or established academic/Islamic history (e.g., House of Wisdom, Al-Khwarizmi, Ibn al-Haytham, Fatima al-Fihri, Al-Jazari, Cordoba, Samarkand, Ottoman architecture, etc.). Zero fabricated stories, zero exaggeration, zero clickbait.
-4. STRICTLY FACELESS VISUALS: Every scene's `visual_prompt` MUST depict ONLY inanimate, dignified subjects matching that exact sentence: Islamic geometric architecture, historic mosques, illuminated Arabic calligraphy, ancient parchment manuscripts, brass astrolabes, courtyards, fountains, or ancient maps.
-   - NEVER include humans, faces, silhouettes, animals, backpacks, mountains/hiking, modern stairs/escalators, Japanese/East Asian bells or torii gates, or neon/glitch effects in `visual_prompt` or `pixabay_query`.
+4. STRICTLY FACELESS VISUALS: Every scene's `visual_prompt` (including legacy/ending scenes) MUST depict ONLY inanimate, dignified Islamic/historical subjects matching that exact sentence: geometric domes, historic mosques, illuminated Arabic calligraphy, ancient parchment manuscripts, brass astrolabes, fountains, or ancient maps.
+   - NEVER include humans, faces, silhouettes, animals, backpacks, mountains/hiking, modern stairs/escalators, pagoda, torii, east asian gate, lantern, bamboo temple, generic courtyard, or neon/glitch effects in `visual_prompt` or `pixabay_query`.
    - Use Dark Navy Blue (#0A1128) and Antique Gold (#D4AF37) cinematic lighting cues.
 5. AMBIENT AUDIO: For each scene, pick `ambient_sfx` ONLY from: "wind", "rain", "ocean", "space", "whoosh". (NO music, NO instruments).
-6. HIGH-RETENTION HOOK ({hook_name}) & CLOSING CTA RULES:
+6. HIGH-RETENTION HOOK ({hook_name}) & CLOSING COMMENT-CTA RULES:
    - STRICTLY BANNED INTROS: NEVER start Scene 1 with generic filler like "Welcome back", "Today we will talk about", "In this video", "Hello everyone", or "Let's explore".
-   - SCENE 1 HOOK (first 3 seconds): {hook_directive} Keep Scene 1 crisp (8-12 words) for an immediate visual+audio punch.
-   - NO END-LOOP REPETITION: NEVER repeat, paraphrase, or echo Scene 1's opening question or hook in the final scene! Duplicated opening/closing audio or text is strictly forbidden.
-   - FINAL 3-5 SECONDS CTA & NEXT EPISODE: End the final scene with a concise, dignified takeaway plus a clear call-to-action to follow/subscribe and a brief curiosity tease for the next episode.
+   - SCENE 1 PATTERN-BREAK HOOK (first 3 seconds): {hook_directive} Open with a sharp visual+audio pattern break (startling fact or number in 8-12 words) to stop the scroll immediately.
+   - NO END-LOOP REPETITION: NEVER repeat, paraphrase, or echo Scene 1's opening question or any middle scene in the final scene! Duplicated opening, middle, or closing audio/text is strictly forbidden.
+   - FINAL 3-5 SECONDS COMMENT-CTA & NEXT EPISODE: End the final scene with a concise takeaway, a clear comment prompt (e.g., asking viewers which forgotten invention to cover next), and a next-episode/series follow tease.
 7. THUMBNAIL RULES (CLEAN & 2-4 WORDS):
    - `thumbnail_headline`: Strictly 2 to 4 punchy words that COMPLEMENT (never copy) `topic_title`.
    - `thumbnail_prompt`: ONE clear, uncluttered focal subject (e.g., a single brass astrolabe, an illuminated manuscript, a lone grand arch) with dramatic, dignified lighting and varied mood (twilight indigo, warm lantern amber, starlit silhouette, or golden dawn) so thumbnails never look repetitive.
@@ -215,25 +215,30 @@ Return strict JSON with this exact schema:
 
         data["scenes"] = self._dedup_closing_scene(
             data["scenes"],
-            "Follow Hikmah Archive for the next forgotten chapter of history.",
+            "Comment below which forgotten scholar we should uncover next, and follow Hikmah Archive for Part 2.",
         )
         return data
 
     @staticmethod
     def _dedup_closing_scene(scenes: List[Dict[str, Any]], fallback_cta: str) -> List[Dict[str, Any]]:
-        """Prevent the final scene from repeating Scene 1's opening hook/question."""
+        """Prevent the final scene from repeating Scene 1 or any middle scene's text/question."""
         if len(scenes) < 2:
             return scenes
-        first_txt = (scenes[0].get("narration") or "").strip()
         last_txt = (scenes[-1].get("narration") or "").strip()
-        if not first_txt or not last_txt:
+        if not last_txt:
+            scenes[-1]["narration"] = fallback_cta
             return scenes
 
-        first_words = set(re.findall(r"\w+", first_txt.lower()))
         last_words = set(re.findall(r"\w+", last_txt.lower()))
-        overlap = len(first_words & last_words) / max(1, min(len(first_words), len(last_words)))
-        if overlap >= 0.55 or (first_txt.endswith("?") and first_txt.lower() in last_txt.lower()):
-            scenes[-1]["narration"] = fallback_cta
+        for earlier in scenes[:-1]:
+            e_txt = (earlier.get("narration") or "").strip()
+            if not e_txt:
+                continue
+            e_words = set(re.findall(r"\w+", e_txt.lower()))
+            overlap = len(e_words & last_words) / max(1, min(len(e_words), len(last_words)))
+            if overlap >= 0.55 or (e_txt.endswith("?") and e_txt.lower() in last_txt.lower()):
+                scenes[-1]["narration"] = fallback_cta
+                break
         return scenes
 
     @staticmethod
@@ -350,8 +355,8 @@ Translate and NATIVELY ADAPT (not robotic literal translation) the following scr
 
 RULES:
 - Keep the exact same number of scenes ({len(first_batch)}) and preserve all historical facts, Qur'an/Hadith references, and scholarly dignity.
-- SCENE 1 HOOK: Do NOT translate word-for-word! Craft a natural, dignified, spoken {ch['language_name']} hook for Scene 1 (no generic "Welcome/In this video" intros) that sparks curiosity in the first 3 seconds.
-- NO END REPETITION & FINAL CTA: Never repeat Scene 1's opening question/hook at the end. Ensure the final scene ends with a natural {ch['language_name']} CTA and next-episode tease.
+- SCENE 1 HOOK: Do NOT translate word-for-word! Craft a natural, dignified, spoken {ch['language_name']} pattern-break hook for Scene 1 (no generic "Welcome/In this video" intros) that sparks immediate curiosity in the first 3 seconds.
+- NO END REPETITION & FINAL COMMENT-CTA: Never repeat Scene 1 or any middle scene at the end. Ensure the final scene (including LEGACY/HÉRITAGE/유산 scenes) ends with a natural {ch['language_name']} comment-CTA and next-episode series tease.
 - Preserve full narration depth and sentence count—NEVER summarize or shorten scenes.
 - Include CTA naturally in description: "{ch['cta_short'] if spec.is_short else ch['cta_long']}"
 - Generate a short, complementary `thumbnail_headline` of strictly 2 to 4 punchy words in {ch['language_name']} (never copy the title).

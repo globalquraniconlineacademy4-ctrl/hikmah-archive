@@ -58,7 +58,8 @@ BLOCKED_BROLL_TERMS = [
     "backpack", "hiking", "hiker", "trekker", "climber", "mountain", "summit", "camping", "tent",
     "stair", "stairs", "staircase", "escalator", "elevator", "skyscraper", "modern office",
     "japanese", "japan", "torii", "shinto", "shrine", "pagoda", "temple bell", "asian bell",
-    "gong", "buddha", "east asian", "korean temple", "chinese temple",
+    "gong", "buddha", "east asian", "east asian gate", "korean temple", "chinese temple",
+    "courtyard", "lantern", "bamboo temple", "bamboo", "zen garden",
     "glitch", "corrupt", "neon", "cyberpunk", "rgb", "static", "distortion", "pixelated", "rainbow",
 ]
 
