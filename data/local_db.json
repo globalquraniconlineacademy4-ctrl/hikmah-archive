@@ -6463,7 +6463,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1013336758156422": "2026-12-29T22:30:54.121515+00:00",
     "fb:1103405009463363": "2026-12-30T00:32:54.222060+00:00",
     "fb:41510728851873609": "2026-12-30T01:02:44.378472+00:00",
     "fb:1630457218852012": "2026-12-30T01:02:44.378472+00:00",
@@ -6524,11 +6523,11 @@
     "fb:1162256646607271": "2027-01-01T19:02:46.335119+00:00",
     "fb:1645989670615690": "2027-01-01T19:02:46.335119+00:00",
     "fb:4773642706115818": "2027-01-01T19:02:46.335119+00:00",
-    "fb:2003509324322270": "2027-01-01T19:32:40.014140+00:00"
+    "fb:2003509324322270": "2027-01-01T19:32:40.014140+00:00",
+    "fb:1913335099680025": "2027-01-01T22:32:09.283360+00:00"
   },
   "recent_first_comments": {
     "pt": [
-      "Gente, é fascinante caminhar pelo pátio da Grande Mesquita de Kairouan e ver aquelas centenas de colunas romanas reaproveitadas que contam tanta história. Você já conhecia a importância desse monumento para a expansão da arquitetura islâmica no Norte da África? 🕌",
       "Gente, é fascinante ver como Al-Zarqali conseguiu simplificar o uso do astrolábio com a sua *Safiha*, permitindo calcular a posição dos astros em qualquer lugar da Terra sem precisar trocar de placa. Você já imaginou o nível de precisão que esse gênio andaluz alcançou na Idade Média? 🧭",
       "Gente, é fascinante pensar que Al-Kashi calculou a posição dos planetas com tanta precisão séculos antes de qualquer tecnologia moderna. Você já conhecia a história desse gênio da matemática que encantou a corte de Samarcanda? 🪐",
       "Gente, é incrível ver como Al-Farghani aplicou a ciência para decifrar os segredos e medir as cheias do Nilo com tanta precisão no nilómetro da Rhoda. Você já conhecia a genialidade desse astrônomo na engenharia civil? 🌊",
@@ -6537,7 +6536,8 @@
       "Gente, é genial ver como Al-Jazari usou um engenhoso sistema de fluxo de água para controlar o ritmo dos relógios mecânicos com tanta exatidão. Você já conhecia essa invenção que revolucionou a forma como o tempo líquido era medido no século XIII? 💧",
       "Gente, é impressionante como Al-Kashi uniu a precisão da álgebra com a beleza dos muqarnas para transformar cálculos matemáticos em verdadeiras obras de arte na arquitetura. Você já conhecia essa ligação genial entre a geometria sagrada e os monumentos islâmicos? 📐",
       "Gente, é genial ver como os irmãos Banu Musa criaram aquelas engrenagens e cilindros intercambiáveis para fazer o primeiro instrumento musical programável da história no século IX. Você já conhecia essa ancestralidade tecnológica por trás das nossas caixas de música modernas? 🎶",
-      "Gente, é fascinante ver como Habash al-Hasib calculava a posição do Sol e determinava os horários das orações com tanta exatidão usando instrumentos astronômicos antigos. Você já imaginava o nível de precisão que os astrônomos muçulmanos alcançavam na Idade de Ouro? 🌌"
+      "Gente, é fascinante ver como Habash al-Hasib calculava a posição do Sol e determinava os horários das orações com tanta exatidão usando instrumentos astronômicos antigos. Você já imaginava o nível de precisão que os astrônomos muçulmanos alcançavam na Idade de Ouro? 🌌",
+      "Gente, é incrível como os irmãos Banu Musa conseguiram dominar a pressão dos fluidos no século IX para inventar essa válvula hidroautomática que alterna líquidos sozinha. Você já conhecia essa genialidade na engenharia hidráulica antiga? 🚰"
     ],
     "es": [
       "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️",
@@ -6621,15 +6621,6 @@
       "youtube_publish_at": "2027-01-02T01:00:00+00:00",
       "facebook_video_id": "1198785505904131",
       "facebook_publish_at": "2027-01-02T01:00:00+00:00"
-    },
-    {
-      "language_code": "pt",
-      "topic_key": "banu-musa-hydro-automatic-valves",
-      "title": "Os Irmãos Banu Musa e a Fascinante Válvula Hidroautomática",
-      "youtube_video_id": "4EG10BPxDzE",
-      "youtube_publish_at": "2027-01-01T22:30:00+00:00",
-      "facebook_video_id": "1913335099680025",
-      "facebook_publish_at": "2027-01-01T22:30:00+00:00"
     },
     {
       "language_code": "en",
