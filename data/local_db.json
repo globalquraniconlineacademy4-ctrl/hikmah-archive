@@ -261,6 +261,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2026-12-31T22:25:08.721105+00:00"
+    },
+    {
+      "topic_key": "al-marwazi-timing-sun",
+      "topic_title": "Habash al-Hasib al-Marwazi and the Precision of Islamic Astronomy",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2027-01-01T01:32:14.396315+00:00"
     }
   ],
   "used_media_ids": [
@@ -5503,6 +5510,125 @@
       "facebook_publish_at": "2027-01-01T01:30:00+00:00",
       "status": "scheduled",
       "created_at": "2026-12-31T22:42:39.865310+00:00"
+    },
+    {
+      "run_id": "20270101_013206_27c5b1",
+      "topic_key": "al-marwazi-timing-sun",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Habash al-Hasib y la precisión estelar de la astronomía islámica",
+      "duration_sec": 73.92,
+      "youtube_video_id": "GcrNNXRZ33k",
+      "youtube_url": "https://www.youtube.com/shorts/GcrNNXRZ33k",
+      "youtube_publish_at": "2027-01-01T19:30:00+00:00",
+      "facebook_video_id": "2003509324322270",
+      "facebook_url": "https://www.facebook.com/reel/2003509324322270",
+      "facebook_publish_at": "2027-01-01T19:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T01:42:33.393373+00:00"
+    },
+    {
+      "run_id": "20270101_013206_27c5b1",
+      "topic_key": "al-marwazi-timing-sun",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "A Precisão Estelar de Habash al-Hasib al-Marwazi",
+      "duration_sec": 79.128,
+      "youtube_video_id": "LWVEPX7AHX8",
+      "youtube_url": "https://www.youtube.com/shorts/LWVEPX7AHX8",
+      "youtube_publish_at": "2027-01-01T16:30:00+00:00",
+      "facebook_video_id": "1195760079518222",
+      "facebook_url": "https://www.facebook.com/reel/1195760079518222",
+      "facebook_publish_at": "2027-01-01T16:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T01:43:09.230998+00:00"
+    },
+    {
+      "run_id": "20270101_013206_27c5b1",
+      "topic_key": "al-marwazi-timing-sun",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Habash al-Hasib and the Precision of Islamic Astronomy",
+      "duration_sec": 66.888,
+      "youtube_video_id": "W8b9tuufcHw",
+      "youtube_url": "https://www.youtube.com/shorts/W8b9tuufcHw",
+      "youtube_publish_at": "2027-01-01T19:00:00+00:00",
+      "facebook_video_id": "1162256646607271",
+      "facebook_url": "https://www.facebook.com/reel/1162256646607271",
+      "facebook_publish_at": "2027-01-01T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T01:45:30.579861+00:00"
+    },
+    {
+      "run_id": "20270101_013206_27c5b1",
+      "topic_key": "al-marwazi-timing-sun",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Habash al-Hasib: Meister der islamischen Astronomie",
+      "duration_sec": 78.528,
+      "youtube_video_id": "CcWvXieQWes",
+      "youtube_url": "https://www.youtube.com/shorts/CcWvXieQWes",
+      "youtube_publish_at": "2027-01-01T13:00:00+00:00",
+      "facebook_video_id": "29961380963527456",
+      "facebook_url": "https://www.facebook.com/reel/29961380963527456",
+      "facebook_publish_at": "2027-01-01T13:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T01:54:16.287311+00:00"
+    },
+    {
+      "run_id": "20270101_013206_27c5b1",
+      "topic_key": "al-marwazi-timing-sun",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Habash al-Hasib et la précision astronomique islamique",
+      "duration_sec": 72.024,
+      "youtube_video_id": "ttygDqcD0aM",
+      "youtube_url": "https://www.youtube.com/shorts/ttygDqcD0aM",
+      "youtube_publish_at": "2027-01-01T13:30:00+00:00",
+      "facebook_video_id": "1153147030883471",
+      "facebook_url": "https://www.facebook.com/reel/1153147030883471",
+      "facebook_publish_at": "2027-01-01T13:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T01:54:53.106368+00:00"
+    },
+    {
+      "run_id": "20270101_013206_27c5b1",
+      "topic_key": "al-marwazi-timing-sun",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "失われた星々の精度：天才天文学者ハバシュ・アル・ハシブの軌跡",
+      "duration_sec": 77.496,
+      "youtube_video_id": "k2OSkpHqP_A",
+      "youtube_url": "https://www.youtube.com/shorts/k2OSkpHqP_A",
+      "youtube_publish_at": "2027-01-01T06:00:00+00:00",
+      "facebook_video_id": "1002101659425331",
+      "facebook_url": "https://www.facebook.com/reel/1002101659425331",
+      "facebook_publish_at": "2027-01-01T06:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T01:56:18.847227+00:00"
+    },
+    {
+      "run_id": "20270101_013206_27c5b1",
+      "topic_key": "al-marwazi-timing-sun",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "컴퓨터 없이 일식과 행성의 궤도를 완벽히 계산한 이슬람 천문학의 거장",
+      "duration_sec": 76.92,
+      "youtube_video_id": "qBlsWScwK9c",
+      "youtube_url": "https://www.youtube.com/shorts/qBlsWScwK9c",
+      "youtube_publish_at": "2027-01-01T06:30:00+00:00",
+      "facebook_video_id": "1492129212490687",
+      "facebook_url": "https://www.facebook.com/reel/1492129212490687",
+      "facebook_publish_at": "2027-01-01T06:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T01:59:22.973388+00:00"
     }
   ],
   "job_locks": {},
@@ -5986,6 +6112,14 @@
       "message": "Generated topic: The Banu Musa Brothers and the Programmable Mechanical Organ",
       "metadata": {},
       "created_at": "2026-12-31T22:25:08.888413+00:00"
+    },
+    {
+      "run_id": "20270101_013206_27c5b1",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Habash al-Hasib al-Marwazi and the Precision of Islamic Astronomy",
+      "metadata": {},
+      "created_at": "2027-01-01T01:32:15.129137+00:00"
     }
   ],
   "first_commented_records": {
@@ -6192,6 +6326,69 @@
       "youtube_publish_at": "2027-01-01T01:30:00+00:00",
       "facebook_video_id": "1950859445922053",
       "facebook_publish_at": "2027-01-01T01:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-marwazi-timing-sun",
+      "title": "Habash al-Hasib y la precisión estelar de la astronomía islámica",
+      "youtube_video_id": "GcrNNXRZ33k",
+      "youtube_publish_at": "2027-01-01T19:30:00+00:00",
+      "facebook_video_id": "2003509324322270",
+      "facebook_publish_at": "2027-01-01T19:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-marwazi-timing-sun",
+      "title": "A Precisão Estelar de Habash al-Hasib al-Marwazi",
+      "youtube_video_id": "LWVEPX7AHX8",
+      "youtube_publish_at": "2027-01-01T16:30:00+00:00",
+      "facebook_video_id": "1195760079518222",
+      "facebook_publish_at": "2027-01-01T16:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-marwazi-timing-sun",
+      "title": "Habash al-Hasib and the Precision of Islamic Astronomy",
+      "youtube_video_id": "W8b9tuufcHw",
+      "youtube_publish_at": "2027-01-01T19:00:00+00:00",
+      "facebook_video_id": "1162256646607271",
+      "facebook_publish_at": "2027-01-01T19:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-marwazi-timing-sun",
+      "title": "Habash al-Hasib: Meister der islamischen Astronomie",
+      "youtube_video_id": "CcWvXieQWes",
+      "youtube_publish_at": "2027-01-01T13:00:00+00:00",
+      "facebook_video_id": "29961380963527456",
+      "facebook_publish_at": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-marwazi-timing-sun",
+      "title": "Habash al-Hasib et la précision astronomique islamique",
+      "youtube_video_id": "ttygDqcD0aM",
+      "youtube_publish_at": "2027-01-01T13:30:00+00:00",
+      "facebook_video_id": "1153147030883471",
+      "facebook_publish_at": "2027-01-01T13:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-marwazi-timing-sun",
+      "title": "失われた星々の精度：天才天文学者ハバシュ・アル・ハシブの軌跡",
+      "youtube_video_id": "k2OSkpHqP_A",
+      "youtube_publish_at": "2027-01-01T06:00:00+00:00",
+      "facebook_video_id": "1002101659425331",
+      "facebook_publish_at": "2027-01-01T06:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-marwazi-timing-sun",
+      "title": "컴퓨터 없이 일식과 행성의 궤도를 완벽히 계산한 이슬람 천문학의 거장",
+      "youtube_video_id": "qBlsWScwK9c",
+      "youtube_publish_at": "2027-01-01T06:30:00+00:00",
+      "facebook_video_id": "1492129212490687",
+      "facebook_publish_at": "2027-01-01T06:30:00+00:00"
     }
   ]
 }
