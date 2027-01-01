@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-29T05:13:45.135397+00:00",
-      "bg_hash": "6915fad58815eb42fe63afa1cd4f0c4a",
-      "prompt": "A single intricate brass astrolabe instrument resting on an ancient wooden table, illuminated by warm amber side-lighting against a dark navy blue background, no people, no animals, no text",
-      "headlines": [
-        "El Astrolabio Universal",
-        "O Astrolábio Universal",
-        "Universal Astrolabe Revolution",
-        "L'Astrolabe Universel",
-        "Das universelle Astrolabium",
-        "万能アストロラーベの謎",
-        "만능 아스트롤라베"
-      ]
-    },
-    {
       "ts": "2026-12-29T20:32:17.879235+00:00",
       "bg_hash": "abc033ec3dde584039dd915ac5aff4aa",
       "prompt": "An intricate engraved brass astronomical computing plate resting on ancient leather manuscripts, dramatic warm lantern amber and Dark Navy Blue lighting, no people, no animals, no text",
@@ -129,6 +115,20 @@
         "Précision stellaire",
         "星々が示す真理",
         "별을 향한 정밀함"
+      ]
+    },
+    {
+      "ts": "2027-01-01T04:34:21.283388+00:00",
+      "bg_hash": "325afde8218e2811c86bd4813ccc09c2",
+      "prompt": "A close-up of an intricate, ancient brass mechanism with flowing water under warm lantern amber lighting, dark navy blue background, no people, no animals, no text",
+      "headlines": [
+        "Válvulas Ingeniosas",
+        "Pioneiros da Hidráulica",
+        "Masters of Flow",
+        "Pionniers des vannes",
+        "Geniale Hydraulik im Mittelalter",
+        "水流を操る自動弁",
+        "천재 엔지니어의 유압 장치"
       ]
     }
   ]

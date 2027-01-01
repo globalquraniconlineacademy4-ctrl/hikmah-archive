@@ -268,6 +268,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2027-01-01T01:32:14.396315+00:00"
+    },
+    {
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "topic_title": "The Banu Musa Brothers and the Hydro-Automatic Valve",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "medium",
+      "created_at": "2027-01-01T04:32:21.358908+00:00"
     }
   ],
   "used_media_ids": [
@@ -1632,6 +1639,12 @@
       "media_id": "6638964",
       "query": "ancient desert night sky",
       "used_at": "2026-12-31T04:33:42.214464+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2762111",
+      "query": "water reflection night",
+      "used_at": "2027-01-01T04:34:15.141819+00:00"
     }
   ],
   "videos": [
@@ -5629,6 +5642,125 @@
       "facebook_publish_at": "2027-01-01T06:30:00+00:00",
       "status": "scheduled",
       "created_at": "2027-01-01T01:59:22.973388+00:00"
+    },
+    {
+      "run_id": "20270101_043157_03be56",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Los Hermanos Banu Musa y la Válvula Hidroautomática",
+      "duration_sec": 673.368,
+      "youtube_video_id": "suD_t1gAleQ",
+      "youtube_url": "https://www.youtube.com/watch?v=suD_t1gAleQ",
+      "youtube_publish_at": "2027-01-02T01:00:00+00:00",
+      "facebook_video_id": "1198785505904131",
+      "facebook_url": "https://www.facebook.com/1505280229337340/videos/1198785505904131",
+      "facebook_publish_at": "2027-01-02T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T05:23:25.892776+00:00"
+    },
+    {
+      "run_id": "20270101_043157_03be56",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Os Irmãos Banu Musa e a Fascinante Válvula Hidroautomática",
+      "duration_sec": 687.24,
+      "youtube_video_id": "4EG10BPxDzE",
+      "youtube_url": "https://www.youtube.com/watch?v=4EG10BPxDzE",
+      "youtube_publish_at": "2027-01-01T22:30:00+00:00",
+      "facebook_video_id": "1913335099680025",
+      "facebook_url": "https://www.facebook.com/1554359764422483/videos/1913335099680025",
+      "facebook_publish_at": "2027-01-01T22:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T05:23:42.354948+00:00"
+    },
+    {
+      "run_id": "20270101_043157_03be56",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "The Banu Musa Brothers and the Genius of the Hydro-Automatic Valve",
+      "duration_sec": 683.424,
+      "youtube_video_id": "nKeiJ5DmI78",
+      "youtube_url": "https://www.youtube.com/watch?v=nKeiJ5DmI78",
+      "youtube_publish_at": "2027-01-02T00:30:00+00:00",
+      "facebook_video_id": "1498121298368829",
+      "facebook_url": "https://www.facebook.com/1543470182174773/videos/1498121298368829",
+      "facebook_publish_at": "2027-01-02T00:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T05:38:33.300610+00:00"
+    },
+    {
+      "run_id": "20270101_043157_03be56",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Les frères Banu Musa et la valve hydro-automatique",
+      "duration_sec": 617.928,
+      "youtube_video_id": "7bwnDS7FXfg",
+      "youtube_url": "https://www.youtube.com/watch?v=7bwnDS7FXfg",
+      "youtube_publish_at": "2027-01-01T19:00:00+00:00",
+      "facebook_video_id": "1645989670615690",
+      "facebook_url": "https://www.facebook.com/1548300281700159/videos/1645989670615690",
+      "facebook_publish_at": "2027-01-01T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T06:12:09.269826+00:00"
+    },
+    {
+      "run_id": "20270101_043157_03be56",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "medium",
+      "title": "Die Banu Musa und die Genialität des hydro-automatischen Ventils",
+      "duration_sec": 702.96,
+      "youtube_video_id": "BVRGgsVQN_o",
+      "youtube_url": "https://www.youtube.com/watch?v=BVRGgsVQN_o",
+      "youtube_publish_at": "2027-01-01T18:30:00+00:00",
+      "facebook_video_id": "4773642706115818",
+      "facebook_url": "https://www.facebook.com/1430916140114831/videos/4773642706115818",
+      "facebook_publish_at": "2027-01-01T18:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T06:19:17.472951+00:00"
+    },
+    {
+      "run_id": "20270101_043157_03be56",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "バヌ・ムース兄弟と自動制御バルブ：イスラム黄金時代の流体工学の驚異",
+      "duration_sec": 672.168,
+      "youtube_video_id": "o-PxMySA2g0",
+      "youtube_url": "https://www.youtube.com/watch?v=o-PxMySA2g0",
+      "youtube_publish_at": "2027-01-01T11:00:00+00:00",
+      "facebook_video_id": "956209180815742",
+      "facebook_url": "https://www.facebook.com/1549801651547203/videos/956209180815742",
+      "facebook_publish_at": "2027-01-01T11:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T06:31:16.984579+00:00"
+    },
+    {
+      "run_id": "20270101_043157_03be56",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "medium",
+      "title": "현대 배관공학보다 1,200년 앞선 바누 무사 형제의 놀라운 수압 제어 기술",
+      "duration_sec": 718.872,
+      "youtube_video_id": "UPUCjSaKBxI",
+      "youtube_url": "https://www.youtube.com/watch?v=UPUCjSaKBxI",
+      "youtube_publish_at": "2027-01-01T11:30:00+00:00",
+      "facebook_video_id": "1031093819586144",
+      "facebook_url": "https://www.facebook.com/1474310865774399/videos/1031093819586144",
+      "facebook_publish_at": "2027-01-01T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T06:44:55.864708+00:00"
     }
   ],
   "job_locks": {},
@@ -6120,6 +6252,14 @@
       "message": "Generated topic: Habash al-Hasib al-Marwazi and the Precision of Islamic Astronomy",
       "metadata": {},
       "created_at": "2027-01-01T01:32:15.129137+00:00"
+    },
+    {
+      "run_id": "20270101_043157_03be56",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: The Banu Musa Brothers and the Hydro-Automatic Valve",
+      "metadata": {},
+      "created_at": "2027-01-01T04:32:21.832847+00:00"
     }
   ],
   "first_commented_records": {
@@ -6380,6 +6520,69 @@
       "youtube_publish_at": "2027-01-01T06:30:00+00:00",
       "facebook_video_id": "1492129212490687",
       "facebook_publish_at": "2027-01-01T06:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "title": "Los Hermanos Banu Musa y la Válvula Hidroautomática",
+      "youtube_video_id": "suD_t1gAleQ",
+      "youtube_publish_at": "2027-01-02T01:00:00+00:00",
+      "facebook_video_id": "1198785505904131",
+      "facebook_publish_at": "2027-01-02T01:00:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "title": "Os Irmãos Banu Musa e a Fascinante Válvula Hidroautomática",
+      "youtube_video_id": "4EG10BPxDzE",
+      "youtube_publish_at": "2027-01-01T22:30:00+00:00",
+      "facebook_video_id": "1913335099680025",
+      "facebook_publish_at": "2027-01-01T22:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "title": "The Banu Musa Brothers and the Genius of the Hydro-Automatic Valve",
+      "youtube_video_id": "nKeiJ5DmI78",
+      "youtube_publish_at": "2027-01-02T00:30:00+00:00",
+      "facebook_video_id": "1498121298368829",
+      "facebook_publish_at": "2027-01-02T00:30:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "title": "Les frères Banu Musa et la valve hydro-automatique",
+      "youtube_video_id": "7bwnDS7FXfg",
+      "youtube_publish_at": "2027-01-01T19:00:00+00:00",
+      "facebook_video_id": "1645989670615690",
+      "facebook_publish_at": "2027-01-01T19:00:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "title": "Die Banu Musa und die Genialität des hydro-automatischen Ventils",
+      "youtube_video_id": "BVRGgsVQN_o",
+      "youtube_publish_at": "2027-01-01T18:30:00+00:00",
+      "facebook_video_id": "4773642706115818",
+      "facebook_publish_at": "2027-01-01T18:30:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "title": "バヌ・ムース兄弟と自動制御バルブ：イスラム黄金時代の流体工学の驚異",
+      "youtube_video_id": "o-PxMySA2g0",
+      "youtube_publish_at": "2027-01-01T11:00:00+00:00",
+      "facebook_video_id": "956209180815742",
+      "facebook_publish_at": "2027-01-01T11:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "banu-musa-hydro-automatic-valves",
+      "title": "현대 배관공학보다 1,200년 앞선 바누 무사 형제의 놀라운 수압 제어 기술",
+      "youtube_video_id": "UPUCjSaKBxI",
+      "youtube_publish_at": "2027-01-01T11:30:00+00:00",
+      "facebook_video_id": "1031093819586144",
+      "facebook_publish_at": "2027-01-01T11:30:00+00:00"
     }
   ]
 }
