@@ -5989,7 +5989,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2340227880093964": "2026-12-29T00:32:45.399891+00:00",
     "fb:1680838690456351": "2026-12-29T01:02:46.416816+00:00",
     "fb:1753775286111318": "2026-12-29T01:02:46.416816+00:00",
     "fb:1541314507900946": "2026-12-29T02:02:44.343265+00:00",
@@ -6051,7 +6050,9 @@
     "fb:2306096969963306": "2026-12-31T19:02:40.353992+00:00",
     "fb:2358886101320961": "2026-12-31T19:32:40.901375+00:00",
     "fb:1535042808535248": "2026-12-31T23:02:46.869808+00:00",
-    "fb:1189063853594862": "2027-01-01T00:32:38.055387+00:00"
+    "fb:1189063853594862": "2027-01-01T00:32:38.055387+00:00",
+    "fb:29982454254712518": "2027-01-01T01:02:38.819994+00:00",
+    "fb:4587135478166891": "2027-01-01T01:02:38.819994+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -6067,7 +6068,6 @@
       "Gente, é impressionante como Al-Kashi uniu a precisão da álgebra com a beleza dos muqarnas para transformar cálculos matemáticos em verdadeiras obras de arte na arquitetura. Você já conhecia essa ligação genial entre a geometria sagrada e os monumentos islâmicos? 📐"
     ],
     "es": [
-      "Me vuela la cabeza pensar cómo Al-Kashi logró expandir la visión de Pitágoras para resolver cualquier triángulo con una simple fórmula hace tantos siglos. ¿Habrías imaginado que detrás de este teorema tan útil se escondía tanta genialidad medieval? 📐",
       "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️",
       "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌",
       "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️",
@@ -6076,7 +6076,8 @@
       "Me vuela la cabeza pensar cómo Al-Farghani logró calcular con tanta exactitud las crecidas del Nilo midiendo el agua desde la isla de Rhoda hace más de mil años. ¿Te imaginas el nivel de ingeniería y observación que se necesitaba para descifrar los secretos de un río tan inmenso en esa época? 🌊",
       "Me impresiona ver cómo Al-Jazari combinó el arte y la ingeniería para hacer que ese gigantesco reloj de agua contara las horas con figuras en movimiento. ¿Cuál de todos sus inventos mecánicos te sorprende más? 💧",
       "Me vuela la cabeza pensar cómo Al-Jazari logró cambiar el flujo del agua una y otra vez usando solo la gravedad y unos ingeniosos sifones ocultos. ¿Te imaginas ver esta fuente en directo en pleno siglo XIII sin entender nada de física? ⛲",
-      "Me vuela la cabeza pensar cómo Al-Jazari logró regular el flujo constante del agua para marcar las horas con tanta exactitud usando solo la gravedad en el siglo XIII. ¿Te imaginas el nivel de paciencia y geometría que había detrás de cada engranaje? ⚙️"
+      "Me vuela la cabeza pensar cómo Al-Jazari logró regular el flujo constante del agua para marcar las horas con tanta exactitud usando solo la gravedad en el siglo XIII. ¿Te imaginas el nivel de paciencia y geometría que había detrás de cada engranaje? ⚙️",
+      "Me vuela la cabeza pensar cómo Jamshid al-Kashi logró calcular las funciones trigonométricas y la geometría de los mocárabes con tanta precisión siglos antes de las computadoras. ¿Cuál detalle de estas cúpulas te sorprendió más? 📐"
     ],
     "en": [
       "It’s incredible how Al-Jazari used nothing more than ingenious water flow and gravity to power a massive, automated clock tower back in the 13th century. Have you ever seen any of his other mechanical inventions in person? 💧",
@@ -6115,7 +6116,6 @@
       "Es ist wirklich faszinierend, wie Al-Kashi damals die komplexen dreidimensionalen Formen der Muqarnas mit so präziser Geometrie und mathematischen Formeln berechnen konnte. Hättet ihr gedacht, dass hinter diesen scheinbar verspielten Ornamenten an den Wölbungen so eine exakte ingenieurstechnische Planung steckt? 📐"
     ],
     "ja": [
-      "何世紀も昔に水力と歯車だけであんな複雑な仕掛けを動かしてしまうなんて、アル・ジャザリーのエンジニアリング精神には本当にワクワクさせられますよね。皆さんは、昔の人の発明や職人技の中で「どうやって作ったんだろう」と一番驚かされたものは何ですか？ ⚙️",
       "数百年も昔に、最新の音響機器すらなかった時代にこれほど計算し尽くされた空間が作られていたなんて、スィナンの天才的な建築術には本当に圧倒されますよね。皆さんは、実際にその場へ足を踏み入れたら、まずはどんな音を響かせてその空間の広がりを感じてみたいですか？🕌",
       "砂漠の真ん中にあれほど緻密で美しい柱の森が広がっているなんて、当時の人々の技術と信仰心には本当に息をのむ思いがしますよね。皆さんは、写真や映像越しでも「一度は自分の足で訪れて空気を肌で感じてみたい」と思う場所はありますか？🏛️",
       "どの緯度でも使えるなんて、何世紀も昔にそんな万能な道具を考え出すアル・ザルカリの発想力には本当に驚かされますよね。皆さんは、昔の人の発明の中で「どうしてそんなアイデアが思いついたんだろう」と一番感心してしまうものは何ですか？🧭",
@@ -6124,7 +6124,8 @@
       "水と歯車の力だけであんな複雑な仕掛けを動かしていたなんて、アル＝ジャザリーの発想力には本当にロマンを感じますよね。皆さんは、昔の人の発明の中で「どうして当時の技術でこれが作れたんだろう」と一番驚かされたものは何ですか？ ⚙️",
       "何世紀も昔に水流の圧力だけで自動的に水が入れ替わる仕組みを考えていたなんて、アル＝ジャザリーの知恵には本当に圧倒されますよね。皆さんは、昔の人の発明の中で「現代の技術でも再現するのが難しそうだな」と一番感心してしまうものは何ですか？ 💧",
       "電気もデジタルもない時代に水と重力だけで正確な時間を刻もうとするなんて、アル・ジャザリーの執念には本当にロマンを感じますよね。皆さんは、昔の人の発明の中で「当時の技術でどうやって思いついたんだろう」と一番不思議に思うものは何ですか？ ⏳",
-      "CADソフトなんて一切ない時代に、計算と幾何学だけであの複雑なムカルナスを組み上げてしまうアル＝カーシーの緻密さには本当に鳥肌が立ちますよね。皆さんは、昔の職人たちが残した芸術と科学が融合した建造物の中で、実際に自分の目で見てみたいものは何ですか？ 🕌"
+      "CADソフトなんて一切ない時代に、計算と幾何学だけであの複雑なムカルナスを組み上げてしまうアル＝カーシーの緻密さには本当に鳥肌が立ちますよね。皆さんは、昔の職人たちが残した芸術と科学が融合した建造物の中で、実際に自分の目で見てみたいものは何ですか？ 🕌",
+      "電気もデジタルもない時代に、歯車と水流だけであんな複雑な自動演奏をプログラミングしていたなんて、バヌ・ムース兄弟の発想力には本当にワクワクさせられますよね。皆さんは、昔の人の驚くべき発明の中で、実際に音を鳴らしてその仕組みを体験してみたいものは何ですか？ 🎵"
     ],
     "ko": [
       "800년 전에 물과 기중기만으로 그 거대한 성벽 시계가 스스로 움직였다는 걸 생각할수록 정말 대단하다는 소리가 절로 나오더라고요. 여러분은 오늘 영상 속 알 자자리의 놀라운 발명품들 중에서 가장 신기했던 장치가 어떤 것이었나요? 🏰",
@@ -6140,15 +6141,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-kashi-algebraic-muqarnas",
-      "title": "La geometría secreta de las cúpulas islámicas y Jamshid al-Kashi",
-      "youtube_video_id": "ckC8IaekroE",
-      "youtube_publish_at": "2027-01-01T01:00:00+00:00",
-      "facebook_video_id": "29982454254712518",
-      "facebook_publish_at": "2027-01-01T01:00:00+00:00"
-    },
     {
       "language_code": "pt",
       "topic_key": "banu-musa-mechanical-organ",
@@ -6193,15 +6185,6 @@
       "youtube_publish_at": "2027-01-01T08:00:00+00:00",
       "facebook_video_id": "4615728835345524",
       "facebook_publish_at": "2027-01-01T08:00:00+00:00"
-    },
-    {
-      "language_code": "ja",
-      "topic_key": "banu-musa-mechanical-organ",
-      "title": "バヌ・ムース兄弟と自動演奏装置：失われた知恵の鼓動",
-      "youtube_video_id": "XAa9oOfeYKc",
-      "youtube_publish_at": "2027-01-01T01:00:00+00:00",
-      "facebook_video_id": "4587135478166891",
-      "facebook_publish_at": "2027-01-01T01:00:00+00:00"
     },
     {
       "language_code": "ko",
