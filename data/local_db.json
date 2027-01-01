@@ -6050,7 +6050,8 @@
     "fb:1216280607408743": "2026-12-31T19:02:40.353992+00:00",
     "fb:2306096969963306": "2026-12-31T19:02:40.353992+00:00",
     "fb:2358886101320961": "2026-12-31T19:32:40.901375+00:00",
-    "fb:1535042808535248": "2026-12-31T23:02:46.869808+00:00"
+    "fb:1535042808535248": "2026-12-31T23:02:46.869808+00:00",
+    "fb:1189063853594862": "2027-01-01T00:32:38.055387+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -6078,7 +6079,6 @@
       "Me vuela la cabeza pensar cómo Al-Jazari logró regular el flujo constante del agua para marcar las horas con tanta exactitud usando solo la gravedad en el siglo XIII. ¿Te imaginas el nivel de paciencia y geometría que había detrás de cada engranaje? ⚙️"
     ],
     "en": [
-      "It’s amazing how Al-Kashi took a basic geometric rule we all learned in school and expanded it to work for literally any triangle, all without a calculator in sight. Do you actually enjoy working through geometry puzzles, or did math class give you a headache? 📐",
       "It’s incredible how Al-Jazari used nothing more than ingenious water flow and gravity to power a massive, automated clock tower back in the 13th century. Have you ever seen any of his other mechanical inventions in person? 💧",
       "It’s incredible how Sinan tested the acoustics in Süleymaniye by whispering from the back of the hall and actually hearing it bounce off every single dome. Have you ever noticed just how peaceful the atmosphere feels inside compared to the busy streets outside? 🕌",
       "Walking through the courtyard pillars of Kairouan and realizing every single column was salvaged from ancient Roman and Byzantine sites is just surreal. Have you ever visited a historic landmark that completely repurposed older ruins like this? 🏛️",
@@ -6087,7 +6087,8 @@
       "It’s amazing how Al-Farghani used the clever design of the Rhoda Nilometer to accurately predict the seasonal floods that sustained Cairo's entire agricultural cycle. Have you ever visited an ancient engineering site that completely changed how you view the ingenuity of past generations? 🌊",
       "It blows my mind how Al-Jazari managed to coordinate all those automated musicians, moving animals, and water flows using just clever gravity tricks. Have you ever tried building any kind of mechanical contraption or clockwork yourself? ⚙️",
       "It blows my mind how Al-Jazari managed to make a single water fountain continuously cycle between completely different spray patterns all on its own. Have you ever tried tinkering with any mechanical contraption just to see how gravity and water flow work? ⛲",
-      "It’s wild how Al-Jazari used that oscillating water tank to keep a clock ticking with absolute precision. Have you ever tried tinkering with a pendulum or gears just to see how mechanical timing actually works? ⏳"
+      "It’s wild how Al-Jazari used that oscillating water tank to keep a clock ticking with absolute precision. Have you ever tried tinkering with a pendulum or gears just to see how mechanical timing actually works? ⏳",
+      "It’s incredible how Al-Kashi used pure geometry to figure out the exact curved bricks needed to build those stunning 3D muqarnas ceilings. Have you ever looked up at an intricate dome or ceiling and wondered how anyone even begins to calculate something so complex? 📐"
     ],
     "fr": [
       "Franchement, voir ce chef-d'œuvre d'ingénierie mécanique s'animer avec autant de précision au cœur de ce château, ça laisse vraiment rêveur. Est-ce que vous imaginiez que la technologie hydraulique du XIIe siècle pouvait être poussée à un tel niveau de complexité ? 💧",
@@ -6147,15 +6148,6 @@
       "youtube_publish_at": "2027-01-01T01:00:00+00:00",
       "facebook_video_id": "29982454254712518",
       "facebook_publish_at": "2027-01-01T01:00:00+00:00"
-    },
-    {
-      "language_code": "en",
-      "topic_key": "al-kashi-algebraic-muqarnas",
-      "title": "Jamshid al-Kashi & The Mathematical Geometry of Muqarnas",
-      "youtube_video_id": "pFGvD4Sz9_w",
-      "youtube_publish_at": "2027-01-01T00:30:00+00:00",
-      "facebook_video_id": "1189063853594862",
-      "facebook_publish_at": "2027-01-01T00:30:00+00:00"
     },
     {
       "language_code": "pt",
