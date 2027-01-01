@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-29T20:32:17.879235+00:00",
-      "bg_hash": "abc033ec3dde584039dd915ac5aff4aa",
-      "prompt": "An intricate engraved brass astronomical computing plate resting on ancient leather manuscripts, dramatic warm lantern amber and Dark Navy Blue lighting, no people, no animals, no text",
-      "headlines": [
-        "Computadora planetaria antigua",
-        "Computador Planetário Ancestral",
-        "Le calculateur cosmique",
-        "Mechanical Planet Computer",
-        "Antiker Planetenrechner",
-        "고대 행성 컴퓨터",
-        "古代の天体計算機"
-      ]
-    },
-    {
       "ts": "2026-12-30T01:33:11.782125+00:00",
       "bg_hash": "cad258e64cf3173d4168af67a0104106",
       "prompt": "A single grand octagonal marble column standing inside a ancient subterranean stone chamber, illuminated by warm antique gold lantern light reflecting on dark navy blue water, highly detailed geometric Islamic arches, photorealistic cinematic lighting, no people, no text",
@@ -129,6 +115,20 @@
         "Geniale Hydraulik im Mittelalter",
         "水流を操る自動弁",
         "천재 엔지니어의 유압 장치"
+      ]
+    },
+    {
+      "ts": "2027-01-01T20:32:46.052387+00:00",
+      "bg_hash": "02b914357acc53e61e5c4a0064b5e16d",
+      "prompt": "A single intricate brass gear mechanism on ancient parchment, dramatic warm lantern amber lighting, dark navy blue background, no people, no animals, no text",
+      "headlines": [
+        "As Engrenagens Ocultas",
+        "Los engranajes ocultos",
+        "The Gear That Changed Time",
+        "Les Rouages Cachés",
+        "Die verborgene Mechanik",
+        "隠された歯車",
+        "숨겨진 기어"
       ]
     }
   ]

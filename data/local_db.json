@@ -275,6 +275,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "medium",
       "created_at": "2027-01-01T04:32:21.358908+00:00"
+    },
+    {
+      "topic_key": "al-jazari-gearing-system",
+      "topic_title": "Al-Jazari and the Revolutionary Segmental Gear",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2027-01-01T20:32:33.393373+00:00"
     }
   ],
   "used_media_ids": [
@@ -1645,6 +1652,72 @@
       "media_id": "2762111",
       "query": "water reflection night",
       "used_at": "2027-01-01T04:34:15.141819+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1937090",
+      "query": "brass gears mechanism antique",
+      "used_at": "2027-01-01T20:32:35.632140+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "7622605",
+      "query": "ancient arabic manuscript",
+      "used_at": "2027-01-01T20:32:36.766455+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1070804",
+      "query": "mechanical gears bronze",
+      "used_at": "2027-01-01T20:32:37.852213+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5325703",
+      "query": "ancient stone fountain water",
+      "used_at": "2027-01-01T20:32:39.258185+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5260669",
+      "query": "antique metal machinery",
+      "used_at": "2027-01-01T20:32:39.993823+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2644607",
+      "query": "brass astrolabe",
+      "used_at": "2027-01-01T20:32:40.848716+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "3733892",
+      "query": "old book manuscript pages",
+      "used_at": "2027-01-01T20:32:41.934656+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "68947",
+      "query": "islamic geometric arch architecture",
+      "used_at": "2027-01-01T20:32:42.783233+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2766457",
+      "query": "brass wheel vintage",
+      "used_at": "2027-01-01T20:32:43.604484+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6807689",
+      "query": "astrolabe night stars",
+      "used_at": "2027-01-01T20:32:44.644786+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "1980350",
+      "query": "islamic architecture dome historic",
+      "used_at": "2027-01-01T20:32:45.816118+00:00"
     }
   ],
   "videos": [
@@ -5761,6 +5834,125 @@
       "facebook_publish_at": "2027-01-01T11:30:00+00:00",
       "status": "scheduled",
       "created_at": "2027-01-01T06:44:55.864708+00:00"
+    },
+    {
+      "run_id": "20270101_203226_0a23f2",
+      "topic_key": "al-jazari-gearing-system",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "A engrenagem oculta que mudou a história para sempre",
+      "duration_sec": 79.488,
+      "youtube_video_id": "3IHhvuH3uYM",
+      "youtube_url": "https://www.youtube.com/shorts/3IHhvuH3uYM",
+      "youtube_publish_at": "2027-01-02T11:30:00+00:00",
+      "facebook_video_id": "1500723712182322",
+      "facebook_url": "https://www.facebook.com/reel/1500723712182322",
+      "facebook_publish_at": "2027-01-02T11:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T20:41:21.425917+00:00"
+    },
+    {
+      "run_id": "20270101_203226_0a23f2",
+      "topic_key": "al-jazari-gearing-system",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "La genialidad oculta de Al-Jazari que transformó la ingeniería",
+      "duration_sec": 71.904,
+      "youtube_video_id": "HrTR4pWhxJ4",
+      "youtube_url": "https://www.youtube.com/shorts/HrTR4pWhxJ4",
+      "youtube_publish_at": "2027-01-02T14:30:00+00:00",
+      "facebook_video_id": "1479378434176464",
+      "facebook_url": "https://www.facebook.com/reel/1479378434176464",
+      "facebook_publish_at": "2027-01-02T14:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T20:41:48.416434+00:00"
+    },
+    {
+      "run_id": "20270101_203226_0a23f2",
+      "topic_key": "al-jazari-gearing-system",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "How Al-Jazari Invented the Segmental Gear That Changed Mechanics Forever",
+      "duration_sec": 62.664,
+      "youtube_video_id": "9-xvLvVlbXo",
+      "youtube_url": "https://www.youtube.com/shorts/9-xvLvVlbXo",
+      "youtube_publish_at": "2027-01-02T14:00:00+00:00",
+      "facebook_video_id": "1657504028930465",
+      "facebook_url": "https://www.facebook.com/reel/1657504028930465",
+      "facebook_publish_at": "2027-01-02T14:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T20:44:52.407215+00:00"
+    },
+    {
+      "run_id": "20270101_203226_0a23f2",
+      "topic_key": "al-jazari-gearing-system",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Le génie secret d'Al-Jazari et la révolution mécanique",
+      "duration_sec": 60.456,
+      "youtube_video_id": "lKv2_4TtK7M",
+      "youtube_url": "https://www.youtube.com/shorts/lKv2_4TtK7M",
+      "youtube_publish_at": "2027-01-02T08:30:00+00:00",
+      "facebook_video_id": "4607741926160482",
+      "facebook_url": "https://www.facebook.com/reel/4607741926160482",
+      "facebook_publish_at": "2027-01-02T08:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T20:50:12.289125+00:00"
+    },
+    {
+      "run_id": "20270101_203226_0a23f2",
+      "topic_key": "al-jazari-gearing-system",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Das verlorene Zahnrad, das die Welt veränderte",
+      "duration_sec": 72.36,
+      "youtube_video_id": "kx-tFZrTTzg",
+      "youtube_url": "https://www.youtube.com/shorts/kx-tFZrTTzg",
+      "youtube_publish_at": "2027-01-02T08:00:00+00:00",
+      "facebook_video_id": "1495442299469066",
+      "facebook_url": "https://www.facebook.com/reel/1495442299469066",
+      "facebook_publish_at": "2027-01-02T08:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T20:52:32.562940+00:00"
+    },
+    {
+      "run_id": "20270101_203226_0a23f2",
+      "topic_key": "al-jazari-gearing-system",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "中世イスラムの天才アル・ジャザリー：近代機械工学の源流となった革命的歯車",
+      "duration_sec": 78.24,
+      "youtube_video_id": "GbXS8yPjS_0",
+      "youtube_url": "https://www.youtube.com/shorts/GbXS8yPjS_0",
+      "youtube_publish_at": "2027-01-02T01:00:00+00:00",
+      "facebook_video_id": "2296589221289200",
+      "facebook_url": "https://www.facebook.com/reel/2296589221289200",
+      "facebook_publish_at": "2027-01-02T01:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T20:54:01.675092+00:00"
+    },
+    {
+      "run_id": "20270101_203226_0a23f2",
+      "topic_key": "al-jazari-gearing-system",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "유럽 산업혁명을 600년 앞선 천재 공학자, 알 자자리의 기적의 톱니바퀴",
+      "duration_sec": 74.064,
+      "youtube_video_id": "aw_VAKwgVuY",
+      "youtube_url": "https://www.youtube.com/shorts/aw_VAKwgVuY",
+      "youtube_publish_at": "2027-01-02T01:30:00+00:00",
+      "facebook_video_id": "1180573081264024",
+      "facebook_url": "https://www.facebook.com/reel/1180573081264024",
+      "facebook_publish_at": "2027-01-02T01:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-01T20:56:38.230133+00:00"
     }
   ],
   "job_locks": {},
@@ -6260,6 +6452,14 @@
       "message": "Generated topic: The Banu Musa Brothers and the Hydro-Automatic Valve",
       "metadata": {},
       "created_at": "2027-01-01T04:32:21.832847+00:00"
+    },
+    {
+      "run_id": "20270101_203226_0a23f2",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Al-Jazari and the Revolutionary Segmental Gear",
+      "metadata": {},
+      "created_at": "2027-01-01T20:32:34.177114+00:00"
     }
   ],
   "first_commented_records": {
@@ -6439,6 +6639,69 @@
       "youtube_publish_at": "2027-01-02T00:30:00+00:00",
       "facebook_video_id": "1498121298368829",
       "facebook_publish_at": "2027-01-02T00:30:00+00:00"
+    },
+    {
+      "language_code": "pt",
+      "topic_key": "al-jazari-gearing-system",
+      "title": "A engrenagem oculta que mudou a história para sempre",
+      "youtube_video_id": "3IHhvuH3uYM",
+      "youtube_publish_at": "2027-01-02T11:30:00+00:00",
+      "facebook_video_id": "1500723712182322",
+      "facebook_publish_at": "2027-01-02T11:30:00+00:00"
+    },
+    {
+      "language_code": "es",
+      "topic_key": "al-jazari-gearing-system",
+      "title": "La genialidad oculta de Al-Jazari que transformó la ingeniería",
+      "youtube_video_id": "HrTR4pWhxJ4",
+      "youtube_publish_at": "2027-01-02T14:30:00+00:00",
+      "facebook_video_id": "1479378434176464",
+      "facebook_publish_at": "2027-01-02T14:30:00+00:00"
+    },
+    {
+      "language_code": "en",
+      "topic_key": "al-jazari-gearing-system",
+      "title": "How Al-Jazari Invented the Segmental Gear That Changed Mechanics Forever",
+      "youtube_video_id": "9-xvLvVlbXo",
+      "youtube_publish_at": "2027-01-02T14:00:00+00:00",
+      "facebook_video_id": "1657504028930465",
+      "facebook_publish_at": "2027-01-02T14:00:00+00:00"
+    },
+    {
+      "language_code": "fr",
+      "topic_key": "al-jazari-gearing-system",
+      "title": "Le génie secret d'Al-Jazari et la révolution mécanique",
+      "youtube_video_id": "lKv2_4TtK7M",
+      "youtube_publish_at": "2027-01-02T08:30:00+00:00",
+      "facebook_video_id": "4607741926160482",
+      "facebook_publish_at": "2027-01-02T08:30:00+00:00"
+    },
+    {
+      "language_code": "de",
+      "topic_key": "al-jazari-gearing-system",
+      "title": "Das verlorene Zahnrad, das die Welt veränderte",
+      "youtube_video_id": "kx-tFZrTTzg",
+      "youtube_publish_at": "2027-01-02T08:00:00+00:00",
+      "facebook_video_id": "1495442299469066",
+      "facebook_publish_at": "2027-01-02T08:00:00+00:00"
+    },
+    {
+      "language_code": "ja",
+      "topic_key": "al-jazari-gearing-system",
+      "title": "中世イスラムの天才アル・ジャザリー：近代機械工学の源流となった革命的歯車",
+      "youtube_video_id": "GbXS8yPjS_0",
+      "youtube_publish_at": "2027-01-02T01:00:00+00:00",
+      "facebook_video_id": "2296589221289200",
+      "facebook_publish_at": "2027-01-02T01:00:00+00:00"
+    },
+    {
+      "language_code": "ko",
+      "topic_key": "al-jazari-gearing-system",
+      "title": "유럽 산업혁명을 600년 앞선 천재 공학자, 알 자자리의 기적의 톱니바퀴",
+      "youtube_video_id": "aw_VAKwgVuY",
+      "youtube_publish_at": "2027-01-02T01:30:00+00:00",
+      "facebook_video_id": "1180573081264024",
+      "facebook_publish_at": "2027-01-02T01:30:00+00:00"
     }
   ]
 }
