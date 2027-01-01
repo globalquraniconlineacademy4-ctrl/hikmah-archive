@@ -6263,8 +6263,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:1174230512013040": "2026-12-29T14:16:08.992985+00:00",
-    "fb:1872503163950588": "2026-12-29T14:16:08.992985+00:00",
     "fb:1871312444532463": "2026-12-29T15:02:50.170226+00:00",
     "fb:2587987501683937": "2026-12-29T16:33:03.044821+00:00",
     "fb:2238074500399859": "2026-12-29T19:02:49.219981+00:00",
@@ -6326,7 +6324,8 @@
     "fb:1031093819586144": "2027-01-01T11:32:40.778884+00:00",
     "fb:29961380963527456": "2027-01-01T13:02:38.941016+00:00",
     "fb:1875051233805181": "2027-01-01T14:16:04.203201+00:00",
-    "fb:1153147030883471": "2027-01-01T14:16:04.203201+00:00"
+    "fb:1153147030883471": "2027-01-01T14:16:04.203201+00:00",
+    "fb:2768304596966850": "2027-01-01T15:02:41.871940+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -6342,7 +6341,6 @@
       "Gente, é genial ver como os irmãos Banu Musa criaram aquelas engrenagens e cilindros intercambiáveis para fazer o primeiro instrumento musical programável da história no século IX. Você já conhecia essa ancestralidade tecnológica por trás das nossas caixas de música modernas? 🎶"
     ],
     "es": [
-      "Me vuela la cabeza pensar cómo Al-Jazari logró programar autómatas tan complejos y precisos usando solo agua, poleas y contrapesos hace ochocientos años. ¿Te imaginas lo que habría diseñado con la tecnología que tenemos hoy? 🕰️",
       "Me fascina cómo Mimar Sinan usó la acústica y la física del sonido para que cada recitación en la Mezquita de Solimán llegara clara a cada rincón sin necesidad de amplificación. ¿Se te ocurre alguna otra obra arquitectónica antigua que haya integrado la ciencia del sonido de una forma tan brillante? 🕌",
       "Me vuela la cabeza pensar cómo levantaron este santuario en medio del desierto usando columnas romanas recicladas que cuentan historias de mil civilizaciones. ¿Te imaginas caminar bajo ese mar de arcos y sentir el eco de más de mil años de historia? 🏛️",
       "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar una lámina universal capaz de funcionar en cualquier parte del mundo sin importar las coordenadas. ¿Te imaginas el nivel de ingenio que se necesitaba para meter todo el cosmos en una sola pieza de metal? 🧭",
@@ -6351,7 +6349,8 @@
       "Me impresiona ver cómo Al-Jazari combinó el arte y la ingeniería para hacer que ese gigantesco reloj de agua contara las horas con figuras en movimiento. ¿Cuál de todos sus inventos mecánicos te sorprende más? 💧",
       "Me vuela la cabeza pensar cómo Al-Jazari logró cambiar el flujo del agua una y otra vez usando solo la gravedad y unos ingeniosos sifones ocultos. ¿Te imaginas ver esta fuente en directo en pleno siglo XIII sin entender nada de física? ⛲",
       "Me vuela la cabeza pensar cómo Al-Jazari logró regular el flujo constante del agua para marcar las horas con tanta exactitud usando solo la gravedad en el siglo XIII. ¿Te imaginas el nivel de paciencia y geometría que había detrás de cada engranaje? ⚙️",
-      "Me vuela la cabeza pensar cómo Jamshid al-Kashi logró calcular las funciones trigonométricas y la geometría de los mocárabes con tanta precisión siglos antes de las computadoras. ¿Cuál detalle de estas cúpulas te sorprendió más? 📐"
+      "Me vuela la cabeza pensar cómo Jamshid al-Kashi logró calcular las funciones trigonométricas y la geometría de los mocárabes con tanta precisión siglos antes de las computadoras. ¿Cuál detalle de estas cúpulas te sorprendió más? 📐",
+      "Me vuela la cabeza pensar cómo los hermanos Banu Musa lograron programar melodías automáticas usando cilindros de clavijas y vapor hace más de mil años. ¿Te imaginas escuchar este órgano mecánico sonando en una corte medieval sin ver a ningún músico tocar? 🎶"
     ],
     "en": [
       "It’s incredible how Sinan tested the acoustics in Süleymaniye by whispering from the back of the hall and actually hearing it bounce off every single dome. Have you ever noticed just how peaceful the atmosphere feels inside compared to the busy streets outside? 🕌",
@@ -6415,15 +6414,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "banu-musa-mechanical-organ",
-      "title": "Los Hermanos Banu Musa y el Órgano Mecánico Programable",
-      "youtube_video_id": "kku1VWskM7I",
-      "youtube_publish_at": "2027-01-01T14:30:00+00:00",
-      "facebook_video_id": "2768304596966850",
-      "facebook_publish_at": "2027-01-01T14:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-marwazi-timing-sun",
