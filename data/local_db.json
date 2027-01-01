@@ -6324,7 +6324,8 @@
     "fb:1492129212490687": "2027-01-01T08:44:34.907611+00:00",
     "fb:956209180815742": "2027-01-01T11:02:39.226545+00:00",
     "fb:1178684804939637": "2027-01-01T11:32:40.778884+00:00",
-    "fb:1031093819586144": "2027-01-01T11:32:40.778884+00:00"
+    "fb:1031093819586144": "2027-01-01T11:32:40.778884+00:00",
+    "fb:29961380963527456": "2027-01-01T13:02:38.941016+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -6376,7 +6377,6 @@
       "Franchement, voir ces tuyaux et cylindres programmables jouer de la musique tout seuls dès le IXe siècle, c'est bluffant de créativité. Est-ce que vous imaginiez que les bases de la programmation et de la robotique musicale étaient déjà posées il y a plus de mille ans ? 🎵"
     ],
     "de": [
-      "Es ist unglaublich, wie Al-Dschasari damals allein mit fließendem Wasser, Seilen und Automatikgetrieben diese riesige Schlossuhr zum Leben erweckt hat. Hättet ihr gedacht, dass man schon im Mittelalter so komplexe mechanische Abläufe ganz ohne Strom programmieren konnte? ⚙️",
       "Es ist einfach unglaublich, wie Mimar Sinan damals die Akustik der Süleymaniye-Moschee so perfekt berechnet hat, dass man jede Predigt von jedem Platz aus klar hören konnte. Hättet ihr gedacht, dass er dafür sogar hohle Tongefäße in die Wände eingebaut hat? 🏛️",
       "Es ist wirklich beeindruckend, wie die Erbauer der Großen Moschee von Kairouan antike römische Säulen so harmonisch in dieses riesige, spirituelle Bauwerk integriert haben. Hättet ihr gedacht, dass viele dieser recycelten Säulen bis heute die Jahrtaushnte überdauert haben? 🏛️",
       "Es ist echt faszinierend, wie Al-Zarqali mit der Safiha ein Astrolabium erfunden hat, das für jeden Breitengrad funktionierte, ohne dass man die Scheibe wechseln musste. Hättet ihr gedacht, dass man im islamischen Spanien schon im 11. Jahrhundert so universal und geräteübergreifend denken konnte? 🧭",
@@ -6385,7 +6385,8 @@
       "Es ist absolut faszinierend, wie Al-Jazari allein durch clevere Wasserführung und Mechanik diesen Brunnen erschaffen hat, der seine Form wie von Zauberhand selbst verändert. Hättet ihr gewusst, dass seine genialen Automaten aus dem 13. Jahrhundert oft als die Wiege der modernen Robotik gelten? ⛲",
       "Es ist wirklich faszinierend, wie Al-Jazari vor Jahrhunderten allein mit cleverer Hydrodynamik und einer automatischen Wasserregelung den Lauf der Zeit so präzise steuern konnte. Hättet ihr gewusst, dass seine genialen Mechanismen zur Wasseruhr oft als der Ursprung der modernen Regelungstechnik gelten? ⏳",
       "Es ist wirklich faszinierend, wie Al-Kashi damals die komplexen dreidimensionalen Formen der Muqarnas mit so präziser Geometrie und mathematischen Formeln berechnen konnte. Hättet ihr gedacht, dass hinter diesen scheinbar verspielten Ornamenten an den Wölbungen so eine exakte ingenieurstechnische Planung steckt? 📐",
-      "Es ist echt faszinierend, wie die Banu Musa Brüder im 9. Jahrhundert mit ausgetüftelten Stiften und Walzen bereits Musikstücke auf ihrer mechanischen Orgel vorprogrammieren konnten. Hättet ihr gedacht, dass die Idee zu den ersten programmierbaren Maschinen und Robotern schon so alt ist? 🎶"
+      "Es ist echt faszinierend, wie die Banu Musa Brüder im 9. Jahrhundert mit ausgetüftelten Stiften und Walzen bereits Musikstücke auf ihrer mechanischen Orgel vorprogrammieren konnten. Hättet ihr gedacht, dass die Idee zu den ersten programmierbaren Maschinen und Robotern schon so alt ist? 🎶",
+      "Es ist wirklich faszinierend, wie Habash al-Hasib damals mit seinen mathematischen Formeln und astronomischen Tabellen die exakten Zeiten für die islamischen Gebete bestimmen konnte. Hättet ihr gedacht, dass man im 9. Jahrhundert die Bewegung der Sonne schon so präzise für den Alltag berechnet hat? ☀️"
     ],
     "ja": [
       "どの緯度でも使えるなんて、何世紀も昔にそんな万能な道具を考え出すアル・ザルカリの発想力には本当に驚かされますよね。皆さんは、昔の人の発明の中で「どうしてそんなアイデアが思いついたんだろう」と一番感心してしまうものは何ですか？🧭",
@@ -6457,15 +6458,6 @@
       "youtube_publish_at": "2027-01-01T19:00:00+00:00",
       "facebook_video_id": "1162256646607271",
       "facebook_publish_at": "2027-01-01T19:00:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "al-marwazi-timing-sun",
-      "title": "Habash al-Hasib: Meister der islamischen Astronomie",
-      "youtube_video_id": "CcWvXieQWes",
-      "youtube_publish_at": "2027-01-01T13:00:00+00:00",
-      "facebook_video_id": "29961380963527456",
-      "facebook_publish_at": "2027-01-01T13:00:00+00:00"
     },
     {
       "language_code": "fr",
