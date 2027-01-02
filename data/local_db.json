@@ -6524,7 +6524,8 @@
     "fb:1645989670615690": "2027-01-01T19:02:46.335119+00:00",
     "fb:4773642706115818": "2027-01-01T19:02:46.335119+00:00",
     "fb:2003509324322270": "2027-01-01T19:32:40.014140+00:00",
-    "fb:1913335099680025": "2027-01-01T22:32:09.283360+00:00"
+    "fb:1913335099680025": "2027-01-01T22:32:09.283360+00:00",
+    "fb:1498121298368829": "2027-01-02T00:32:39.049977+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -6552,7 +6553,6 @@
       "Me impresiona ver cómo Habash al-Hasib logró calcular las horas exactas de oración y las posiciones del sol usando solo astrolabios y fórmulas matemáticas hace tantos siglos. ¿Te imaginas el nivel de precisión que tenían los astrónomos musulmanes para medir el tiempo sin ninguna tecnología moderna? ☀️"
     ],
     "en": [
-      "Walking through the courtyard pillars of Kairouan and realizing every single column was salvaged from ancient Roman and Byzantine sites is just surreal. Have you ever visited a historic landmark that completely repurposed older ruins like this? 🏛️",
       "It’s fascinating how Al-Zarqali managed to map the entire sky for any latitude on a single flat plate instead of needing a different astrolabe for every city. Have you ever tried using a traditional map or compass when traveling without any digital tech? 🧭",
       "It’s incredible how Al-Kashi managed to compute complex planetary orbits in the 15th century using an entirely mechanical wooden plate instead of digital software. Have you ever tried using an analog tool to solve a math or navigation problem? ⚙️",
       "It’s amazing how Al-Farghani used the clever design of the Rhoda Nilometer to accurately predict the seasonal floods that sustained Cairo's entire agricultural cycle. Have you ever visited an ancient engineering site that completely changed how you view the ingenuity of past generations? 🌊",
@@ -6561,7 +6561,8 @@
       "It’s wild how Al-Jazari used that oscillating water tank to keep a clock ticking with absolute precision. Have you ever tried tinkering with a pendulum or gears just to see how mechanical timing actually works? ⏳",
       "It’s incredible how Al-Kashi used pure geometry to figure out the exact curved bricks needed to build those stunning 3D muqarnas ceilings. Have you ever looked up at an intricate dome or ceiling and wondered how anyone even begins to calculate something so complex? 📐",
       "It’s fascinating how the Banu Musa managed to program interchangeable melodies on a mechanical organ way back in the 9th century using pinned cylinders. Have you ever tried tinkering with a music box or an instrument to figure out how it makes a tune? 🎶",
-      "It’s fascinating how Habash al-Hasib used precise trigonometric tables and shadow lengths to calculate prayer times with such incredible accuracy way back in the 9th century. Have you ever tried tracking the sun's position or shadows yourself to figure out the exact time of day? ☀️"
+      "It’s fascinating how Habash al-Hasib used precise trigonometric tables and shadow lengths to calculate prayer times with such incredible accuracy way back in the 9th century. Have you ever tried tracking the sun's position or shadows yourself to figure out the exact time of day? ☀️",
+      "It’s amazing how the Banu Musa used clever counterweights and air pressure to make their vessels automatically switch liquids all on their own. Have you ever tried tinkering with pipes or water flow just to see how gravity can do the work for you? 🚰"
     ],
     "fr": [
       "Franchement, voir Al-Zarqali s'affranchir des limites des astrolabes traditionnels en inventant cette fameuse *safiha* universelle utilisable sous n'importe quelle latitude, ça force l'admiration. Est-ce que vous saviez que cette innovation majeure d'Al-Andalus allait simplifier l'astronomie pour des siècles ? 🧭",
@@ -6621,15 +6622,6 @@
       "youtube_publish_at": "2027-01-02T01:00:00+00:00",
       "facebook_video_id": "1198785505904131",
       "facebook_publish_at": "2027-01-02T01:00:00+00:00"
-    },
-    {
-      "language_code": "en",
-      "topic_key": "banu-musa-hydro-automatic-valves",
-      "title": "The Banu Musa Brothers and the Genius of the Hydro-Automatic Valve",
-      "youtube_video_id": "nKeiJ5DmI78",
-      "youtube_publish_at": "2027-01-02T00:30:00+00:00",
-      "facebook_video_id": "1498121298368829",
-      "facebook_publish_at": "2027-01-02T00:30:00+00:00"
     },
     {
       "language_code": "pt",
