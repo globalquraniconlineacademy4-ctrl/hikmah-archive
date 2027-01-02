@@ -282,6 +282,13 @@
       "category": "Muslim Scientists & Inventions",
       "video_mode": "short",
       "created_at": "2027-01-01T20:32:33.393373+00:00"
+    },
+    {
+      "topic_key": "forgotten-wonders-part-1-the-rotary-water-pump-of-taqi-al-din",
+      "topic_title": "Forgotten Wonders — Part 1: The Rotary Water Pump of Taqi al-Din",
+      "category": "Muslim Scientists & Inventions",
+      "video_mode": "short",
+      "created_at": "2027-01-02T01:31:50.113930+00:00"
     }
   ],
   "used_media_ids": [
@@ -1718,6 +1725,72 @@
       "media_id": "1980350",
       "query": "islamic architecture dome historic",
       "used_at": "2027-01-01T20:32:45.816118+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "5573670",
+      "query": "brass astrolabe mechanism vintage",
+      "used_at": "2027-01-02T01:31:51.459756+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2752773",
+      "query": "ancient manuscript pages arabic",
+      "used_at": "2027-01-02T01:31:51.983360+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "223780",
+      "query": "antique gears machinery metal",
+      "used_at": "2027-01-02T01:31:52.989999+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4952834",
+      "query": "ancient water channel stone",
+      "used_at": "2027-01-02T01:31:53.555487+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2515657",
+      "query": "vintage brass pipes metal",
+      "used_at": "2027-01-02T01:31:54.336238+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "4353082",
+      "query": "indoor stone fountain water",
+      "used_at": "2027-01-02T01:31:54.880828+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6925617",
+      "query": "islamic architecture",
+      "used_at": "2027-01-02T01:31:55.489931+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "2431674",
+      "query": "arabic calligraphy parchment",
+      "used_at": "2027-01-02T01:31:56.034746+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "6930538",
+      "query": "historic stone archway night",
+      "used_at": "2027-01-02T01:31:57.308135+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "3043916",
+      "query": "islamic geometric dome ceiling",
+      "used_at": "2027-01-02T01:31:58.288355+00:00"
+    },
+    {
+      "provider": "pixabay",
+      "media_id": "8328078",
+      "query": "islamic architecture dome historic",
+      "used_at": "2027-01-02T01:31:59.144975+00:00"
     }
   ],
   "videos": [
@@ -5953,6 +6026,125 @@
       "facebook_publish_at": "2027-01-02T01:30:00+00:00",
       "status": "scheduled",
       "created_at": "2027-01-01T20:56:38.230133+00:00"
+    },
+    {
+      "run_id": "20270102_013144_4951fb",
+      "topic_key": "forgotten-wonders-part-1-the-rotary-water-pump-of-taqi-al-din",
+      "language_code": "pt",
+      "region": "west",
+      "video_mode": "short",
+      "title": "A Incrível Bomba Hidráulica de Taqi al-Din que Antecipou Séculos",
+      "duration_sec": 64.416,
+      "youtube_video_id": "N_N6zmnkadw",
+      "youtube_url": "https://www.youtube.com/shorts/N_N6zmnkadw",
+      "youtube_publish_at": "2027-01-02T16:30:00+00:00",
+      "facebook_video_id": "1878075713447684",
+      "facebook_url": "https://www.facebook.com/reel/1878075713447684",
+      "facebook_publish_at": "2027-01-02T16:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-02T01:45:36.260447+00:00"
+    },
+    {
+      "run_id": "20270102_013144_4951fb",
+      "topic_key": "forgotten-wonders-part-1-the-rotary-water-pump-of-taqi-al-din",
+      "language_code": "es",
+      "region": "west",
+      "video_mode": "short",
+      "title": "La bomba hidráulica de seis cilindros que anticipó la era moderna",
+      "duration_sec": 65.832,
+      "youtube_video_id": "OBqEDbosaZ0",
+      "youtube_url": "https://www.youtube.com/shorts/OBqEDbosaZ0",
+      "youtube_publish_at": "2027-01-02T19:30:00+00:00",
+      "facebook_video_id": "1825102791904685",
+      "facebook_url": "https://www.facebook.com/reel/1825102791904685",
+      "facebook_publish_at": "2027-01-02T19:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-02T01:45:43.731445+00:00"
+    },
+    {
+      "run_id": "20270102_013144_4951fb",
+      "topic_key": "forgotten-wonders-part-1-the-rotary-water-pump-of-taqi-al-din",
+      "language_code": "en",
+      "region": "west",
+      "video_mode": "short",
+      "title": "The 16th-Century Rotary Water Pump That Preceded Modern Engineering",
+      "duration_sec": 60.624,
+      "youtube_video_id": "azlqoitxV2s",
+      "youtube_url": "https://www.youtube.com/shorts/azlqoitxV2s",
+      "youtube_publish_at": "2027-01-02T19:00:00+00:00",
+      "facebook_video_id": "1894990778345487",
+      "facebook_url": "https://www.facebook.com/reel/1894990778345487",
+      "facebook_publish_at": "2027-01-02T19:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-02T01:46:14.509153+00:00"
+    },
+    {
+      "run_id": "20270102_013144_4951fb",
+      "topic_key": "forgotten-wonders-part-1-the-rotary-water-pump-of-taqi-al-din",
+      "language_code": "fr",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Le secret mécanique oublié de Taqi al-Din",
+      "duration_sec": 63.384,
+      "youtube_video_id": "Op5Cf77ZGG4",
+      "youtube_url": "https://www.youtube.com/shorts/Op5Cf77ZGG4",
+      "youtube_publish_at": "2027-01-02T13:30:00+00:00",
+      "facebook_video_id": "1143964565334362",
+      "facebook_url": "https://www.facebook.com/reel/1143964565334362",
+      "facebook_publish_at": "2027-01-02T13:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-02T01:58:42.008453+00:00"
+    },
+    {
+      "run_id": "20270102_013144_4951fb",
+      "topic_key": "forgotten-wonders-part-1-the-rotary-water-pump-of-taqi-al-din",
+      "language_code": "de",
+      "region": "west",
+      "video_mode": "short",
+      "title": "Vergessene Wunder: Die geniale Sechszylinder-Pumpe von Taqi al-Din",
+      "duration_sec": 68.928,
+      "youtube_video_id": "wTh6cV5Qsi4",
+      "youtube_url": "https://www.youtube.com/shorts/wTh6cV5Qsi4",
+      "youtube_publish_at": "2027-01-02T13:00:00+00:00",
+      "facebook_video_id": "2465421687538032",
+      "facebook_url": "https://www.facebook.com/reel/2465421687538032",
+      "facebook_publish_at": "2027-01-02T13:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-02T01:59:49.063802+00:00"
+    },
+    {
+      "run_id": "20270102_013144_4951fb",
+      "topic_key": "forgotten-wonders-part-1-the-rotary-water-pump-of-taqi-al-din",
+      "language_code": "ja",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "近代エンジンの誕生より数世紀前、イスラム科学が到達していた驚異の6連式ポンプ",
+      "duration_sec": 73.848,
+      "youtube_video_id": "6IWNxqQZ-mI",
+      "youtube_url": "https://www.youtube.com/shorts/6IWNxqQZ-mI",
+      "youtube_publish_at": "2027-01-02T06:00:00+00:00",
+      "facebook_video_id": "1540280657969374",
+      "facebook_url": "https://www.facebook.com/reel/1540280657969374",
+      "facebook_publish_at": "2027-01-02T06:00:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-02T02:01:25.523123+00:00"
+    },
+    {
+      "run_id": "20270102_013144_4951fb",
+      "topic_key": "forgotten-wonders-part-1-the-rotary-water-pump-of-taqi-al-din",
+      "language_code": "ko",
+      "region": "asia",
+      "video_mode": "short",
+      "title": "증기 기관보다 한 세기 앞선 이슬람의 6기통 양수기 | 잊혀진 원더스 제1부",
+      "duration_sec": 73.8,
+      "youtube_video_id": "awQUwGCuUwA",
+      "youtube_url": "https://www.youtube.com/shorts/awQUwGCuUwA",
+      "youtube_publish_at": "2027-01-02T06:30:00+00:00",
+      "facebook_video_id": "1740788147481892",
+      "facebook_url": "https://www.facebook.com/reel/1740788147481892",
+      "facebook_publish_at": "2027-01-02T06:30:00+00:00",
+      "status": "scheduled",
+      "created_at": "2027-01-02T02:04:58.396913+00:00"
     }
   ],
   "job_locks": {},
@@ -6460,6 +6652,14 @@
       "message": "Generated topic: Al-Jazari and the Revolutionary Segmental Gear",
       "metadata": {},
       "created_at": "2027-01-01T20:32:34.177114+00:00"
+    },
+    {
+      "run_id": "20270102_013144_4951fb",
+      "level": "INFO",
+      "module": "pipeline",
+      "message": "Generated topic: Forgotten Wonders — Part 1: The Rotary Water Pump of Taqi al-Din",
+      "metadata": {},
+      "created_at": "2027-01-02T01:31:50.546172+00:00"
     }
   ],
   "first_commented_records": {

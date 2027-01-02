@@ -1,20 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-30T01:33:11.782125+00:00",
-      "bg_hash": "cad258e64cf3173d4168af67a0104106",
-      "prompt": "A single grand octagonal marble column standing inside a ancient subterranean stone chamber, illuminated by warm antique gold lantern light reflecting on dark navy blue water, highly detailed geometric Islamic arches, photorealistic cinematic lighting, no people, no text",
-      "headlines": [
-        "INGENIERÍA DEL NILO",
-        "Dominando o Nilo",
-        "Engineering the Nile",
-        "LE GÉNIE DU NIL",
-        "DAS MEISTERWERK AM NIL",
-        "ナイルを操る測量術",
-        "나일강의 거대한 설계"
-      ]
-    },
-    {
       "ts": "2026-12-30T04:41:20.709596+00:00",
       "bg_hash": "ab34f11e9d447ff6257d585033e9a586",
       "prompt": "An intricate medieval brass mechanical gear assembly under dramatic dark navy blue and antique gold lighting, no people, no animals, no text",
@@ -129,6 +115,20 @@
         "Die verborgene Mechanik",
         "隠された歯車",
         "숨겨진 기어"
+      ]
+    },
+    {
+      "ts": "2027-01-02T01:31:59.316630+00:00",
+      "bg_hash": "839c0a8af43b83644c97e6595bed5b9f",
+      "prompt": "A single intricate brass mechanical gear and piston model with dramatic lighting, Dark Navy Blue and Antique Gold, no people, no animals, no text",
+      "headlines": [
+        "Bomba de Seis Cilindros",
+        "Bomba de Émbolos",
+        "Taqi al-Din's Pump",
+        "La pompe à six cylindres",
+        "Sechszylinder Wunderpumpe",
+        "六連式ポンプ",
+        "6기통 양수기의 비밀"
       ]
     }
   ]
