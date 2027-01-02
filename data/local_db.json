@@ -6797,8 +6797,6 @@
     }
   ],
   "first_commented_records": {
-    "fb:2208335837223895": "2026-12-30T14:16:12.276766+00:00",
-    "fb:1708602364294835": "2026-12-30T14:16:12.276766+00:00",
     "fb:2177370089530360": "2026-12-30T15:02:46.611639+00:00",
     "fb:2366583220798008": "2026-12-30T16:33:01.435578+00:00",
     "fb:29967110342885240": "2026-12-30T19:02:56.766968+00:00",
@@ -6860,7 +6858,8 @@
     "fb:2120977021938935": "2027-01-02T11:32:40.697314+00:00",
     "fb:2465421687538032": "2027-01-02T13:02:37.754377+00:00",
     "fb:1657504028930465": "2027-01-02T14:16:03.140827+00:00",
-    "fb:1143964565334362": "2027-01-02T14:16:03.140827+00:00"
+    "fb:1143964565334362": "2027-01-02T14:16:03.140827+00:00",
+    "fb:1479378434176464": "2027-01-02T15:02:45.600768+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -6876,7 +6875,6 @@
       "Gente, é fascinante como Al-Jazari conseguiu encaixar tantas engrenagens engenhosas dentro do famoso relógio do elefante para automatizar todo aquele mecanismo no século XIII. Você já conhecia essa engrenagem oculta que revolucionou a história da engenharia mecânica? ⚙️"
     ],
     "es": [
-      "Me vuela la cabeza pensar cómo Al-Zarqali logró diseñar una lámina universal capaz de funcionar en cualquier parte del mundo sin importar las coordenadas. ¿Te imaginas el nivel de ingenio que se necesitaba para meter todo el cosmos en una sola pieza de metal? 🧭",
       "Me vuela la cabeza pensar cómo Al-Kashí logró calcular las posiciones de los astros con tanta precisión usando solo engranajes y tablas hace seiscientos años. ¿Te imaginas lo que habría hecho si hubiera tenido la tecnología actual en sus manos? ⚙️",
       "Me vuela la cabeza pensar cómo Al-Farghani logró calcular con tanta exactitud las crecidas del Nilo midiendo el agua desde la isla de Rhoda hace más de mil años. ¿Te imaginas el nivel de ingeniería y observación que se necesitaba para descifrar los secretos de un río tan inmenso en esa época? 🌊",
       "Me impresiona ver cómo Al-Jazari combinó el arte y la ingeniería para hacer que ese gigantesco reloj de agua contara las horas con figuras en movimiento. ¿Cuál de todos sus inventos mecánicos te sorprende más? 💧",
@@ -6885,7 +6883,8 @@
       "Me vuela la cabeza pensar cómo Jamshid al-Kashi logró calcular las funciones trigonométricas y la geometría de los mocárabes con tanta precisión siglos antes de las computadoras. ¿Cuál detalle de estas cúpulas te sorprendió más? 📐",
       "Me vuela la cabeza pensar cómo los hermanos Banu Musa lograron programar melodías automáticas usando cilindros de clavijas y vapor hace más de mil años. ¿Te imaginas escuchar este órgano mecánico sonando en una corte medieval sin ver a ningún músico tocar? 🎶",
       "Me impresiona ver cómo Habash al-Hasib logró calcular las horas exactas de oración y las posiciones del sol usando solo astrolabios y fórmulas matemáticas hace tantos siglos. ¿Te imaginas el nivel de precisión que tenían los astrónomos musulmanes para medir el tiempo sin ninguna tecnología moderna? ☀️",
-      "Me parece increíble cómo estos genios resolvieron el reto de cambiar automáticamente el flujo del agua usando solo la presión y el ingenio hace más de mil años. ¿Te imaginas cómo habrán hecho las pruebas sin ninguna de las herramientas de precisión que tenemos hoy? 🔧"
+      "Me parece increíble cómo estos genios resolvieron el reto de cambiar automáticamente el flujo del agua usando solo la presión y el ingenio hace más de mil años. ¿Te imaginas cómo habrán hecho las pruebas sin ninguna de las herramientas de precisión que tenemos hoy? 🔧",
+      "Me fascina ver cómo Al-Jazari aplicó por primera vez el mecanismo de biela y manivela en sus engranajes para convertir movimiento circular en continuo. ¿Cuál de sus inventos mecánicos te ha impresionado más? ⚙️"
     ],
     "en": [
       "It’s incredible how Al-Kashi managed to compute complex planetary orbits in the 15th century using an entirely mechanical wooden plate instead of digital software. Have you ever tried using an analog tool to solve a math or navigation problem? ⚙️",
@@ -6949,15 +6948,6 @@
     ]
   },
   "pending_first_comments": [
-    {
-      "language_code": "es",
-      "topic_key": "al-jazari-gearing-system",
-      "title": "La genialidad oculta de Al-Jazari que transformó la ingeniería",
-      "youtube_video_id": "HrTR4pWhxJ4",
-      "youtube_publish_at": "2027-01-02T14:30:00+00:00",
-      "facebook_video_id": "1479378434176464",
-      "facebook_publish_at": "2027-01-02T14:30:00+00:00"
-    },
     {
       "language_code": "es",
       "topic_key": "al-jazari-automatic-pitcher",
