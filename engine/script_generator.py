@@ -168,7 +168,7 @@ MANDATORY RULES (STRICTLY HALAL, FACELESS & ACCURATE):
 {forbidden_block}
 3. ACCURACY: Use ONLY verified facts from the Qur'an, Sahih Hadith, or established academic/Islamic history (e.g., House of Wisdom, Al-Khwarizmi, Ibn al-Haytham, Fatima al-Fihri, Al-Jazari, Cordoba, Samarkand, Ottoman architecture, etc.). Zero fabricated stories, zero exaggeration, zero clickbait.
 4. STRICTLY FACELESS VISUALS: Every scene's `visual_prompt` (including legacy/ending scenes) MUST depict ONLY inanimate, dignified Islamic/historical subjects matching that exact sentence: geometric domes, historic mosques, illuminated Arabic calligraphy, ancient parchment manuscripts, brass astrolabes, fountains, or ancient maps.
-   - NEVER include humans, faces, silhouettes, animals, backpacks, mountains/hiking, modern stairs/escalators, pagoda, torii, east asian gate, lantern, bamboo temple, generic courtyard, or neon/glitch effects in `visual_prompt` or `pixabay_query`.
+   - NEVER include humans, faces, silhouettes, animals, backpacks, mountains/hiking, modern stairs/escalators, pipe lamps, lightbulbs, typewriters, ship wheels/nautical compasses, pagoda, torii, east asian gate, lantern, bamboo temple, generic courtyard, or neon/color-bar/glitch effects in `visual_prompt` or `pixabay_query`.
    - Use Dark Navy Blue (#0A1128) and Antique Gold (#D4AF37) cinematic lighting cues.
 5. AMBIENT AUDIO: For each scene, pick `ambient_sfx` ONLY from: "wind", "rain", "ocean", "space", "whoosh". (NO music, NO instruments).
 6. HIGH-RETENTION HOOK ({hook_name}) & CLOSING COMMENT-CTA RULES:

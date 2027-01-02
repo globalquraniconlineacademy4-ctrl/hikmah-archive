@@ -44,12 +44,14 @@ class VideoComposer:
         clip_paths: List[Path] = []
         segment_durations: List[float] = []
 
-        # Split scenes > 3.5s into 2.5-3.5s segments so motion/visual shifts every 2.5-3.5s
+        # Shorts: split > 3.5s into 2.5-3.5s cuts; Long-form: split > 5.5s into 3.5-5.5s cuts
+        max_shot_sec = 3.5 if spec.is_short else 5.5
+        target_cut_sec = 3.0 if spec.is_short else 4.5
         raw_segments: List[tuple[int, float, int]] = []
         for idx, timing in enumerate(scene_timings):
             sn = int(timing["scene_number"])
             dur = max(1.0, float(timing["duration_sec"]))
-            if dur <= 3.5:
+            if dur <= max_shot_sec:
                 preset = (idx + lang_offset) % len(KEN_BURNS_PRESETS)
                 if idx == len(scene_timings) - 1 and len(scene_timings) >= 3:
                     # Ensure closing segment never mirrors opening or previous preset
@@ -59,8 +61,7 @@ class VideoComposer:
                         preset = (preset + 1) % len(KEN_BURNS_PRESETS)
                 raw_segments.append((sn, dur, preset))
             else:
-                n_parts = max(2, int(round(dur / 3.0)))
-                part_dur = max(2.5, min(3.5, dur / n_parts)) if dur / n_parts >= 2.5 else dur / n_parts
+                n_parts = max(2, int(round(dur / target_cut_sec)))
                 for p_idx in range(n_parts):
                     preset = (idx + p_idx + lang_offset) % len(KEN_BURNS_PRESETS)
                     raw_segments.append((sn, dur / n_parts, preset))
@@ -188,10 +189,15 @@ class VideoComposer:
 
         if watermark_png.is_file():
             wm_size = 110 if spec.is_short else 120
-            wm_pos = f"W-w-36:H-h-140" if spec.is_short else "W-w-44:36"
+            wm_pos = "W-w-36:H-h-140" if spec.is_short else "W-w-44:36"
+            scrim_box = (
+                "drawbox=x=W-158:y=H-262:w=134:h=134:color=0x060B18@0.58:t=fill"
+                if spec.is_short
+                else "drawbox=x=W-176:y=24:w=144:h=144:color=0x060B18@0.55:t=fill"
+            )
             filter_complex = (
-                f"[0:v]vignette=PI/5,subtitles='{ass_escaped}'[subv];"
-                f"[2:v]scale={wm_size}:{wm_size},format=rgba,colorchannelmixer=aa=0.68[wm];"
+                f"[0:v]vignette=PI/5,subtitles='{ass_escaped}',{scrim_box}[subv];"
+                f"[2:v]scale={wm_size}:{wm_size},format=rgba,colorchannelmixer=aa=0.85[wm];"
                 f"[subv][wm]overlay={wm_pos}[vout]"
             )
             cmd = [

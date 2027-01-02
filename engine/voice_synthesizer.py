@@ -383,9 +383,20 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if len(cue_groups) >= 2 and len(cue_groups[-1]) == 1 and lang_code not in ("ja", "ko"):
             cue_groups[-2].extend(cue_groups.pop())
 
-        for group in cue_groups:
+        for idx, group in enumerate(cue_groups):
             start_ms = group[0]["start_ms"]
-            end_ms = max(group[-1]["end_ms"], start_ms + 250)
+            raw_end_ms = max(group[-1]["end_ms"], start_ms + 180)
+            if idx + 1 < len(cue_groups):
+                next_start = cue_groups[idx + 1][0]["start_ms"]
+                # Tighten subtitle-cut sync: never bleed into next cue and snap tiny <=120ms gaps
+                if raw_end_ms > next_start:
+                    end_ms = max(start_ms + 150, next_start)
+                elif next_start - raw_end_ms <= 120:
+                    end_ms = next_start
+                else:
+                    end_ms = raw_end_ms
+            else:
+                end_ms = raw_end_ms
             start_str = _format_ass_time(start_ms)
             end_str = _format_ass_time(end_ms)
             joiner = "" if lang_code in ("ja", "ko") else " "

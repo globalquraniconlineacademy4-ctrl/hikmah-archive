@@ -31,8 +31,10 @@ def sanitize_flux_prompt(raw_prompt: str) -> str:
     cleaned = re.sub(r"\s+", " ", cleaned).strip(" ,.")
     return (
         f"{cleaned}, strictly faceless, no humans, no people, no animals, no text, no watermark, "
-        "no glitch, no neon, no backpack, no mountain hiking, no modern stairs, "
-        "no pagoda, no torii, no east asian gate, no lantern, no bamboo temple, no generic courtyard, "
+        "no glitch, no color bars, no horizontal glitch, no scanlines, no neon, no backpack, "
+        "no mountain hiking, no modern stairs, no pipe lamp, no lightbulb, no typewriter, "
+        "no ship wheel, no nautical compass, no pagoda, no torii, no east asian gate, no lantern, "
+        "no bamboo temple, no generic courtyard, "
         "cinematic minimalist documentary aesthetic, dark navy blue and antique golden lighting, "
         "ultra detailed architectural photography, 8k, dignified atmosphere"
     )
@@ -52,17 +54,35 @@ class MediaFetcher:
 
     @staticmethod
     def _is_valid_image(img: Image.Image) -> bool:
-        """Reject tiny, flat/corrupt, or hyper-saturated RGB glitch frames."""
+        """Reject tiny, flat/corrupt, or horizontal color-bar / RGB glitch frames."""
         if min(img.size) < 480:
             return False
         stat = ImageStat.Stat(img)
         if sum(stat.stddev) / 3.0 < 8.0:
             return False
-        # Sample on 64x64 thumbnail to detect neon/glitch saturation spikes
-        hsv = img.resize((64, 64), Image.Resampling.BILINEAR).convert("HSV")
+        # Sample on 64x64 thumbnail to detect neon/glitch saturation spikes and horizontal color-bars
+        small = img.resize((64, 64), Image.Resampling.BILINEAR)
+        hsv = small.convert("HSV")
         pixels = list(hsv.getdata())
         neon_count = sum(1 for _, s, v in pixels if s > 215 and v > 145)
-        if neon_count / max(1, len(pixels)) > 0.35:
+        if neon_count / max(1, len(pixels)) > 0.30:
+            return False
+        # Detect horizontal glitch/color-bar bands: rows with flat hue/sat across width and sharp row-to-row hue jumps
+        rgb_px = list(small.convert("RGB").getdata())
+        glitch_rows = 0
+        for y in range(64):
+            row = rgb_px[y * 64 : (y + 1) * 64]
+            row_hsv = pixels[y * 64 : (y + 1) * 64]
+            high_sat = sum(1 for _, s, v in row_hsv if s > 200 and v > 120)
+            if high_sat >= 48:
+                # Check if row has strong artificial horizontal banding
+                diffs = sum(
+                    abs(row[x][0] - row[x - 1][0]) + abs(row[x][1] - row[x - 1][1]) + abs(row[x][2] - row[x - 1][2])
+                    for x in range(1, 64)
+                ) / 63.0
+                if diffs < 12.0 or diffs > 110.0:
+                    glitch_rows += 1
+        if glitch_rows >= 10:
             return False
         return True
 
