@@ -6858,7 +6858,11 @@
     "fb:1498121298368829": "2027-01-02T00:32:39.049977+00:00",
     "fb:1198785505904131": "2027-01-02T01:02:42.428143+00:00",
     "fb:2296589221289200": "2027-01-02T01:02:42.428143+00:00",
-    "fb:1180573081264024": "2027-01-02T02:02:37.705274+00:00"
+    "fb:1180573081264024": "2027-01-02T02:02:37.705274+00:00",
+    "fb:4607741926160482": "2027-01-02T09:02:35.130450+00:00",
+    "fb:1495442299469066": "2027-01-02T09:02:35.130450+00:00",
+    "fb:1540280657969374": "2027-01-02T09:02:35.130450+00:00",
+    "fb:1740788147481892": "2027-01-02T09:02:35.130450+00:00"
   },
   "recent_first_comments": {
     "pt": [
@@ -6898,7 +6902,6 @@
       "It’s amazing how the Banu Musa used clever counterweights and air pressure to make their vessels automatically switch liquids all on their own. Have you ever tried tinkering with pipes or water flow just to see how gravity can do the work for you? 🚰"
     ],
     "fr": [
-      "Franchement, voir Al-Zarqali s'affranchir des limites des astrolabes traditionnels en inventant cette fameuse *safiha* universelle utilisable sous n'importe quelle latitude, ça force l'admiration. Est-ce que vous saviez que cette innovation majeure d'Al-Andalus allait simplifier l'astronomie pour des siècles ? 🧭",
       "Franchement, voir Al-Kashi concevoir ce chef-d'œuvre de calcul et d'engrenages pour prédire les mouvements célestes avec autant de précision, ça force vraiment l'admiration. Est-ce que vous imaginiez que leodinateur planétaire du XVe siècle pouvait atteindre une telle complexité mécanique ? ⚙️",
       "Franchement, voir Al-Farghani calculer la crue du Nil avec une telle précision grâce au nilomètre de Rouda, ça force le respect. Est-ce que vous imaginiez que l'astronomie et l'ingénierie civile étaient à ce point connectées au IXe siècle ? 🌊",
       "Franchement, voir ce gigantesque automate à eau combiner l'art, l'astronomie et la mécanique aussi parfaitement au XIIIe siècle, ça laisse sans voix. Quel autre secret des ingénieurs arabo-musulmans aimeriez-vous qu'on explore dans une prochaine vidéo ? ⏳",
@@ -6907,10 +6910,10 @@
       "Franchement, voir Al-Kashi lier des calculs trigonométriques aussi poussés à l'art complexe des muqarnas, ça donne une toute autre perspective sur notre patrimoine. Quel autre mariage entre science et architecture islamique aimeriez-vous qu'on explore ensemble ? 📐",
       "Franchement, voir ces tuyaux et cylindres programmables jouer de la musique tout seuls dès le IXe siècle, c'est bluffant de créativité. Est-ce que vous imaginiez que les bases de la programmation et de la robotique musicale étaient déjà posées il y a plus de mille ans ? 🎵",
       "Franchement, voir Habash al-Hasib calculer les temps de prière et la trajectoire du soleil avec une telle précision géométrique, ça force l'admiration. Est-ce que vous soupçonniez que nos savants maîtrisaient déjà des tables astronomiques aussi pointues dès le IXe siècle ? ☀️",
-      "Franchement, voir ces siphons et valves autonomes alterner les flux d'eau tout seuls avec une telle précision au IXe siècle, c'est vraiment bluffant. Est-ce que vous soupçonniez que des mécanismes de commutation automatique aussi ingénieux existaient déjà il y a plus d'un millénaire ? ⚙️"
+      "Franchement, voir ces siphons et valves autonomes alterner les flux d'eau tout seuls avec une telle précision au IXe siècle, c'est vraiment bluffant. Est-ce que vous soupçonniez que des mécanismes de commutation automatique aussi ingénieux existaient déjà il y a plus d'un millénaire ? ⚙️",
+      "Franchement, voir ce système de bielles et d'engrenages transformer un mouvement rotatif en mouvement linéaire dès le XIIIe siècle, c'est tout simplement bluffant. Quel mécanisme de cet ingénieur de génie vous a le plus impressionné dans cette vidéo ? ⚙️"
     ],
     "de": [
-      "Es ist wirklich beeindruckend, wie die Erbauer der Großen Moschee von Kairouan antike römische Säulen so harmonisch in dieses riesige, spirituelle Bauwerk integriert haben. Hättet ihr gedacht, dass viele dieser recycelten Säulen bis heute die Jahrtaushnte überdauert haben? 🏛️",
       "Es ist echt faszinierend, wie Al-Zarqali mit der Safiha ein Astrolabium erfunden hat, das für jeden Breitengrad funktionierte, ohne dass man die Scheibe wechseln musste. Hättet ihr gedacht, dass man im islamischen Spanien schon im 11. Jahrhundert so universal und geräteübergreifend denken konnte? 🧭",
       "Es ist wirklich faszinierend, wie Al-Kashi damals mit seinen genialen Zahnradsystemen den Lauf der Planeten so präzise mechanisch berechnen konnte. Hättet ihr gedacht, dass man im 15. Jahrhundert schon solche komplexen analogen Computer für die Astronomie gebaut hat? ⚙️",
       "Es ist echt faszinierend, wie Al-Farghani damals mit dem Nilometer den Wasserstand so präzise vorhersagen konnte, um die Ernte zu sichern. Hättet ihr gedacht, dass diese historische Messanlage auf Rhoda bis heute als geniales Meisterwerk der Ingenieurskunst gilt? 🌊",
@@ -6919,10 +6922,10 @@
       "Es ist wirklich faszinierend, wie Al-Kashi damals die komplexen dreidimensionalen Formen der Muqarnas mit so präziser Geometrie und mathematischen Formeln berechnen konnte. Hättet ihr gedacht, dass hinter diesen scheinbar verspielten Ornamenten an den Wölbungen so eine exakte ingenieurstechnische Planung steckt? 📐",
       "Es ist echt faszinierend, wie die Banu Musa Brüder im 9. Jahrhundert mit ausgetüftelten Stiften und Walzen bereits Musikstücke auf ihrer mechanischen Orgel vorprogrammieren konnten. Hättet ihr gedacht, dass die Idee zu den ersten programmierbaren Maschinen und Robotern schon so alt ist? 🎶",
       "Es ist wirklich faszinierend, wie Habash al-Hasib damals mit seinen mathematischen Formeln und astronomischen Tabellen die exakten Zeiten für die islamischen Gebete bestimmen konnte. Hättet ihr gedacht, dass man im 9. Jahrhundert die Bewegung der Sonne schon so präzise für den Alltag berechnet hat? ☀️",
-      "Es ist wirklich faszinierend, wie die Banu Musa Brüder im 9. Jahrhundert allein durch clevere Druckverhältnisse und schlaue Rohrführung Ventile entwickelt haben, die ganz ohne Elektronik den Wasserfluss automatisch steuern konnten. Hättet ihr gedacht, dass diese genialen hydro-automatischen Mechanismen aus dem Buch der scharfsinnigen Geräte eigentlich die Vorläufer unserer heutigen Regeltechnik sind? 💧"
+      "Es ist wirklich faszinierend, wie die Banu Musa Brüder im 9. Jahrhundert allein durch clevere Druckverhältnisse und schlaue Rohrführung Ventile entwickelt haben, die ganz ohne Elektronik den Wasserfluss automatisch steuern konnten. Hättet ihr gedacht, dass diese genialen hydro-automatischen Mechanismen aus dem Buch der scharfsinnigen Geräte eigentlich die Vorläufer unserer heutigen Regeltechnik sind? 💧",
+      "Es ist wirklich beeindruckend, wie Al-Jazari damals mit seinen Kurbelwellen und Zahnrädern den Grundstein für die moderne Maschinentechnik gelegt hat. Hättet ihr gedacht, dass die genialen Erfindungen aus dem Buch des Wissens mechanischer Kunst bis heute in jedem Auto und jeder Fabrik stecken? ⚙️"
     ],
     "ja": [
-      "コンピュータなんて無い時代に、複雑な天体の動きを歯車と計算だけで解き明かしてしまうアル・カーシーの執念には本当にロマンを感じますよね。皆さんは、昔の人が残した驚異的な発明の中で、もしタイムマシンがあったら一番間近で見てみたいものは何ですか？ 🔭",
       "ナイル川の水位を正確に測ることが文明の命運を左右していたなんて、当時の科学者たちの知恵には本当に引き込まれますよね。皆さんは、昔の人が残した遺産の中で、自然の力をここまで緻密に計算し尽くした仕組みに一番ロマンを感じますか？ 🌊",
       "水と歯車の力だけであんな複雑な仕掛けを動かしていたなんて、アル＝ジャザリーの発想力には本当にロマンを感じますよね。皆さんは、昔の人の発明の中で「どうして当時の技術でこれが作れたんだろう」と一番驚かされたものは何ですか？ ⚙️",
       "何世紀も昔に水流の圧力だけで自動的に水が入れ替わる仕組みを考えていたなんて、アル＝ジャザリーの知恵には本当に圧倒されますよね。皆さんは、昔の人の発明の中で「現代の技術でも再現するのが難しそうだな」と一番感心してしまうものは何ですか？ 💧",
@@ -6931,10 +6934,10 @@
       "電気もデジタルもない時代に、歯車と水流だけであんな複雑な自動演奏をプログラミングしていたなんて、バヌ・ムース兄弟の発想力には本当にワクワクさせられますよね。皆さんは、昔の人の驚くべき発明の中で、実際に音を鳴らしてその仕組みを体験してみたいものは何ですか？ 🎵",
       "「失われた星々の精度：天才天文学者ハバシュ・アル・ハシブの軌跡」について、以前からご存知でしたか？一番印象に残ったポイントをぜひ教えてください！",
       "電気もマイコンもない時代に、水と空気の圧力だけで完全に自動制御のバルブを作り上げてしまうバヌ・ムース兄弟の頭脳には本当に脱帽しますよね。皆さんは、昔の人の発明の中で「現代の科学でも思わず仕組みを解き明かしたくなるような仕掛け」といえば、どんなものを思い浮かべますか？ 🚰",
-      "図面もコンピューターもない時代に、あんな滑らかな歯車の組み合わせを思いついたアル・ジャザリーの頭脳には本当にロマンを感じますよね。皆さんは、昔の機械やからくりの中で、実際に動いているところを見てみたいものは何ですか？ ⚙️"
+      "図面もコンピューターもない時代に、あんな滑らかな歯車の組み合わせを思いついたアル・ジャザリーの頭脳には本当にロマンを感じますよね。皆さんは、昔の機械やからくりの中で、実際に動いているところを見てみたいものは何ですか？ ⚙️",
+      "何世紀も前に紡がれた知恵の断片が、こうして現代の私たちにまで美しいストーリーとして繋がっているのを知ると、なんだか胸が熱くなりますよね。皆さんは今回の歴史の中で、特に心に残った人物やエピソードはありましたか？ 📜"
     ],
     "ko": [
-      "컴퓨터나 전기도 없던 시대에 머릿속 계산과 정교한 판 하나만으로 행성의 움직임을 정확히 읽어냈다는 게 새삼 정말 놀랍게 다가오더라고요. 여러분은 오늘 영상 속 알 카시의 천체 계산판을 보면서 어떤 부분이 가장 신기하셨나요? 🪐",
       "나일강의 물높이를 재는 일 하나로 수많은 사람들의 생명을 지켜냈다는 게 편집하면서도 새삼 참 대단하게 느껴지더라고요. 여러분은 오늘 영상 속 알 파르가니의 위대한 수리학 이야기 중 어떤 장치나 원리가 가장 인상 깊으셨나요? 🌊",
       "추시 장치가 나오기도 훨씬 전에 오직 물과 기중기만으로 그 거대한 성곽 물시계를 움직였다는 걸 보면 선조들의 지혜는 정말 끝이 없는 것 같아요. 여러분은 영상 속 알 자자리의 발명품들 중에서 어떤 장치가 가장 기억에 남으시나요? 🏰",
       "컴퓨터나 전기도 없던 천 년 전에 물의 흐름만으로 스스로 모양을 바꾸는 분수를 만들어냈다는 게 편집하면서도 새삼 참 신기하더라고요. 여러분은 오늘 영상 속 알 자자리의 기발한 기계공학 원리 중에서 어떤 부분이 가장 흥미로우셨나요? ⛲",
@@ -6943,7 +6946,8 @@
       "컴퓨터나 전기도 없던 아득한 옛날에 오직 물의 흐름과 정교한 기계 장치만으로 스스로 연주하는 자동 악기를 만들어냈다는 게 편집하면서도 새삼 참 놀랍더라고요. 여러분은 오늘 영상 속 바누 무사 형제의 기발한 프로그래밍 원리 중에서 어떤 부분이 가장 흥미로우셨나요? 🎶",
       "컴퓨터나 계산기 하나 없던 시대에 오직 순수 수학과 관측만으로 일식과 행성의 궤도를 그렇게 오차 없이 계산해 냈다는 게 편집하면서도 새삼 참 대단하게 느껴지더라고요. 여러분은 오늘 영상 속 알 마르와지의 천문학적 발견들 중에서 어떤 부분이 가장 기억에 남으시나요? 🌙",
       "현대 장비 없이 오직 물리 법칙과 지혜만으로 완벽한 수압 조절 시스템을 설계했다는 게 편집하면서도 새삼 참 놀랍더라고요. 여러분은 오늘 영상 속 바누 무사 형제의 기발한 자동 밸브 기술 중에서 어떤 부분이 가장 인상 깊으셨나요? 🚰",
-      "유럽의 산업혁명보다 무려 600년이나 앞서 톱니바퀴와 크랭크 축으로 이토록 정교한 자동 기계를 설계했다는 게 편집하면서도 새삼 참 대단하게 느껴지더라고요. 여러분은 오늘 영상에 나온 알 자자리의 발명품 중에서 실제로 가장 작동해보고 싶었던 장치가 무엇인가요? ⚙️"
+      "유럽의 산업혁명보다 무려 600년이나 앞서 톱니바퀴와 크랭크 축으로 이토록 정교한 자동 기계를 설계했다는 게 편집하면서도 새삼 참 대단하게 느껴지더라고요. 여러분은 오늘 영상에 나온 알 자자리의 발명품 중에서 실제로 가장 작동해보고 싶었던 장치가 무엇인가요? ⚙️",
+      "이슬람 황금기 속 숨겨진 이야기들을 하나씩 꺼내보면서 저 스스로도 매번 큰 영감을 받게 되더라고요. 여러분은 오늘 영상 속 역사적 순간들 중에서 어떤 장면에 가장 마음이 머무셨나요? 📜"
     ]
   },
   "pending_first_comments": [
@@ -6973,24 +6977,6 @@
       "youtube_publish_at": "2027-01-02T14:00:00+00:00",
       "facebook_video_id": "1657504028930465",
       "facebook_publish_at": "2027-01-02T14:00:00+00:00"
-    },
-    {
-      "language_code": "fr",
-      "topic_key": "al-jazari-gearing-system",
-      "title": "Le génie secret d'Al-Jazari et la révolution mécanique",
-      "youtube_video_id": "lKv2_4TtK7M",
-      "youtube_publish_at": "2027-01-02T08:30:00+00:00",
-      "facebook_video_id": "4607741926160482",
-      "facebook_publish_at": "2027-01-02T08:30:00+00:00"
-    },
-    {
-      "language_code": "de",
-      "topic_key": "al-jazari-gearing-system",
-      "title": "Das verlorene Zahnrad, das die Welt veränderte",
-      "youtube_video_id": "kx-tFZrTTzg",
-      "youtube_publish_at": "2027-01-02T08:00:00+00:00",
-      "facebook_video_id": "1495442299469066",
-      "facebook_publish_at": "2027-01-02T08:00:00+00:00"
     },
     {
       "language_code": "es",
