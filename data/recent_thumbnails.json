@@ -1,19 +1,6 @@
 {
   "entries": [
     {
-      "ts": "2026-12-30T04:41:20.709596+00:00",
-      "bg_hash": "ab34f11e9d447ff6257d585033e9a586",
-      "prompt": "An intricate medieval brass mechanical gear assembly under dramatic dark navy blue and antique gold lighting, no people, no animals, no text",
-      "headlines": [
-        "Dominando o Tempo",
-        "Dominando el Tiempo",
-        "The Ultimate Mechanical Marvel",
-        "Dompter le Temps",
-        "時を統べる技術",
-        "시간을 지배하다"
-      ]
-    },
-    {
       "ts": "2026-12-30T20:32:12.294825+00:00",
       "bg_hash": "b8ca78a91295a15077396c2cb6299edb",
       "prompt": "An intricate brass water mechanism with elaborate gears under warm lantern amber and dark navy blue shadows, no people, no animals, no text",
@@ -129,6 +116,20 @@
         "Sechszylinder Wunderpumpe",
         "六連式ポンプ",
         "6기통 양수기의 비밀"
+      ]
+    },
+    {
+      "ts": "2027-01-02T04:33:49.337156+00:00",
+      "bg_hash": "6e155cd0178ae250fc6c89aa9ce54efa",
+      "prompt": "A single intricate brass pitcher on a dark marble table, dramatic side lighting casting long shadows, Dark Navy Blue and Antique Gold, no people, no animals, no text",
+      "headlines": [
+        "Maravilla Hidráulica",
+        "Maravilha Hidráulica Antiga",
+        "Medieval Automation Masterpiece",
+        "Le Chef-d'Œuvre Hydraulique",
+        "Mechanisches Wasser Wunder",
+        "中世の自動機械",
+        "물로 만든 기적"
       ]
     }
   ]
